@@ -25,7 +25,7 @@
   "seed": 1020
  },
  "lake_dawn_p2": {
-  "image": "out/photo_src_final/lake_dawn_p2.png",
+  "image": "out/photo_src_r2/lake_dawn_p2__a.png",
   "caption": "a breathtaking alpine lake with crystal clear turquoise water at sunrise, a small wooden boathouse and a few red canoes at a wooden pier, dramatic snow-capped peaks reflected in the still water, pine forests on the shores, golden morning light",
   "seed": 1021
  },
@@ -45,7 +45,7 @@
   "seed": 1040
  },
  "flower_field_p2": {
-  "image": "out/photo_src_final/flower_field_p2.png",
+  "image": "out/photo_src_r2/flower_field_p2__b.png",
   "caption": "a beautifully landscaped flower garden with curved beds of tulips, roses, lavender, cosmos, poppies and delphiniums in many colors, a winding gravel path, a white wooden gazebo, butterflies and a few birds, green hedges and trees around, a soft blue sky",
   "seed": 1041
  },
@@ -75,7 +75,7 @@
   "seed": 1070
  },
  "snow_cabin_p2": {
-  "image": "out/photo_src_final/snow_cabin_p2.png",
+  "image": "out/photo_src_r2/snow_cabin_p2__b.png",
   "caption": "close to a cozy wooden cabin with warmly glowing windows only a few meters away during gentle snowfall at blue hour, snow-covered roof and porch with a lantern, a stack of firewood, snowy pine trees around, a red fox in the snow nearby",
   "seed": 1071
  },
@@ -155,7 +155,7 @@
   "seed": 1150
  },
  "cliff_coast_p2": {
-  "image": "out/photo_src_final/cliff_coast_p2.png",
+  "image": "out/photo_src_r2/cliff_coast_p2__a.png",
   "caption": "standing on a grassy clifftop at sunset above towering sheer sea cliffs that drop straight into the ocean, the cliff faces glowing orange in the low sun, waves crashing white at their base far below, seabirds gliding along the cliff edge, the coastline of cliffs continuing into the distance",
   "seed": 1151
  },
@@ -185,7 +185,7 @@
   "seed": 1180
  },
  "whale_ocean_p2": {
-  "image": "out/photo_src_final/whale_ocean_p2.png",
+  "image": "out/photo_src_r2/whale_ocean_p2__b.png",
   "caption": "deep blue open ocean underwater with a large humpback whale swimming close to the viewer, its long white pectoral fins spread, sun rays from the surface above, a few fish around",
   "seed": 1181
  },
@@ -195,7 +195,7 @@
   "seed": 1190
  },
  "jellyfish_p2": {
-  "image": "out/photo_src_final/jellyfish_p2.png",
+  "image": "out/photo_src_r3/jellyfish_p2__a.png",
   "caption": "completely underwater in a clear blue tropical sea, a large school of silver and blue fish swimming together in a swirling shape close to the viewer, a few bigger fish, soft sun rays from the surface above, a sandy sea floor with some corals below",
   "seed": 1191
  },
@@ -240,7 +240,7 @@
   "seed": 1231
  },
  "mars_p1": {
-  "image": "out/photo_src_final/mars_p1.png",
+  "image": "out/photo_src_r2/mars_p1__b.png",
   "caption": "a vivid imaginative alien world with layered red and orange canyons, a winding river of glowing turquoise water, crystal formations along the banks, two moons and a ringed planet in a colorful sunset sky, flocks of winged creatures flying, rich and lively",
   "seed": 1240
  },
@@ -295,12 +295,12 @@
   "seed": 1290
  },
  "space_station_p2": {
-  "image": "out/photo_src_final/space_station_p2.png",
+  "image": "out/photo_src_r2/space_station_p2__b.png",
   "caption": "a massive original space battle above a blue planet, large sleek white-and-grey battlecruisers of our own design exchanging glowing energy beams, swarms of small fighter ships with engine trails, explosions and debris, a moon and nebula in the background, epic cinematic scale, no logos",
   "seed": 1291
  },
  "cyber_city_p1": {
-  "image": "out/photo_src_final/cyber_city_p1.png",
+  "image": "out/photo_src_r2/cyber_city_p1__b.png",
   "caption": "a dense gritty cyberpunk megacity street at night, crisp and sharp, stacked buildings covered in bright pink, cyan and violet neon signs and huge holographic advertisements, tangled cables, steam from vents, rain-soaked reflective street, people with glowing umbrellas, flying vehicles between the towers",
   "seed": 1300
  },
@@ -380,7 +380,7 @@
   "seed": 1371
  },
  "country_farm_p1": {
-  "image": "out/photo_src_final/country_farm_p1.png",
+  "image": "out/photo_src_r2/country_farm_p1__a.png",
   "caption": "a peaceful countryside farm in summer with a clearly detailed red wooden barn with white trim, a white farmhouse with a porch, a windmill, wooden fences and green fields, horses grazing in the paddock, a big oak tree, soft clouds in a blue sky, every building sharp and well formed",
   "seed": 1380
  },
@@ -470,7 +470,7 @@
   "seed": 1461
  },
  "medieval_library_p1": {
-  "image": "out/photo_src_final/medieval_library_p1.png",
+  "image": "out/photo_src_r2/medieval_library_p1__b.png",
   "caption": "a magical wizard library inside a stone tower, tall curved bookshelves full of ancient books, floating glowing books and candles in the air, a large desk with an open spellbook, potions, a crystal ball and a brass astrolabe, a starry window, warm magical light",
   "seed": 1470
  },
@@ -485,7 +485,7 @@
   "seed": 1480
  },
  "ancient_temple_p2": {
-  "image": "out/photo_src_final/ancient_temple_p2.png",
+  "image": "out/photo_src_r2/ancient_temple_p2__b.png",
   "caption": "a tibetan buddhist monastery on the high tibetan plateau, white-washed walls and red and gold roofs built into a rocky mountainside, golden roof ornaments, long strings of colorful prayer flags fluttering, a few monks in maroon robes walking on the stone steps, snowy himalayan peaks and a deep blue sky",
   "seed": 1481
  },
@@ -510,7 +510,7 @@
   "seed": 1501
  },
  "lantern_festival_p1": {
-  "image": "out/photo_src_final/lantern_festival_p1.png",
+  "image": "out/photo_src_r2/lantern_festival_p1__b.png",
   "caption": "viewed from a wooden boat on a calm lake at night during a lantern festival, other boats with people floating nearby, a moderate number of glowing paper lanterns rising into the starry sky and floating on the water, a traditional pavilion lit on the shore, warm reflections on the water",
   "seed": 1510
  },

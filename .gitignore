@@ -6,6 +6,15 @@ out/
 deliver/
 logs/
 env_*/
+# code of others, cloned by setup/
+iris-360/
+FlashVSR_Plus/
+kandinsky-image-sr/
+spatial-media/
+HunyuanVideo-Foley/
+CubeComposer/
+SeedVR2_upscaler/
+Practical-RIFE/
 *.safetensors
 *.pth
 *.ckpt

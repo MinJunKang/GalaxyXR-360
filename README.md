@@ -1,11 +1,67 @@
 # GalaxyXR-360
 
 Galaxy XR(Android XR)에서 보는 **360° 영상·사진 콘텐츠 생성 파이프라인**과 재생 앱 **Calm 360**.
-53개 테마(힐링·바다·우주·SF·사막·시골·쥐라기·중세·판타지·도시)로 360° 영상 106편, 360° 사진 106장을 만듭니다.
+53개 테마(힐링·바다·우주·SF·사막·시골·쥐라기·중세·판타지·도시)로 소리가 있는 8K 360° mp4를 만듭니다. 작업 목록은 움직이는 영상 212편, 정지 화면 106편입니다.
 
-> 상태: 개발 중. 이미지 단계(FLUX 3)와 사진 단계는 검증했고, 영상 단계(A14B → CubeComposer → SeedVR2 8K)는 샘플을 검증하고 있습니다.
+> 상태: 새 파이프라인(아래 첫 부분)으로 만들고 있습니다. 처음 파이프라인은 비교용으로 남겨 두었습니다. 처음 파이프라인의 영상 단계(A14B → CubeComposer → SeedVR2 8K)는 샘플만 확인했습니다.
 
 ## 파이프라인
+
+### 새 파이프라인: 8K mp4 두 종류 (소리 포함, 끊김 없이 반복)
+
+| 종류 | 내용 | 규격 |
+|---|---|---|
+| 타입 1 | 360° 이미지 + 생성된 소리 | 8192×4096, 24fps, HEVC, 소리 60초 반복 |
+| 타입 2 | 움직이는 물체가 있는 360° 영상 + 생성된 소리 | 7680×3840, 24fps, 12.75초 반복, HEVC 100 Mb/s |
+
+| 단계 | 모델 / 처리 | 바꾼 것 | 스크립트 |
+|---|---|---|---|
+| 장면 | 새 장면 106개 (`<테마>_p3`, `_p4`)와 사진별 움직임 설명 | - | `content/new_scenes.py`, `content/photo_motions.py`, `scripts/pano_jobs.py` |
+| 360° 이미지: 풍경, 실내, 도시 | iris-360 | FLUX 3 + outpaint LoRA | `scripts/pano_image_iris.py` |
+| 360° 이미지: 우주, 물속, 동물 | FLUX 3 klein → FLUX.2 outpaint LoRA (기존 방식) | - | `scripts/flux3_gen.py`, `scripts/photo360_flux2.py` |
+| 뒤쪽 이음매 수리 | outpaint LoRA로 만든 사진은 보는 사람 바로 뒤에 세로 이음매가 남음. 그 자리 ±16°를 FLUX.2 klein으로 다시 그림 | (새 단계) | `scripts/heal_seam.py` |
+| 타입 1 8K | Kandinsky ImageSR 2.0 | SeedVR2 ×4 | `scripts/pano_photo8k.py` |
+| 타입 1 소리 | LTX-2.3 (60초 고리), CLAP으로 가장 맞는 것 선택 | HunyuanVideo-Foley | `scripts/sound_ltx.py`, `scripts/photo8k_sound.py` |
+| 타입 2 영상 + 소리 | MiniMax-H3 33B + Turbo LoRA (8스텝), 360° 이미지 한 장이 첫 프레임이자 마지막 프레임, 가로와 시간 모두 고리 | Wan2.2 + CubeComposer + RIFE + Foley | `scripts/pano_video_h3.py` |
+| 타입 2 8K | 한 바퀴 동안의 밝기 변화를 고르게 한 뒤 FlashVSR+ (turbo), 세로 띠 4개, CLAP 소리 검사, 인코딩 | SeedVR2 | `scripts/pano_upscale.py`, `scripts/post_video.py` |
+
+#### 설치 (한 번)
+
+스크립트의 경로가 `/workspace/code/pano_xr`로 고정되어 있으니 이 저장소를 그 자리에 두거나 심볼릭 링크를 겁니다. `ffmpeg`(libx265), `uv`, conda, `nvcc`, `python3`의 `huggingface_hub`가 필요합니다. conda가 `/opt/conda`가 아니면 `export CONDA=<conda 실행 파일>`, 가중치를 받을 때는 약관에 동의한 계정의 `HF_TOKEN`이 필요합니다.
+
+```
+bash setup/setup_flux3.sh;    bash setup/download_flux3.sh; bash setup/download_f2k9.sh      # FLUX. H3, LTX-2.3, Kandinsky도 이 환경(env_flux3)에서 실행
+bash setup/setup_foley.sh;    bash setup/download_foley.sh                                  # CLAP 소리 검사 (env_foley)
+bash setup/setup_upgrade.sh;  bash setup/download_upgrade.sh                                # 새 모델 (약 300 GB)
+```
+
+#### 실행
+
+```
+export CUDA_VISIBLE_DEVICES=0
+python3 scripts/pano_jobs.py                                                 # 장면 → jobs/pano_photos.json, jobs/pano_videos.json (결과가 이미 들어 있음)
+
+# 1. 새 360° 이미지 106장 → out/pano_iris
+env_flux3/bin/python scripts/flux3_gen.py generate jobs/photo_src_r5_captions.json out/photo_src_r5          # 우주, 물속, 동물 25장: 정면 이미지
+env_flux3/bin/python scripts/photo360_flux2.py jobs/photo360_r5_jobs.json out/photo360_r5                    #   360°로 펼치기, 장면마다 두 장
+env_flux3/bin/python scripts/heal_seam.py --pick jobs/photo360_r5_selection.json --out out/pano_iris         #   고른 한 장의 이음매 수리. 끝난 다음에 아래로
+env_iris/bin/python scripts/pano_image_iris.py                                                               # 나머지 81장
+
+# 2. 처음 파이프라인으로 만든 사진 106장(out/drive_photos/<이름>.png)의 이음매 수리 → out/pano_joined. 이 사진은 저장소에 없음(아래 설명). 없으면 건너뛰고, 타입 2는 _v3, _v4 106편만 만들어짐
+env_flux3/bin/python scripts/heal_seam.py
+
+# 3. 8K mp4. 멈췄다 다시 시작해도 되고, 끝난 것은 건너뜀. 뒤에 이름을 쉼표로 붙이면 그 장면만
+scripts/run_photos.sh 0                                                      # 타입 1 → out/mp4/photo/<테마>_p3.mp4, _p4.mp4
+scripts/run_videos.sh 0 0/2 &  scripts/run_videos.sh 1 1/2 &                 # 타입 2 → out/mp4/video/<테마>_v1.mp4 … _v4.mp4 (_v1, _v2는 2번, _v3, _v4는 1번 이미지에서 시작)
+```
+
+- `out/drive_photos/`에는 이미 만들어 둔 `<테마>_p1.png`, `_p2.png`를 넣습니다 (8192×4096, 2048×1024 모두 됨). 처음부터 만들려면 `flux3_gen.py generate`로 `jobs/photo_src_captions.json`, `_r2_`, `_r3_`를 `out/photo_src`, `out/photo_src_r2`, `out/photo_src_r3`에 만들고, `photo360_flux2.py jobs/photo360_jobs.json out/photo360`이 장면마다 만든 두 장(`__s0`, `__s1`) 중 하나를 골라 넣습니다. 우리가 어느 장을 골랐는지는 기록이 없어 _v1, _v2는 똑같은 사진에서 시작하지 않을 수 있습니다.
+- 타입 2는 GPU 한 장에서 H3(93 GB)와 8K 업샘플링(40 GB)이 동시에 돌아 140 GB급 GPU(H200)가 필요하고, 한 편에 약 18분 걸립니다. GPU가 여러 장이면 같은 목록을 나눠 만듭니다(`scripts/take_job.py`).
+- 난수 시드는 작업 목록에 들어 있습니다. 라이브러리 버전이나 GPU가 다르면 결과가 조금 다를 수 있습니다.
+- `scripts/pano_video_ltx.py`는 LTX-2.3만으로 타입 2를 만드는 다른 방법입니다. 움직임이 H3보다 작아서 쓰지 않지만, 소리 생성과 H3 스크립트가 이 파일의 함수를 씁니다.
+- 헤드셋에 넣을 폴더: `env_flux3/bin/python scripts/build_content.py` → `deliver/content/`
+
+아래 두 표는 처음 파이프라인입니다. 스크립트는 그대로 있지만 CubeComposer, SeedVR2, Practical-RIFE(RIFE 4.25), Real-ESRGAN x2plus의 코드와 가중치는 위 설치에 들어 있지 않아 따로 받아야 합니다 (CubeComposer 환경은 `setup/setup_env2.sh`).
 
 ### 360° 영상 (7680×3840, 30fps, HEVC, 소리 포함)
 
@@ -32,8 +88,8 @@ Galaxy XR(Android XR)에서 보는 **360° 영상·사진 콘텐츠 생성 파�
 ## 폴더
 
 ```
-content/   테마·프롬프트 원본 (themes*.py), 검수 반영본 (video_r*.py, photo_r*.py), 소리 설명 (sounds.py, photo_sounds.py)
-jobs/      생성 작업 목록과 검수로 확정된 선택 (videos_v2.json, *_selection.json, *_captions.json)
+content/   새 장면 (new_scenes.py), 사진별 움직임 (photo_motions.py), 처음 테마·프롬프트 (themes*.py), 검수 반영본 (video_r*.py, photo_r*.py), 소리 설명 (sounds.py, photo_sounds.py)
+jobs/      생성 작업 목록 (pano_photos.json, pano_videos.json, 처음 것은 videos_v2.json, photo360_jobs.json)과 검수로 확정된 선택 (*_selection.json, *_captions.json)
 scripts/   파이프라인 스크립트
 setup/     환경 설치·모델 다운로드 스크립트 (경로는 개발 서버 기준)
 app/       Galaxy XR 재생 앱 Calm 360 (Kotlin, Jetpack XR SceneCore 1.0.0, Media3)
@@ -63,9 +119,15 @@ app/       Galaxy XR 재생 앱 Calm 360 (Kotlin, Jetpack XR SceneCore 1.0.0, Me
 | Wan2.2 I2V A14B | Wan-AI/Wan2.2-I2V-A14B | 모델 카드 확인 |
 | CubeComposer | TencentARC/CubeComposer (GitHub, HF) | License Terms of CubeComposer (EU 사용 불가 명시) |
 | SeedVR2 | ByteDance-Seed/SeedVR2, numz/ComfyUI-SeedVR2_VideoUpscaler | Apache-2.0 |
-| HunyuanVideo-Foley | tencent/HunyuanVideo-Foley | 모델 카드 확인 |
+| HunyuanVideo-Foley | tencent/HunyuanVideo-Foley | Tencent Hunyuan Community License (**EU, 영국, 한국에는 적용되지 않음**) |
 | CLAP | laion/larger_clap_general | 모델 카드 확인 |
 | RIFE 4.25 | hzwer/Practical-RIFE | 저장소 확인 |
+| iris-360 | speridlabs/iris-360 | 비상업 전용 (자체 라이선스 + FLUX Non-Commercial License v2.1), AI 생성 표시 필요 |
+| Kandinsky ImageSR 2.0 | kandinskylab/kandinsky-image-sr | MIT |
+| LTX-2.3 | Lightricks/LTX-2.3 | LTX-2 Community License (연 매출 1,000만 달러 미만 무료, AI 생성 표시) |
+| MiniMax-H3 | MiniMaxAI/MiniMax-H3 | Community License: **EU, 영국, 한국, 미국 제외**, 별도 허가 필요. 상업 제품은 화면에 "MiniMax H3" 표시 |
+| H3 Turbo LoRA | lightx2v/Minimax-h3-Turbo | MiniMax-H3와 같음 |
+| FlashVSR+ | OpenImagingLab/FlashVSR_Plus (GitHub), ruchangyao/FlashVSR_plus (HF) | Apache-2.0 |
 | Spatial Media Metadata | google/spatial-media | 저장소 확인 |
 
 `scripts/cube_custom.py`는 CubeComposer를 공식 테스트셋이 아닌 **임의의 원근 영상**에 쓰기 위한 실행기입니다. 공식 `remap_perspective_to_equirectangular`의 마스크가 이 용도에서는 전체를 1로 돌려주어서, 학습 때와 같은 방식(equi2pers 샘플 마스크 + blur 31/σ1 + 0.05 임계값)으로 마스크를 만들고, 고정 카메라용 샘플링 그리드를 GPU에서 한 번만 계산합니다.

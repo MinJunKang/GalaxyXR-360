@@ -1,0 +1,127 @@
+{
+ "cliff_coast_p4": {
+  "image": "out/photo_src_r5/cliff_coast_p4_1.png",
+  "caption": "a steep green grass slope on top of high sea cliffs in summer; ahead a group of puffins with colorful orange beaks rests among pink sea thrift flowers; all around bright green grass, dark sea stacks rising from a deep blue ocean, high cliffs with white birds, a small lighthouse far away; below grass with small burrows; above a soft sky with low white fog banks",
+  "seed": 5031
+ },
+ "coral_reef_p3": {
+  "image": "out/photo_src_r5/coral_reef_p3_0.png",
+  "caption": "the edge of a tropical reef wall that drops into deep blue water; ahead three large manta rays glide in the open blue; all around giant orange and red sea fans, soft purple corals, barrel sponges, clouds of small golden fish close to the wall; below the reef wall falling into dark blue; above the bright rippled water surface with sun rays",
+  "seed": 5032
+ },
+ "coral_reef_p4": {
+  "image": "out/photo_src_r5/coral_reef_p4_1.png",
+  "caption": "a sunny shallow seagrass meadow under water; ahead two yellow seahorses hold on to blades of grass with their tails; all around long bright green seagrass, white sand patches with orange starfish, small silver fish, a few round corals; below white sand with nets of light; above the glittering water surface very near",
+  "seed": 5033
+ },
+ "jellyfish_p3": {
+  "image": "out/photo_src_r5/jellyfish_p3_1.png",
+  "caption": "the inside of a sunlit green lagoon lake filled with thousands of round golden jellyfish; ahead a dense cloud of jellyfish of all sizes in the sun rays; all around more golden jellyfish, soft green water, mangrove roots with small fish at the far side; below the light fades into dark green; above the bright rippled surface with the sun behind it",
+  "seed": 5038
+ },
+ "jellyfish_p4": {
+  "image": "out/photo_src_r5/jellyfish_p4_0.png",
+  "caption": "a dark round aquarium hall at night with one giant curved glass tank all around; ahead hundreds of white moon jellyfish in glowing blue and violet water; all around the curved glass wall with more jellyfish, a few low empty benches, their soft colored light on the floor; below a smooth dark floor that mirrors the tank; above a dark ceiling with small blue lights",
+  "seed": 5039
+ },
+ "kelp_forest_p3": {
+  "image": "out/photo_src_r5/kelp_forest_p3_0.png",
+  "caption": "the calm surface of a rocky bay on a bright misty morning, brown kelp floating everywhere on the green water; ahead a raft of six sea otters lies on their backs, wrapped in kelp; all around glossy kelp leaves and bulbs, rounded rocks with a few resting seals, a coast with pine trees; below clear green water with kelp stems going down; above a pale blue sky with thin fog",
+  "seed": 5034
+ },
+ "kelp_forest_p4": {
+  "image": "out/photo_src_r5/kelp_forest_p4_1.png",
+  "caption": "a temperate underwater reef in soft green light; ahead two leafy sea dragons with yellow leaf like fins hover in front of golden kelp; all around rocks covered with orange and pink sponges, green sea lettuce, tall kelp plants, a few small striped fish; below sand and pebbles with sea urchins; above green shimmering light from the surface",
+  "seed": 5035
+ },
+ "sunken_ship_p4": {
+  "image": "out/photo_src_r5/sunken_ship_p4_1.png",
+  "caption": "a white sandy sea floor in clear blue water; ahead an old propeller airplane rests on the sand, its silver body covered with corals and sponges; all around hundreds of thin garden eels standing in the sand, shimmering glassfish around the wings, a low coral ridge, deep blue distance; below rippled white sand; above the far bright surface with sun rays",
+  "seed": 5041
+ },
+ "whale_ocean_p3": {
+  "image": "out/photo_src_r5/whale_ocean_p3_0.png",
+  "caption": "an arctic bay under the midnight sun, a calm sea in gold and pink; ahead the dark arched back of a humpback whale and the blow of a second one above the water; all around blue white icebergs of many shapes, small ice pieces, a far snowy coast with a glacier; below dark clear water with floating ice; above a glowing orange sky with long thin clouds",
+  "seed": 5036
+ },
+ "alien_planet_p3": {
+  "image": "out/photo_src_r5/alien_planet_p3_2.png",
+  "caption": "a desert on a far planet with two suns, a big orange one and a small blue one close to the horizon; ahead three giant natural arches of ribbed white stone like sea shells; all around waving fields of silver glass like grass, dunes of pink sand, thin rock needles; below pink sand with silver roots; above a violet to orange sky with two moons",
+  "seed": 5052
+ },
+ "earth_orbit_p3": {
+  "image": "out/photo_src_r5/earth_orbit_p3_1.png",
+  "caption": "the view from high above the earth at sunset; ahead the giant white spiral of a hurricane with a clear dark eye, its cloud towers lit in orange and pink from the side; all around the curved blue ocean with small broken clouds, the thin blue line of the atmosphere; below spiral cloud bands with long shadows; above black space with many stars",
+  "seed": 5044
+ },
+ "earth_orbit_p4": {
+  "image": "out/photo_src_r5/earth_orbit_p4_2.png",
+  "caption": "the view from high above the dark earth shortly before sunrise; ahead a thin arc of blue, white and orange light along the round horizon, electric blue silver clouds like waves above it; all around the night side with golden city lights and moonlit clouds; below a dark ocean with small storm lights; above black space, the milky way and short bright meteors below the horizon line",
+  "seed": 5045
+ },
+ "jurassic_jungle_p4": {
+  "image": "out/photo_src_r5/jurassic_jungle_p4_0.png",
+  "caption": "a green rocky pool with a wide waterfall in a prehistoric jungle; ahead a stegosaurus with tall orange plates stands in shallow water at the edge and drinks; all around black wet rocks with moss, giant ferns, hanging vines, tall araucaria trees; below clear shallow water over round stones; above the top of the waterfall and a bright misty sky",
+  "seed": 5083
+ },
+ "moon_surface_p3": {
+  "image": "out/photo_src_r5/moon_surface_p3_1.png",
+  "caption": "the inside of a gigantic lava tube cave on the moon; ahead a strong white sunbeam falls through a round hole in the high ceiling onto a small round habitat with warm windows and green plants inside; all around huge smooth grey rock walls, low lamps along a path, two parked empty rovers; below fine grey dust with wheel tracks; above dark rock and the bright hole with black sky",
+  "seed": 5046
+ },
+ "nebula_p4": {
+  "image": "out/photo_src_r5/nebula_p4_1.png",
+  "caption": "a young star system inside a cloud of dust; ahead a bright golden young star in the middle of a wide flat disc of dust with dark rings, two thin blue white jets shoot up and down from it; all around the glowing orange disc stretches to the horizon, brown clouds, small forming planets with bright trails; below rough sparkling ice and stones; above dark dust clouds and blue stars",
+  "seed": 5043
+ },
+ "saturn_rings_p3": {
+  "image": "out/photo_src_r5/saturn_rings_p3_0.png",
+  "caption": "the inside of the golden upper clouds of saturn; ahead huge cream and gold cloud towers with soft canyons between them; all around endless layers of yellow and light brown clouds in warm haze; below deep amber clouds with a faint glow; above the giant rings as thin bright bows from one side of the sky to the other, three small moons",
+  "seed": 5050
+ },
+ "saturn_rings_p4": {
+  "image": "out/photo_src_r5/saturn_rings_p4_2.png",
+  "caption": "the shore of a dark methane lake on the moon titan in thick orange haze; ahead the smooth black lake reaches to a far coast of icy hills; all around rounded ice pebbles, small river channels, brown dunes, thin low fog; below wet round stones of ice; above an orange brown sky where the ringed planet is a faint pale disc behind the haze",
+  "seed": 5051
+ },
+ "solar_system_p3": {
+  "image": "out/photo_src_r5/solar_system_p3_1.png",
+  "caption": "the view from close above the surface of the sun; ahead a giant glowing arch of red and orange plasma rises over the bright surface; all around a boiling golden plain of bright cells, two dark sunspots, more small arches at the curved horizon; below bright yellow cells with dark edges; above black space with a pale streaming corona",
+  "seed": 5056
+ },
+ "solar_system_p4": {
+  "image": "out/photo_src_r5/solar_system_p4_2.png",
+  "caption": "the icy surface of the moon triton; ahead the big deep blue planet neptune with white cloud streaks hangs low over the horizon; all around pale pink and white ice plains with a pattern like melon skin, small blue ridges, three thin dark geysers; below cracked pink ice with frost; above a black sky with a tiny bright sun and many stars",
+  "seed": 5057
+ },
+ "jurassic_beach_p3": {
+  "image": "out/photo_src_r5/jurassic_beach_p3_2.png",
+  "caption": "a wide rock ledge high on a sea cliff in the age of dinosaurs; ahead a group of large pterosaurs with colorful head crests rests on the rocks; all around nests of twigs, tufts of fern, white and orange cliffs, a turquoise ocean with rock towers; below flat pale stone with cracks; above a bright sky with big clouds and a few far gliding pterosaurs",
+  "seed": 5086
+ },
+ "jurassic_swamp_p3": {
+  "image": "out/photo_src_r5/jurassic_swamp_p3_1.png",
+  "caption": "a prehistoric swamp in warm heavy rain; ahead the long head and back of a giant crocodile like reptile lies half under the dark green water; all around bald cypress trees with wide roots, giant water plants with round leaves, horsetails, hanging moss; below brown green water full of rain rings; above dense leaves and a grey bright sky",
+  "seed": 5084
+ },
+ "lantern_festival_p4": {
+  "image": "out/photo_src_r5/lantern_festival_p4_0.png",
+  "caption": "the snowy courtyard of an old wooden temple on a winter night; ahead a stone pagoda surrounded by glowing silk lanterns shaped like fishes, cranes and flowers; all around long rows of colorful round lanterns on ropes, painted wooden eaves with small bells, pine trees with snow, a stone water basin; below fresh snow full of colored light; above hanging lanterns and a dark sky with falling snow",
+  "seed": 5103
+ },
+ "fairy_forest_p4": {
+  "image": "out/photo_src_r5/fairy_forest_p4_1.png",
+  "caption": "a crystal clear spring in a sunny magical forest glade; ahead a white deer with blossoming branches as antlers stands at the edge of the water; all around old birch trees with silver bark and pale green leaves, foxgloves, lilies of the valley, floating lights, flat mossy stones; below turquoise water over white sand; above a ring of bright leaves with golden sun rays",
+  "seed": 5099
+ },
+ "moon_surface_p4": {
+  "image": "out/photo_src_r5/moon_surface_p4_1.png",
+  "caption": "the rim of a deep crater at the south pole of the moon, the sun very low; ahead a wide field of large white radio dishes, all turned to the sky; all around long black shadows, bright grey ridges, a dark crater full of shadow, small solar panels; below grey dust with small stones; above a black sky with the blue earth low above the horizon",
+  "seed": 5047
+ },
+ "snow_cabin_p3": {
+  "image": "out/photo_src_r5/snow_cabin_p3_1.png",
+  "caption": "the living room of a small log cabin on a snowy evening; ahead a stone fireplace with a bright log fire, a big window beside it shows falling snow and dark pine trees; all around walls of round honey colored logs, an empty rocking chair with a wool blanket, a shelf with candles, a stack of firewood, a brown dog asleep on a woven rug; below wide wooden planks; above heavy ceiling beams",
+  "seed": 5014
+ }
+}
