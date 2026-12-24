@@ -1,6 +1,7 @@
 package com.panocalm.xr
 
 import android.Manifest
+import android.content.Context
 import android.content.Intent
 import android.content.pm.PackageManager
 import android.os.Bundle
@@ -10,14 +11,18 @@ import androidx.activity.ComponentActivity
 import androidx.activity.compose.BackHandler
 import androidx.activity.compose.setContent
 import androidx.compose.foundation.Image
+import androidx.compose.foundation.ScrollState
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
-import androidx.compose.foundation.horizontalScroll
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.lazy.grid.GridCells
+import androidx.compose.foundation.lazy.grid.GridItemSpan
 import androidx.compose.foundation.lazy.grid.LazyVerticalGrid
 import androidx.compose.foundation.lazy.grid.items
+import androidx.compose.foundation.lazy.grid.rememberLazyGridState
 import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.selection.toggleable
+import androidx.compose.foundation.verticalScroll
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.*
 import androidx.compose.runtime.*
@@ -31,6 +36,7 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.ImageBitmap
 import androidx.compose.ui.graphics.asImageBitmap
 import androidx.compose.ui.layout.ContentScale
+import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
@@ -184,13 +190,15 @@ private fun App(items: List<Item>, status: String?, scanning: Boolean, open: (It
                 onTurn: (Float) -> Unit, onLevel: () -> Unit, onKeepLevel: (Boolean) -> Unit,
                 onHide: () -> Unit, panelHidden: Boolean, playInfo: String, onShowPanel: () -> Unit,
                 onRefresh: () -> Unit, onAddFolder: () -> Unit, onAskPerm: () -> Unit) {
-    var cat by remember { mutableStateOf("all") }
-    var kind by remember { mutableStateOf<Item.Kind?>(null) }
+    val ctx = LocalContext.current
+    val filter = remember { ListFilter(ctx) }
+    val grid = rememberLazyGridState()              // kept here, so the list is where it was after a scene is closed
+    val column = rememberScrollState()
     var current by remember { mutableStateOf<Int?>(null) }
     var mode by remember { mutableStateOf(RepeatMode.ONE) }
     var dwellSec by remember { mutableStateOf(60) }
     var paused by remember { mutableStateOf(false) }
-    val shown = items.filter { (cat == "all" || it.category == cat) && (kind == null || it.kind == kind) }
+    val shown = items.filter { filter.on(it.type.name) && filter.on(it.category) }
 
     val idx = current
     // 전체 반복: count down dwellSec (shown on the bar), then the next item, wrapping around; restarts on item/mode/dwell/pause change
@@ -220,35 +228,78 @@ private fun App(items: List<Item>, status: String?, scanning: Boolean, open: (It
         Row(verticalAlignment = Alignment.CenterVertically) {
             Column(Modifier.weight(1f)) {
                 Text("Calm 360", fontSize = 30.sp, fontWeight = FontWeight.Bold, color = Color.White)
-                Text("마음이 편안해지는 360° 공간 · 사진 ${items.count { it.kind == Item.Kind.PHOTO }} · 영상 ${items.count { it.kind == Item.Kind.VIDEO }}",
-                    color = Color(0xFFB0BEC5), fontSize = 15.sp)
+                Text("마음이 편안해지는 360° 공간 · 전체 ${items.size}개 중 ${shown.size}개 표시", color = Color(0xFFB0BEC5), fontSize = 15.sp)
             }
             Button(onClick = { if (shown.isNotEmpty()) { mode = RepeatMode.ALL; paused = false; current = 0; open(shown[0]) } },
                 enabled = shown.isNotEmpty()) { Text("▶ 전체 연속 재생 (${shown.size})") }
-        }
-        Spacer(Modifier.height(12.dp))
-        Row(Modifier.horizontalScroll(rememberScrollState()), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-            FilterChip(kind == null, { kind = null }, { Text("사진+영상") })
-            FilterChip(kind == Item.Kind.VIDEO, { kind = Item.Kind.VIDEO }, { Text("영상") })
-            FilterChip(kind == Item.Kind.PHOTO, { kind = Item.Kind.PHOTO }, { Text("사진") })
-            Spacer(Modifier.width(16.dp))
-            for (c in Catalog.categories) FilterChip(cat == c.id, { cat = c.id }, { Text(c.label) })
         }
         Row(Modifier.padding(top = 8.dp), horizontalArrangement = Arrangement.spacedBy(10.dp), verticalAlignment = Alignment.CenterVertically) {
             OutlinedButton(onRefresh, enabled = !scanning) { Text(if (scanning) "찾는 중…" else "🔄 새로고침") }
             OutlinedButton(onAddFolder) { Text("📂 폴더 추가") }
             OutlinedButton(onAskPerm) { Text("🔓 파일 접근 허용") }
-            Text("${items.size}개 · 사진 ${items.count { it.kind == Item.Kind.PHOTO }} · 영상 ${items.count { it.kind == Item.Kind.VIDEO }}",
-                color = Color(0xFFB0BEC5), fontSize = 13.sp)
         }
         status?.let { Text(it, color = Color(0xFFFFCC80), modifier = Modifier.padding(vertical = 8.dp)) }
         Spacer(Modifier.height(8.dp))
-        LazyVerticalGrid(GridCells.Adaptive(260.dp), horizontalArrangement = Arrangement.spacedBy(14.dp),
-            verticalArrangement = Arrangement.spacedBy(14.dp)) {
-            items(shown, key = { it.key }) { it2 ->
-                Card(it2) { mode = RepeatMode.ONE; paused = false; current = shown.indexOf(it2); open(it2) }
+        Row(horizontalArrangement = Arrangement.spacedBy(20.dp)) {
+            // a grid stays at its first visible card; go to the top instead, or the section that was just ticked / found lies above, out of sight
+            FilterColumn(items, filter, column) { ids, on -> filter.set(ids, on); grid.requestScrollToItem(0) }
+            DisposableEffect(items) { if (grid.firstVisibleItemIndex == 0) grid.requestScrollToItem(0); onDispose { } }
+            if (shown.isEmpty() && items.isNotEmpty()) Text("보여 줄 항목이 없습니다. 왼쪽에서 종류와 장르를 체크해 주세요.", color = Color(0xFFB0BEC5), fontSize = 16.sp)
+            LazyVerticalGrid(GridCells.Adaptive(220.dp), state = grid, horizontalArrangement = Arrangement.spacedBy(14.dp),
+                verticalArrangement = Arrangement.spacedBy(14.dp)) {
+                for ((type, part) in shown.groupBy { it.type }) {       // same order as [shown], which 이전 / 다음 go through
+                    item(key = type.name, span = { GridItemSpan(maxLineSpan) }) {
+                        Text("${type.label} ${part.size}", color = Color.White, fontSize = 20.sp, fontWeight = FontWeight.Bold)
+                    }
+                    items(part, key = { it.key }) { it2 ->
+                        Card(it2) { mode = RepeatMode.ONE; paused = false; current = shown.indexOf(it2); open(it2) }
+                    }
+                }
             }
         }
+    }
+}
+
+/** what is unticked in the list, kept across restarts. Stored as "off", so genres added later start ticked. */
+private class ListFilter(ctx: Context) {
+    private val prefs = ctx.getSharedPreferences("list", Context.MODE_PRIVATE)
+    private var off by mutableStateOf(prefs.getStringSet("off", null).orEmpty().toSet())
+    fun on(id: String) = id !in off
+    fun set(ids: List<String>, on: Boolean) {
+        off = if (on) off - ids.toSet() else off + ids
+        prefs.edit().putStringSet("off", off).apply()
+    }
+}
+
+/** the column of ticks left of the list: 종류 (Item.Type) and 장르 (Catalog.categories), each with its number of items */
+@Composable
+private fun FilterColumn(items: List<Item>, filter: ListFilter, scroll: ScrollState, set: (List<String>, Boolean) -> Unit) {
+    val genres = Catalog.categories.map { it.id }
+    Column(Modifier.width(210.dp).fillMaxHeight().clip(RoundedCornerShape(14.dp)).background(Color(0xFF1C2329))
+        .verticalScroll(scroll).padding(horizontal = 6.dp, vertical = 10.dp)) {
+        FilterTitle("종류")
+        for (t in Item.Type.entries) Tick(t.label, items.count { it.type == t }, filter.on(t.name)) { set(listOf(t.name), it) }
+        Spacer(Modifier.height(10.dp))
+        FilterTitle("장르")
+        Row {
+            TextButton({ set(genres, true) }) { Text("모두 체크") }
+            TextButton({ set(genres, false) }) { Text("모두 해제") }
+        }
+        for (c in Catalog.categories) Tick(c.label, items.count { it.category == c.id }, filter.on(c.id)) { set(listOf(c.id), it) }
+    }
+}
+
+@Composable
+private fun FilterTitle(text: String) = Text(text, color = Color.White, fontSize = 16.sp, fontWeight = FontWeight.Bold, modifier = Modifier.padding(horizontal = 12.dp))
+
+@Composable
+private fun Tick(label: String, count: Int, on: Boolean, onChange: (Boolean) -> Unit) {
+    val color = if (count > 0) Color.White else Color(0xFF78909C)
+    Row(Modifier.fillMaxWidth().height(48.dp).clip(RoundedCornerShape(10.dp)).toggleable(on, role = Role.Checkbox, onValueChange = onChange)
+        .padding(horizontal = 10.dp), verticalAlignment = Alignment.CenterVertically) {
+        Checkbox(on, null)
+        Text(label, color = color, fontSize = 15.sp, modifier = Modifier.weight(1f).padding(start = 10.dp))
+        Text("$count", color = Color(0xFFB0BEC5), fontSize = 13.sp)
     }
 }
 
@@ -261,7 +312,7 @@ private fun Card(item: Item, onClick: () -> Unit) {
     Column(Modifier.clip(RoundedCornerShape(14.dp)).background(Color(0xFF1C2329)).clickable(onClick = onClick)) {
         Box(Modifier.fillMaxWidth().aspectRatio(2f).background(Color(0xFF263238))) {
             img?.let { Image(it, item.title, Modifier.fillMaxSize(), contentScale = ContentScale.Crop) }
-            Text(if (item.kind == Item.Kind.VIDEO) "▶ 영상" else "◉ 사진", color = Color.White, fontSize = 12.sp,
+            Text((if (item.type == Item.Type.VIDEO) "▶ " else "◉ ") + item.type.label, color = Color.White, fontSize = 12.sp,
                 modifier = Modifier.padding(8.dp).clip(RoundedCornerShape(6.dp)).background(Color(0x99000000)).padding(horizontal = 8.dp, vertical = 3.dp))
         }
         Text(item.title, color = Color.White, fontSize = 16.sp, modifier = Modifier.padding(horizontal = 12.dp, vertical = 10.dp))

@@ -25,8 +25,11 @@ data class Item(
     val height: Int,
     /** looping ambience for photos (stereo .m4a with the same file name); videos carry their sound inside the mp4 */
     val audio: Uri? = null,
+    /** what the list calls it. [kind] only says how the file is opened: a panorama photo with sound can be an mp4, too */
+    val type: Type = if (kind == Kind.PHOTO) Type.PHOTO else Type.VIDEO,
 ) {
     enum class Kind { PHOTO, VIDEO }
+    enum class Type(val label: String) { VIDEO("파노라마 영상"), PHOTO("파노라마 사진") }
 }
 
 data class Category(val id: String, val label: String)
@@ -41,9 +44,10 @@ data class Category(val id: String, val label: String)
  */
 object Catalog {
     val categories = listOf(
-        Category("all", "전체"), Category("healing", "힐링"), Category("ocean", "바다"), Category("underwater", "바다 속"),
-        Category("space", "우주"), Category("scifi", "SF"), Category("desert", "사막"), Category("countryside", "시골"),
-        Category("jurassic", "쥐라기"), Category("medieval", "중세"), Category("fantasy", "판타지"), Category("city", "도시"),
+        Category("healing", "힐링"), Category("animals", "동물"), Category("wonder", "절경"), Category("ocean", "바다"),
+        Category("underwater", "바다 속"), Category("space", "우주"), Category("scifi", "SF"), Category("fantasy", "판타지"),
+        Category("tale", "동화"), Category("festival", "축제"), Category("nostalgia", "추억"), Category("countryside", "시골"),
+        Category("desert", "사막"), Category("jurassic", "쥐라기"), Category("medieval", "중세"), Category("city", "도시"),
         Category("etc", "기타"),
     )
     private val IMG = setOf("jpg", "jpeg", "png", "webp")
@@ -83,11 +87,12 @@ object Catalog {
             if (f.w <= 0 || f.h <= 0) fillSize(ctx, f, kind)
             if (f.h <= 0 || kotlin.math.abs(f.w - 2 * f.h) > f.h / 50 || f.w < 2048) continue   // equirectangular 2:1 only
             val (themeId, title, cat) = describe(ctx, f.name)
+            val type = typeOf(kind, themeId, f.name)
             val b = base(f.name)
             out[key] = Item(key, themeId, title, cat, kind, f.uri, f.name, null, f.w, f.h,
-                audio = if (kind == Item.Kind.PHOTO) (audioByBase[f.group + "|" + b] ?: audioByBase["*|" + b]) else null)
+                audio = if (kind == Item.Kind.PHOTO) (audioByBase[f.group + "|" + b] ?: audioByBase["*|" + b]) else null, type = type)
         }
-        val items = out.values.sortedWith(compareBy({ categories.indexOfFirst { c -> c.id == it.category } }, { it.themeId }, { it.kind }, { it.name }))
+        val items = out.values.sortedWith(compareBy({ it.type }, { categories.indexOfFirst { c -> c.id == it.category } }, { it.themeId }, { it.name }))
         val msg = when {
             items.isEmpty() -> "아직 360° 사진·영상이 없습니다.\n" +
                 "• Google Drive 에서 사진(.jpg)·소리(.m4a)·영상(.mp4)을 헤드셋으로 다운로드한 뒤 🔄 새로고침을 누르세요 (사진 및 동영상·음악 및 오디오 접근 허용 필요).\n" +
@@ -111,10 +116,12 @@ object Catalog {
                     val f = File(dir, e.getString("file"))
                     if (!f.exists()) continue
                     val key = f.name.lowercase()
-                    out[key] = Item(key, t.getString("id"), t.getString("ko") + " " + (j + 1), t.getString("category"), kind,
+                    val no = Regex("_[pv](\\d+)").find(base(f.name).removePrefix(t.getString("id")))?.groupValues?.get(1) ?: "${j + 1}"
+                    out[key] = Item(key, t.getString("id"), t.getString("ko") + " " + no, t.getString("category"), kind,
                         Uri.fromFile(f), f.name, File(dir, e.getString("thumb")).takeIf { it.exists() }?.let { Uri.fromFile(it) },
                         e.getInt("width"), e.getInt("height"),
-                        audio = e.optString("audio", "").takeIf { it.isNotEmpty() }?.let { File(dir, it) }?.takeIf { it.exists() }?.let { Uri.fromFile(it) })
+                        audio = e.optString("audio", "").takeIf { it.isNotEmpty() }?.let { File(dir, it) }?.takeIf { it.exists() }?.let { Uri.fromFile(it) },
+                        type = typeOf(kind, t.getString("id"), f.name))
                 }
             }
         }
@@ -196,6 +203,10 @@ object Catalog {
         }
         return Triple(id, title, cat)
     }
+
+    /** "aurora_p3.mp4" is a panorama photo with sound, "aurora_v3.mp4" a moving panorama */
+    private fun typeOf(kind: Item.Kind, themeId: String, name: String) =
+        if (kind == Item.Kind.PHOTO || Regex("^_p\\d+").containsMatchIn(base(name).removePrefix(themeId))) Item.Type.PHOTO else Item.Type.VIDEO
 
     private fun ext(n: String) = n.substringAfterLast('.', "").lowercase()
     /** base name used to pair a photo with its sound; tolerates "(1)" copies made by repeated downloads */

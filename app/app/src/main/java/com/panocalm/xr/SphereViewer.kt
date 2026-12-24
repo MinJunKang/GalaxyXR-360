@@ -52,6 +52,7 @@ class SphereViewer(private val ctx: Context, private val session: Session, priva
     private var userPaused = false
     private var watchdog: Job? = null
     private var videoUri: Uri? = null
+    private var photo = false
     private var videoLoops = 0
     private var lastPos = -1L
     private var stuckMs = 0L
@@ -159,6 +160,7 @@ class SphereViewer(private val ctx: Context, private val session: Session, priva
         view = Quaternion.Identity; applyView()   // every item starts facing its front
         try { e.addComponent(InteractableComponent.create(session) { ev -> onSphereInput(ev) }) } catch (t: Throwable) { /* drag pad on the panel still works */ }
         userPaused = false; recoveries = 0; videoLoops = 0; startedAt = System.currentTimeMillis()
+        photo = item.type == Item.Type.PHOTO
         startWatchdog()
         when (item.kind) {
             Item.Kind.VIDEO -> { videoUri = item.uri; startVideo(e, item.uri) }
@@ -264,7 +266,7 @@ class SphereViewer(private val ctx: Context, private val session: Session, priva
                     if (m != null && !m.isPlaying) { recoveries++; m.resume() }
                 }
                 val sec = (System.currentTimeMillis() - startedAt) / 1000
-                val what = if (p != null) "▶ 영상(${videoLoops + 1}번째)" else if (m != null) "🔊 소리(${m.passes + 1}번째)" else ""
+                val what = if (p != null) "▶ ${if (photo) "사진" else "영상"}(${videoLoops + 1}번째)" else if (m != null) "🔊 소리(${m.passes + 1}번째)" else ""
                 if (what.isNotEmpty()) onPlayInfo("$what " + (if (userPaused) "일시정지" else "재생 중") +
                     " · ${sec / 60}:${"%02d".format(sec % 60)}" + (if (recoveries > 0) " · 자동 재시작 ${recoveries}회" else ""))
             }

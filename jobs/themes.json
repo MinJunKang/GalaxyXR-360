@@ -1111,5 +1111,180 @@
     "riverside city around, a riverside path below, a night sky above"
    ]
   ]
+ },
+ {
+  "id": "capybara_pond",
+  "category": "animals",
+  "ko": "카피바라 연못"
+ },
+ {
+  "id": "giraffe_breakfast",
+  "category": "animals",
+  "ko": "기린과 아침을"
+ },
+ {
+  "id": "baby_penguins",
+  "category": "animals",
+  "ko": "아기 펭귄 놀이터"
+ },
+ {
+  "id": "butterfly_forest",
+  "category": "animals",
+  "ko": "백만 나비의 숲"
+ },
+ {
+  "id": "sled_dogs",
+  "category": "animals",
+  "ko": "썰매개 캠프"
+ },
+ {
+  "id": "cat_alley",
+  "category": "animals",
+  "ko": "고양이 골목"
+ },
+ {
+  "id": "alpaca_village",
+  "category": "animals",
+  "ko": "알파카 마을"
+ },
+ {
+  "id": "mammoth_steppe",
+  "category": "animals",
+  "ko": "매머드 평원"
+ },
+ {
+  "id": "aquarium_tunnel",
+  "category": "underwater",
+  "ko": "고래상어 수족관"
+ },
+ {
+  "id": "deep_sea_base",
+  "category": "underwater",
+  "ko": "심해 탐사 기지"
+ },
+ {
+  "id": "under_ice",
+  "category": "underwater",
+  "ko": "남극 얼음 아래"
+ },
+ {
+  "id": "coral_spawning",
+  "category": "underwater",
+  "ko": "산호가 알 낳는 밤"
+ },
+ {
+  "id": "ocean_ring_falls",
+  "category": "wonder",
+  "ko": "바다 한가운데 폭포"
+ },
+ {
+  "id": "balloon_valley",
+  "category": "wonder",
+  "ko": "열기구 계곡"
+ },
+ {
+  "id": "lava_lake",
+  "category": "wonder",
+  "ko": "용암 호수"
+ },
+ {
+  "id": "stone_pillars",
+  "category": "wonder",
+  "ko": "구름 위 돌기둥"
+ },
+ {
+  "id": "sleeping_robot",
+  "category": "scifi",
+  "ko": "잠든 거대 로봇"
+ },
+ {
+  "id": "cloud_dragon",
+  "category": "fantasy",
+  "ko": "구름 산의 용"
+ },
+ {
+  "id": "ice_palace",
+  "category": "fantasy",
+  "ko": "얼음 궁전"
+ },
+ {
+  "id": "season_doors",
+  "category": "fantasy",
+  "ko": "사계절의 문"
+ },
+ {
+  "id": "balloon_houses",
+  "category": "fantasy",
+  "ko": "풍선에 매달린 마을"
+ },
+ {
+  "id": "melon_soda",
+  "category": "tale",
+  "ko": "멜론소다 속으로"
+ },
+ {
+  "id": "bubble_bath",
+  "category": "tale",
+  "ko": "거품 목욕탕"
+ },
+ {
+  "id": "birthday_cake",
+  "category": "tale",
+  "ko": "촛불 켠 케이크"
+ },
+ {
+  "id": "paper_sea",
+  "category": "tale",
+  "ko": "종이 바다"
+ },
+ {
+  "id": "yarn_farm",
+  "category": "tale",
+  "ko": "털실 양 목장"
+ },
+ {
+  "id": "chocolate_workshop",
+  "category": "tale",
+  "ko": "초콜릿 공방"
+ },
+ {
+  "id": "fire_rain",
+  "category": "festival",
+  "ko": "불꽃비 낙화놀이"
+ },
+ {
+  "id": "sea_fireworks",
+  "category": "festival",
+  "ko": "밤바다 불꽃놀이"
+ },
+ {
+  "id": "christmas_village",
+  "category": "festival",
+  "ko": "크리스마스 마을"
+ },
+ {
+  "id": "giant_kites",
+  "category": "festival",
+  "ko": "고래 연 바닷가"
+ },
+ {
+  "id": "stadium_lights",
+  "category": "festival",
+  "ko": "밤의 경기장"
+ },
+ {
+  "id": "summer_valley",
+  "category": "nostalgia",
+  "ko": "한여름 계곡"
+ },
+ {
+  "id": "steam_station",
+  "category": "nostalgia",
+  "ko": "간이역 증기기관차"
+ },
+ {
+  "id": "dyed_cloths",
+  "category": "nostalgia",
+  "ko": "쪽빛 천 언덕"
  }
 ]
