@@ -9,4 +9,5 @@ env_flux3/bin/python scripts/pano_video_h3.py --shard $shard --only "$only" > ${
 trap "kill $h3 2>/dev/null; exit" INT TERM
 while kill -0 $h3 2>/dev/null; do env_flashvsr/bin/python scripts/pano_upscale.py --shard $shard --only "$only" >> $L 2>&1; sleep 30 & wait $!; done
 env_flashvsr/bin/python scripts/pano_upscale.py --shard $shard --only "$only" >> $L 2>&1
+for f in out/pano_h3/*.json; do grep -q '"ok": false' $f && echo "REFUSED $(basename $f .json)" >> $L; done       # no try passed the checks: no mp4, see README
 echo VIDEOS_DONE >> $L

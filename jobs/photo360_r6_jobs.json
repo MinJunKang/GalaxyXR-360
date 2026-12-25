@@ -1,0 +1,228 @@
+{
+ "alpaca_village_p1": {
+  "image": "out/photo_src_r6/alpaca_village_p1_1.png",
+  "caption": "a stone walled village yard high in the andes in clear morning sun; ahead three fluffy alpacas, white, brown and grey, with bright wool tassels on their ears, a sharp snow peak behind them; all around mud brick houses with thatched roofs and blue doors, two more alpacas on straw, baskets of red and yellow corn, thick skeins of coloured wool on the wall, a smoking clay oven, green terraces behind; below short grass and flat stones; above branches of an old pepper tree with pink berries and a deep blue sky with small clouds",
+  "seed": 7012
+ },
+ "alpaca_village_p2": {
+  "image": "out/photo_src_r6/alpaca_village_p2_2.png",
+  "caption": "a high andean pass of golden grass under mountains striped in red, yellow, turquoise and violet in late afternoon light; ahead two white alpacas and a brown calf with red wool collars graze beside a small clear lake; all around rainbow coloured slopes, two more alpacas near a stone shepherd hut with a thatched roof and a thin line of smoke, low stone walls, cushions of yellow flowers, a white glacier peak behind; below short golden grass and small flat stones; above a huge blue sky with tall white clouds",
+  "seed": 7013
+ },
+ "aquarium_tunnel_p1": {
+  "image": "out/photo_src_r6/aquarium_tunnel_p1_0.png",
+  "caption": "inside a walk-through glass tunnel under a giant bright blue aquarium; ahead a big spotted whale shark, seen whole from the side, swims in the water beyond the clear curved glass; all around beyond the glass coral rocks, white sand and loose shoals of silver and yellow fish on the left and right, thin black steel ribs of the tunnel far apart, behind the empty tunnel runs on and curves away; below a flat dark grey stone walkway with soft wavy blue light; above the clear glass arch, blue water and sun rays from the bright water surface",
+  "seed": 7016
+ },
+ "aquarium_tunnel_p2": {
+  "image": "out/photo_src_r6/aquarium_tunnel_p2_2.png",
+  "caption": "a round glass room inside a giant aquarium of a flooded amazon forest in golden green light; ahead a big gentle grey manatee floats beyond the clear glass beside green water plants; all around sunken tree trunks with mossy roots, a long silver and red arapaima fish on the left, shoals of small neon blue fish, two spotted river rays over pale sand on the right, a glass tunnel mouth behind; below a smooth stone floor with wavy green light; above a clear glass dome and round lily pads floating on the shining water surface",
+  "seed": 7017
+ },
+ "baby_penguins_p1": {
+  "image": "out/photo_src_r6/baby_penguins_p1_1.png",
+  "caption": "a wide field of firm white snow in antarctica on a clear sunny day; ahead four fluffy grey emperor penguin chicks with white faces and black eyes, each a little apart from the next; all around two tall calm adult penguins with golden necks, one chick resting on its belly, small groups of penguins far away, blue ice cliffs, behind a huge iceberg with a smooth round arch in the frozen sea; below clean packed snow with tiny footprints; above a pale blue sky with a bright sun and long feather clouds",
+  "seed": 7004
+ },
+ "baby_penguins_p2": {
+  "image": "out/photo_src_r6/baby_penguins_p2_2.png",
+  "caption": "a wide bright cave of glowing blue ice, open to a calm antarctic bay in golden morning sun; ahead three fluffy grey penguin chicks on a low snow bank beside a clear turquoise pool, the golden sky and white icebergs shining through the big opening; all around smooth rippled walls of blue ice, a tall adult penguin with a golden neck and one chick on the left, soft snow ledges, a second sunlit opening behind; below flat packed snow; above a high wavy ceiling of clear blue ice full of water reflections",
+  "seed": 7005
+ },
+ "butterfly_forest_p1": {
+  "image": "out/photo_src_r6/butterfly_forest_p1_1.png",
+  "caption": "a high mountain fir forest in mexico in late morning sun; ahead one giant old fir some metres away, its trunk and hanging branches covered with orange and black monarch butterflies, many with wide open wings; all around more tall firs with orange butterfly clusters on bending branches, slanting sun rays, thin blue haze, bushes with yellow flowers, a mossy fallen trunk with butterflies on it behind; below soft green moss and fir needles with small red sage flowers; above dark green crowns with orange butterflies high up and a deep blue sky between them",
+  "seed": 7006
+ },
+ "butterfly_forest_p2": {
+  "image": "out/photo_src_r6/butterfly_forest_p2_1.png",
+  "caption": "a sunny rainforest glade with huge green leaves and warm mist after rain; ahead a giant old tree with wide mossy roots, a few large shining blue butterflies resting on its bark with wide open wings; all around tall tree ferns, red heliconia flowers, pink orchids on the trunks, more blue butterflies on broad leaves, a shallow brook over flat stones behind; below moss and smooth wet stone; above a high bright leaf canopy with hanging vines and golden sun rays",
+  "seed": 7007
+ },
+ "capybara_pond_p1": {
+  "image": "out/photo_src_r6/capybara_pond_p1_1.png",
+  "caption": "a flat sun warmed rock at the edge of a small green pond in an orange grove at noon; ahead a big brown capybara rests half in the water with half closed eyes, a small yellow bird on its head; all around four more capybaras spaced apart in the shallows, one pup beside its mother, floating oranges, a few fluffy ducklings, reeds and wild flowers on the grassy bank behind; below smooth bare stone and clear water over round pebbles; above orange tree branches with ripe fruit, white blossom and bright sun between the leaves",
+  "seed": 7000
+ },
+ "capybara_pond_p2": {
+  "image": "out/photo_src_r6/capybara_pond_p2_2.png",
+  "caption": "the grassy shore of a wide tropical lagoon at golden sunset, its water covered with giant round lily pads and big white lily flowers; ahead a capybara mother with two pups rests on short grass at the water edge; all around old trumpet trees full of pink blossom, two more capybaras in the shallows, a white egret on a fallen trunk, tall papyrus, a blue and yellow macaw on a low branch behind; below soft grass with pink petals; above blossoming branches and glowing peach clouds",
+  "seed": 7001
+ },
+ "cat_alley_p1": {
+  "image": "out/photo_src_r6/cat_alley_p1_2.png",
+  "caption": "a sunny whitewashed lane on a mediterranean island at noon; ahead a ginger cat stretches out on wide white steps, a strip of bright blue sea shining behind it; all around blue doors and shutters, a grey tabby on a blue chair, a black and white cat on a low wall, a white cat on a window sill, basil in clay pots, big pink bougainvillea, a long white curtain in a doorway, a white arch over the lane behind; below smooth pale paving stones; above a wooden pergola with pink flowers and deep blue sky",
+  "seed": 7010
+ },
+ "cat_alley_p2": {
+  "image": "out/photo_src_r6/cat_alley_p2_1.png",
+  "caption": "a lamp lit stone lane of an old bazaar town at blue hour; ahead a big cream coloured longhaired cat rests on a stack of red carpets under many glowing glass lamps; all around soft old carpets hanging on the walls, a tabby on a velvet cushion, a black cat on a bench, a ginger kitten in a basket, copper pots, a steaming kettle on a small stove, ivy, an archway with golden light behind; below worn shining cobblestones; above round glass lamps in red, blue and amber and a strip of deep blue sky",
+  "seed": 7011
+ },
+ "christmas_village_p2": {
+  "image": "out/photo_src_r6/christmas_village_p2_2.png",
+  "caption": "the snowy yard of a red wooden stable at the edge of a small northern village on a sunny Christmas morning; ahead three reindeer with antlers and red harnesses with small bells rest spaced apart beside a big red wooden sleigh full of plain wrapped presents; all around young fir trees with red baubles and golden ribbons, the open stable with straw and a large green wreath, snowy cottages with smoking chimneys behind, sunlit white hills; below smooth fresh snow with a little straw; above a clear blue sky with a few soft clouds",
+  "seed": 7053
+ },
+ "cloud_dragon_p1": {
+  "image": "out/photo_src_r6/cloud_dragon_p1_2.png",
+  "caption": "a wide flat rock terrace among mountain peaks in a sea of clouds at peach colored sunrise; ahead the huge head of a sleeping East Asian dragon rests on the stone, gentle smiling face, closed eyes, long whiskers, soft cream mane, golden antler like horns; all around broad arches of its jade and blue scaled body rise from the clouds between the peaks, crooked old pines, a small red pavilion on a rock; below smooth warm stone with patches of moss; above pine branches and a glowing pink and gold sky",
+  "seed": 7024
+ },
+ "cloud_dragon_p2": {
+  "image": "out/photo_src_r6/cloud_dragon_p2_1.png",
+  "caption": "a green hilltop between round tea hills on a bright summer morning; ahead a giant gentle dragon made completely of dense white cloud floats low above the tea bushes, round friendly face, big calm dark eyes, curled cloud mane, small cloud horns; all around its long puffy cloud body winds between the hills, soft curved bands of tea bushes, one tall camphor tree, white fog in the valleys, far blue mountains; below short grass with clover; above a deep blue sky with small round clouds",
+  "seed": 7025
+ },
+ "coral_spawning_p1": {
+  "image": "out/photo_src_r6/coral_spawning_p1_1.png",
+  "caption": "a tropical reef under water on a calm summer night, bright silver blue moonlight everywhere; ahead a huge dome shaped coral glows pink, a soft curtain of small pink pearls rising from it toward the surface; all around branching corals and wide table corals in teal and violet, more pale pink curtains far away, soft lilac corals, two sleepy parrotfish at a ledge behind; below white sand with ripples of moonlight and a blue starfish; above the shining water surface with a large round silver moon behind it",
+  "seed": 7068
+ },
+ "coral_spawning_p2": {
+  "image": "out/photo_src_r6/coral_spawning_p2_1.png",
+  "caption": "a round sandy clearing between giant corals under water at dusk, warm orange and violet light in the sea; ahead a large green sea turtle rests on the sand beside a broad table coral, a soft curtain of small orange pearls rising behind it; all around golden staghorn corals, tall purple sea fans, rounded rose coloured coral hills, five small yellow fish under a ledge behind; below pale rippled sand with warm light; above a glowing violet and orange water surface with far pale pearls gathered like clouds",
+  "seed": 7069
+ },
+ "deep_sea_base_p1": {
+  "image": "out/photo_src_r6/deep_sea_base_p1_1.png",
+  "caption": "the round glass lounge of a cozy research station on the deep ocean floor; ahead behind the curved glass tall golden mineral chimneys pour out thick pale clouds of hot water in warm lamp light; all around wide clear glass with a few broad white frames, gardens of red sea lilies and white corals, two round yellow submarines, another glowing dome, low blue sofas and green plants inside; below a smooth pale floor; above the glass roof, deep blue water and three softly glowing jellyfish",
+  "seed": 7028
+ },
+ "deep_sea_base_p2": {
+  "image": "out/photo_src_r6/deep_sea_base_p2_1.png",
+  "caption": "a pale sandy garden on the deep ocean floor in the warm light of a nearby station; ahead three large pink dumbo octopuses with round bodies and ear like fins hover well apart above a golden vase sponge; all around tall white glass sponges, pink feathery sea lilies, soft orange corals, a round yellow submarine resting on the sand, a white dome with amber windows; below smooth pale sand with a few round stones; above deep blue water with wide soft lamp beams and a large glowing jellyfish",
+  "seed": 7029
+ },
+ "giraffe_breakfast_p1": {
+  "image": "out/photo_src_r6/giraffe_breakfast_p1_0.png",
+  "caption": "the bright round breakfast room of a clay house on the african savanna in early morning; ahead a giraffe holds its big gentle head through a tall open arch behind a small table with fruit, bread and flowers; all around more wide arches with white linen curtains, a second giraffe at the arch on the left, a third at the arch behind, wicker chairs, ochre walls, acacia trees and misty blue hills outside; below a smooth red clay floor with long patches of sun; above a high thatched roof with dark wooden beams",
+  "seed": 7002
+ },
+ "giraffe_breakfast_p2": {
+  "image": "out/photo_src_r6/giraffe_breakfast_p2_2.png",
+  "caption": "a broad wooden terrace among the flat green crowns of acacia trees at golden sunset; ahead two giraffes, well apart, reach their calm faces over a thick log railing beside a leafy branch; all around tree crowns at eye height, a third giraffe on the right, big cushions, clay pots with red flowers, lit brass lanterns, a round thatched hut with warm light behind, a far snow capped mountain over the golden plain; below wide solid planks; above acacia branches with a few round woven bird nests and pink and orange clouds",
+  "seed": 7003
+ },
+ "ice_palace_p1": {
+  "image": "out/photo_src_r6/ice_palace_p1_0.png",
+  "caption": "a great round palace hall carved out of natural turquoise sea ice, below the level of the sea; ahead a huge arched wall of ice as clear as glass with three white belugas hovering in the blue water behind it; all around rough carved ice columns, more clear ice arches with the pale shapes of far belugas, niches with thick warm candles, a broad curved ice stairway behind; below a polished ice floor with frozen white patterns; above a high vaulted ice dome glowing turquoise with sunlight",
+  "seed": 7046
+ },
+ "ice_palace_p2": {
+  "image": "out/photo_src_r6/ice_palace_p2_1.png",
+  "caption": "the wide snowy terrace of an ancient palace of natural sea ice at a calm arctic bay in pink sunset light; ahead three white belugas rest upright in the still water with their round smiling heads above the surface; all around great rough ice arches shining in rose and gold, a few low ice floes, large ice lanterns with candles inside, rounded palace towers of blue ice behind; below flat firm snow; above long pink and orange clouds in a pale violet sky",
+  "seed": 7047
+ },
+ "mammoth_steppe_p1": {
+  "image": "out/photo_src_r6/mammoth_steppe_p1_0.png",
+  "caption": "a snowy ice age grassland on a bright cold morning; ahead a woolly mammoth mother with long curved tusks and her small calf, warm light on their brown hair, the low sun beside them in a wide ring of light with a small rainbow spot on each side; all around golden dry grass sticking out of the snow, a big shaggy mammoth on the right, two wild horses behind, a frozen blue river, a far glacier edge; below wind shaped snow with large round footprints; above a pale blue sky with thin white veil clouds",
+  "seed": 7014
+ },
+ "mammoth_steppe_p2": {
+  "image": "out/photo_src_r6/mammoth_steppe_p2_0.png",
+  "caption": "a blooming ice age river meadow on a warm summer evening; ahead a brown woolly mammoth and its calf drink at the edge of a clear shallow river, their shapes mirrored in golden water; all around purple, yellow and white wild flowers, a giant deer with huge wide antlers on the left bank, two more mammoths far away in high grass, low birch bushes, a shining blue glacier wall with thin waterfalls behind; below short grass and flat river stones; above big soft clouds lit in gold and rose",
+  "seed": 7015
+ },
+ "melon_soda_p1": {
+  "image": "out/photo_src_r6/melon_soda_p1_0.png",
+  "crop": [
+   0.1,
+   0.2,
+   0.82,
+   0.92
+  ],
+  "caption": "underwater photograph inside clear green melon soda, the whole view is under the green liquid, no horizon and no air anywhere, bright afternoon sun shining through the soda; ahead a clear ice cube with white cracks, as big as a house, glows in the sun; all around more huge clear ice cubes hanging far apart in the green liquid, broad pearly columns of fizz rising between them, behind one thick striped red straw like a tower; below pale green depth with soft wavy light; above the bright silvery underside of the soda surface with the white underside of melting vanilla ice cream and one big red cherry",
+  "seed": 7036
+ },
+ "sled_dogs_p1": {
+  "image": "out/photo_src_r6/sled_dogs_p1_0.png",
+  "caption": "a sled dog camp on a snowy arctic plain under a low pink sun; ahead a blue eyed grey husky and a fluffy white samoyed rest on golden straw with a gap between them; all around one more husky on a straw bed, a small puppy on a reindeer hide, two wooden sleds with fur blankets, frosted birch trees, a cone shaped hide tent with warm light inside and a smoking top behind; below firm trampled snow with paw prints; above a pale pink and lavender sky with long softly glowing clouds",
+  "seed": 7008
+ },
+ "sled_dogs_p2": {
+  "image": "out/photo_src_r6/sled_dogs_p2_1.png",
+  "caption": "a soft green meadow above an iceberg bay in greenland on a sunny summer day; ahead a grey and white husky mother rests in the grass with three fluffy puppies spaced around her, big white icebergs on deep blue water beyond them; all around white cotton grass and purple fireweed, two older huskies on flat warm rocks, an old wooden sled, red, yellow and blue wooden houses on the slope behind; below short green grass with small white flowers; above a wide clear sky with a few bright clouds",
+  "seed": 7009
+ },
+ "sleeping_robot_p1": {
+  "image": "out/photo_src_r6/sleeping_robot_p1_2.png",
+  "caption": "a wide summer meadow full of daisies, red poppies and blue cornflowers; ahead a giant friendly robot as tall as a house sleeps against a grassy hill, round pear shaped body in cream and mint green enamel, closed eyelids, a soft amber light behind a round chest window, flowering vines over its shoulders, two rabbits beside its big round foot; all around a small pond with reeds, a low stone bridge, round haystacks, an old oak, far green mountains; below clover and low grass; above big white clouds and a few leafy oak branches",
+  "seed": 7022
+ },
+ "sleeping_robot_p2": {
+  "image": "out/photo_src_r6/sleeping_robot_p2_2.png",
+  "caption": "the white beach of a calm lagoon in a pink and violet dusk; ahead a giant friendly robot naps on its belly in the shallow water like a small island, its big round head resting on the sand, closed eyelids, a gentle smile, two amber cheek lamps, its sky blue and cream back covered with grass and three palm trees; all around low green hills, leaning palms, yellow hibiscus bushes, two sea turtles on the sand, a small wooden boat, shining tide pools; below smooth pale sand; above glowing pink clouds and the first stars",
+  "seed": 7023
+ },
+ "solar_system_p1_new": {
+  "image": "out/photo_src_r6/solar_system_p1_new_1.png",
+  "caption": "the volcanic moon io, a wide plain of yellow, orange and white sulfur; ahead three huge volcanoes throw tall glowing fountains of orange lava and giant umbrella shaped blue violet plumes into the black sky, the gigantic banded planet jupiter stands low behind them; all around smooth ochre and white sulfur hills, dark lava rivers with glowing cracks, more plumes far away on the horizon; below cracked yellow sulfur crust; above a black sky full of stars",
+  "seed": 7900
+ },
+ "under_ice_p1": {
+  "image": "out/photo_src_r6/under_ice_p1_0.png",
+  "caption": "underwater photograph taken by a diver deep below the sea ice, the whole view is submerged in bright crystal clear turquoise water, no horizon and no air anywhere; ahead a plump spotted weddell seal with a round friendly face floats under water in a wide shaft of sunlight that falls through a round hole in the ice far above; all around glowing white icicles of sea ice hang down from the ceiling, more shafts of sunlight slant through the blue water, a second spotted seal swims behind; below a flat pale seabed under water with pink anemones, red starfish and white sponges; above a closed luminous light blue ceiling of ice with silver pools of trapped air",
+  "seed": 7066
+ },
+ "under_ice_p2": {
+  "image": "out/photo_src_r6/under_ice_p2_1.png",
+  "caption": "underwater photograph taken by a diver beside the submerged side of a giant antarctic iceberg, the whole view is under water, no horizon and no air anywhere; ahead three plump emperor penguins dive well apart through clear sunlit blue water, bodies stretched out level and flippers spread, in front of a wide arch of smooth glowing blue ice; all around sculpted white and turquoise ice walls with soft round hollows, broad sun rays slanting down through the blue water, a smaller rounded iceberg hanging in the water behind; below a broad pale shelf of ice a few metres down with soft wavy light on it, dark blue depth beyond; above the glittering underside of the sea surface seen from below, bright with sunlight",
+  "seed": 7067
+ },
+ "yarn_farm_p1": {
+  "image": "out/photo_src_r6/yarn_farm_p1_1.png",
+  "caption": "a wide farm meadow knitted completely from wool, a finely made handmade miniature set in soft morning light; ahead three chubby cream coloured knitted sheep with button noses rest spaced apart beside a broad brook of shiny blue yarn; all around rolling hills of green and mustard knitting, big round pompom trees, large felt flowers, a felt cottage with a stitched red roof behind; below a thick cable knit meadow with soft woollen loops; above the whole sky down to the horizon on every side is one plain pale peach felt cloth with fat cotton wool clouds and a round yellow felt sun, no real sky",
+  "seed": 7044
+ },
+ "yarn_farm_p2": {
+  "image": "out/photo_src_r6/yarn_farm_p2_1.png",
+  "caption": "the inside of a big farm barn knitted completely from wool at night, a finely made handmade miniature set in warm lantern light; ahead a ginger knitted cat as big as a wagon sleeps curled up on a heap of golden yarn hay; all around thick brown knitted posts, giant yarn balls in red, blue and cream, two plump knitted hens on a nest, two large glowing felt lanterns, behind a wide open door to a moonlit field of yarn wheat; below a flat woven wool floor; above round knitted beams with felt garlands",
+  "seed": 7045
+ },
+ "ocean_ring_falls_p2": {
+  "image": "out/photo_src_r6/ocean_ring_falls_p2_0.png",
+  "caption": "a small white sand island in a turquoise lagoon at the bottom of a giant round opening in the ocean at noon; ahead a tall shining curtain of sea water falls into the lagoon behind two leaning coconut palms; all around more wide white waterfalls over dark mossy rock, hanging green vines, a small sea cave with blue light, an old wooden rowing boat on the sand; below smooth white sand and shallow clear water; above the bright round rim with falling water, a broad sunbeam and a circle of blue sky",
+  "seed": 7019
+ },
+ "stone_pillars_p1": {
+  "image": "out/photo_src_r6/stone_pillars_p1_0.png",
+  "caption": "a broad wet rock terrace high among thousands of slender sandstone pillars on a clear morning after rain; ahead three immense pillars with small green pines on their tops rise out of white clouds; all around more pillars fading in blue layers, a thin waterfall, a low stone wall with soft green moss, an old pine with a few red ribbons; below flat wet stone with shallow puddles; above a washed blue sky with torn clouds, soft sun shafts and one hanging pine branch",
+  "seed": 7030
+ },
+ "paper_sea_p1": {
+  "image": "out/photo_src_r6/paper_sea_p1_1.png",
+  "caption": "a night sea made completely of cut and folded paper, a finely made handmade miniature set in soft warm light; ahead a big smiling indigo paper whale between layers of cut paper waves, beside it a white paper lighthouse with a warm lamp inside; all around rows of navy, teal and cream paper waves, a few folded paper sailboats, paper islands with folded trees, layered coral coloured paper mountains behind; below the blank cream paper page of a giant open book; above a round glowing paper moon, a few paper stars and thick cardboard clouds",
+  "seed": 7042
+ },
+ "melon_soda_p2": {
+  "image": "out/photo_src_r6/melon_soda_p2_1.png",
+  "caption": "the wide white marble counter of a seaside cafe in late afternoon sun, like a plain between soda glasses as tall as towers; ahead a giant glass of fizzing emerald melon soda with ice and vanilla ice cream shines like a lantern; all around glass towers of ruby strawberry, blue lemon and orange soda standing far apart, glossy red cherries as big as boulders, behind an open window with a white curtain and the glittering summer sea; below smooth marble with pools of coloured light; above a cream coloured ceiling with pale wooden beams",
+  "seed": 7037
+ },
+ "bubble_bath_p1": {
+  "image": "out/photo_src_r6/bubble_bath_p1_1.png",
+  "caption": "a wide sea of warm turquoise bath water in a giant white enamel bathtub in golden evening light; ahead a glossy yellow rubber duck as big as a boat floats before a silver tap pouring water like a waterfall; all around snow white foam mountains with a few large rainbow soap bubbles resting on them, a mint and a pink rubber duck, behind a wooden toy sailboat before the tub rim like a far coast; below a broad sponge raft; above soft steam, pale tiles and a big frosted window full of golden light",
+  "seed": 7038
+ },
+ "bubble_bath_p2": {
+  "image": "out/photo_src_r6/bubble_bath_p2_1.png",
+  "caption": "a moonlit bay of lilac milk bath water inside a huge copper bathtub at night; ahead a round blue rubber whale toy as big as a boat with a low soft fountain of water running from its back; all around hills of pale violet foam, five candles as tall as lighthouses burning on the copper rim, lavender blossoms like small islands, behind a wide wooden bath shelf with folded white towels; below smooth lilac water with thin white foam; above steam, a deep blue ceiling and a great round window with a bright full moon",
+  "seed": 7039
+ },
+ "birthday_cake_p1": {
+  "image": "out/photo_src_r6/birthday_cake_p1_2.png",
+  "caption": "the wide white cream top of a giant birthday cake in a cosy evening room, everything real cream, sugar and fruit; ahead a glazed strawberry as big as a car shines bright red, a tall pastel candle burning behind it; all around striped candles as tall as street lamps far apart, whipped cream hills, blueberries like boulders, mint leaves like small palms, behind a hill of pink and mint macarons; below smooth white cream with some silver sugar pearls; above softly shining balloons under a warm ceiling, a far soft veil of falling powdered sugar",
+  "seed": 7040
+ },
+ "birthday_cake_p2": {
+  "image": "out/photo_src_r6/birthday_cake_p2_2.png",
+  "caption": "a sunny valley between the tiers of a giant chocolate birthday cake, everything real cake, cream and chocolate; ahead a broad curtain of melted milk chocolate flows over a cake terrace into a round glossy chocolate pool; all around soft cliffs of dark sponge with layers of cherry and cream, raspberries as big as boulders, whipped cream hills, golden caramel arches, behind three thick candles burning on a low ledge; below a smooth floor of pale milk chocolate; above pink cotton candy clouds in warm afternoon light",
+  "seed": 7041
+ },
+ "stadium_lights_p1": {
+  "image": "out/photo_src_r6/stadium_lights_p1_2.png",
+  "caption": "the middle of a green lawn in a colossal empty stadium at night; ahead a large plain golden cup shines on a low round white stage; all around a low plain white wall, dark empty stands covered with countless small warm white and gold lights like a starry sky, tall glowing gates, wide soft light beams in thin haze, a soft curtain of golden confetti before the far stands; below short bright grass with a few gold paper flakes; above the open oval of the roof, its glowing rim and a deep blue night sky",
+  "seed": 7032
+ }
+}

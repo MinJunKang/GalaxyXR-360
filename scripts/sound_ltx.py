@@ -2,13 +2,13 @@
 Replaces HunyuanVideo-Foley (its license leaves out South Korea). No cross-fade: the sound is a ring like the clips of pano_video_ltx.py, --seconds long.
 CLAP listens to every result; a sound with forbidden things in it, or far from the wished sound, is made again with another seed (at most --tries, the best one stays).
   env_flux3/bin/python scripts/sound_ltx.py [--only NAME,NAME] [--shard 0/2] [--seconds 60]
-Input: jobs/pano_photos.json and the panorama of each scene. Output: out/pano_sound/NAME.wav (48 kHz stereo, -20 LUFS, peaks limited) and NAME.json."""
+Input: jobs/pano_photos.json (or the moving clips, see resound.py) and the panorama of each scene. Output: out/pano_sound/NAME.wav (48 kHz stereo, -20 LUFS, peaks limited) and NAME.json."""
 import argparse, json, os, subprocess, sys, time
 from pathlib import Path
 import numpy as np, torch
 from PIL import Image
 ROOT = Path('/workspace/code/pano_xr'); sys.path.insert(0, str(ROOT / 'scripts'))
-from pano_video_ltx import CELL, FPS, LATENTS, LORAS, MC, SIGMAS, SOUND, Pictures, Ring, encode_text, full_prompt, ring_sound
+from pano_video_ltx import CELL, FPS, LATENTS, LORAS, MC, SIGMAS, SOUND, Pictures, Ring, encode_text, full_prompt, pano_of, ring_sound
 Image.MAX_IMAGE_PIXELS = None
 W, H = 768, 384                                      # the picture only guides the sound
 MATCH = .3                                            # what the finished sounds of the first photos reach
@@ -44,9 +44,9 @@ def main():
     ap.add_argument('--model', default='model-cache/LTX-2.3-Diffusers'); ap.add_argument('--seconds', type=int, default=60, help='a multiple of 12'); ap.add_argument('--tries', type=int, default=4)
     a = ap.parse_args()
     out = ROOT / a.out; out.mkdir(parents=True, exist_ok=True); i, n = map(int, a.shard.split('/')); only = set(filter(None, a.only.split(','))); parts = a.seconds * FPS // (8 * LATENTS); L = parts * LATENTS
-    pano = lambda j: ROOT / 'out/pano_iris' / f"{j['name']}.png"
+    pano = lambda j: pano_of(j) if 'photo' in j else ROOT / 'out/pano_iris' / f"{j['name']}.png"                    # the moving clips begin with a photo of another name
     jobs = [j for j in json.loads((ROOT / a.jobs).read_text()) if not only or j['name'] in only][i::n]
-    jobs = [j for j in jobs if pano(j).exists() and not (out / (j['name'] + '.json')).exists()]
+    jobs = [j for j in jobs if pano(j) and pano(j).exists() and not (out / (j['name'] + '.json')).exists()]
     if not jobs: return print('DONE nothing to do', flush=True)
     from diffusers import LTX2ConditionPipeline
     pipe = LTX2ConditionPipeline.from_pretrained(ROOT / a.model, torch_dtype=torch.bfloat16)

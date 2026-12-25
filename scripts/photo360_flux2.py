@@ -1,7 +1,7 @@
 """360 photos: FLUX 3 perspective image -> ERP control (green canvas, image projected at yaw 0 / pitch 0 with a 90 deg
 rectilinear FOV) -> FLUX.2 klein base 9B + nomadoor 360 ERP outpaint LoRA (2048x1024, base model as the LoRA card requires).
   photo360_flux2.py JOBS.json OUT_DIR [--only a,b] [--steps 50] [--guidance 4.0] [--seeds 2]
-JOBS: {name: {"image": path, "caption": scene text, "seed": int}}. Writes OUT_DIR/<name>__s<k>.png and the control image.
+JOBS: {name: {"image": path, "caption": scene text, "seed": int, "crop": [left, top, right, bottom] as shares, optional}}. Writes OUT_DIR/<name>__s<k>.png and the control image.
 """
 import argparse, json, time
 from pathlib import Path
@@ -48,7 +48,9 @@ def main():
     for name, j in jobs.items():
         if only and name not in only:
             continue
-        ctrl = control_image(Image.open(ROOT / j['image']), fov=a.fov); ctrl.save(out / f'{name}__control.png')
+        im = Image.open(ROOT / j['image'])
+        if 'crop' in j: im = im.crop([int(c * s) for c, s in zip(j['crop'], im.size * 2)])
+        ctrl = control_image(im, fov=a.fov); ctrl.save(out / f'{name}__control.png')
         for k in range(a.seeds):
             f = out / f'{name}__s{k}.png'
             if f.exists():

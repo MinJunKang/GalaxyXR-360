@@ -1,7 +1,7 @@
 # GalaxyXR-360
 
 Galaxy XR(Android XR)에서 보는 **360° 영상·사진 콘텐츠 생성 파이프라인**과 재생 앱 **Calm 360**.
-53개 테마(힐링·바다·우주·SF·사막·시골·쥐라기·중세·판타지·도시)로 소리가 있는 8K 360° mp4를 만듭니다. 작업 목록은 움직이는 영상 212편, 정지 화면 106편입니다.
+88개 테마(힐링·바다·우주·SF·사막·시골·쥐라기·중세·판타지·도시·동물·축제·장난감과 음식 나라)로 소리가 있는 8K 360° mp4를 만듭니다. 작업 목록은 파노라마 영상 282편, 파노라마 사진 106편입니다.
 
 > 상태: 새 파이프라인(아래 첫 부분)으로 만들고 있습니다. 처음 파이프라인은 비교용으로 남겨 두었습니다. 처음 파이프라인의 영상 단계(A14B → CubeComposer → SeedVR2 8K)는 샘플만 확인했습니다.
 
@@ -9,21 +9,25 @@ Galaxy XR(Android XR)에서 보는 **360° 영상·사진 콘텐츠 생성 파�
 
 ### 새 파이프라인: 8K mp4 두 종류 (소리 포함, 끊김 없이 반복)
 
+아래에서 타입 1은 앱의 **파노라마 사진**, 타입 2는 **파노라마 영상**입니다.
+
 | 종류 | 내용 | 규격 |
 |---|---|---|
 | 타입 1 | 360° 이미지 + 생성된 소리 | 8192×4096, 24fps, HEVC, 소리 60초 반복 |
-| 타입 2 | 움직이는 물체가 있는 360° 영상 + 생성된 소리 | 7680×3840, 24fps, 12.75초 반복, HEVC 100 Mb/s |
+| 타입 2 | 움직이는 물체가 있는 360° 영상 + 생성된 소리 | 7680×3840, 24fps, 8.5~12.75초, 끝이 처음으로 이어져 끊김 없이 반복, HEVC 100 Mb/s |
 
 | 단계 | 모델 / 처리 | 바꾼 것 | 스크립트 |
 |---|---|---|---|
-| 장면 | 새 장면 106개 (`<테마>_p3`, `_p4`)와 사진별 움직임 설명 | - | `content/new_scenes.py`, `content/photo_motions.py`, `scripts/pano_jobs.py` |
+| 장면 | 53개 테마의 새 장면 106개 (`<테마>_p3`, `_p4`)와 추가한 35개 테마의 장면 70개 (`_p1`, `_p2`, 타입 2만) | - | `content/new_scenes.py`, `content/extra_scenes.py`, `scripts/pano_jobs.py` |
+| 움직임 설명 | 360° 이미지를 한 장씩 보고 쓴 글 (282편 중 279편. 나머지 3편은 Qwen이 짧은 설명을 늘려 씀). H3는 쓰인 대로 움직이므로 약하게 쓰면 사진처럼 멈추고, 꽃잎·눈·부서지는 파도를 쓰면 눈앞에 얼룩이 생기거나 깜박임 | (새 단계) | `content/moves.py` |
 | 360° 이미지: 풍경, 실내, 도시 | iris-360 | FLUX 3 + outpaint LoRA | `scripts/pano_image_iris.py` |
-| 360° 이미지: 우주, 물속, 동물 | FLUX 3 klein → FLUX.2 outpaint LoRA (기존 방식) | - | `scripts/flux3_gen.py`, `scripts/photo360_flux2.py` |
-| 뒤쪽 이음매 수리 | outpaint LoRA로 만든 사진은 보는 사람 바로 뒤에 세로 이음매가 남음. 그 자리 ±16°를 FLUX.2 klein으로 다시 그림 | (새 단계) | `scripts/heal_seam.py` |
+| 360° 이미지: 우주, 물속, 동물, 장난감과 음식 나라 | FLUX 3 klein → FLUX.2 outpaint LoRA (기존 방식) | - | `scripts/flux3_gen.py`, `scripts/photo360_flux2.py` |
+| 뒤쪽 이음매 수리 | outpaint LoRA로 만든 사진은 보는 사람 바로 뒤에 세로 이음매가 남음. 그 자리 ±16°를 FLUX.2 klein으로 다시 그림. 그래도 띠가 남던 사진은 `jobs/heal_tries.json`에 적힌 폭과 시드를 씀 | (새 단계) | `scripts/heal_seam.py` |
 | 타입 1 8K | Kandinsky ImageSR 2.0 | SeedVR2 ×4 | `scripts/pano_photo8k.py` |
 | 타입 1 소리 | LTX-2.3 (60초 고리), CLAP으로 가장 맞는 것 선택 | HunyuanVideo-Foley | `scripts/sound_ltx.py`, `scripts/photo8k_sound.py` |
-| 타입 2 영상 + 소리 | MiniMax-H3 33B + Turbo LoRA (8스텝), 360° 이미지 한 장이 첫 프레임이자 마지막 프레임, 가로와 시간 모두 고리 | Wan2.2 + CubeComposer + RIFE + Foley | `scripts/pano_video_h3.py` |
-| 타입 2 8K | 한 바퀴 동안의 밝기 변화를 고르게 한 뒤 FlashVSR+ (turbo), 세로 띠 4개, CLAP 소리 검사, 인코딩 | SeedVR2 | `scripts/pano_upscale.py`, `scripts/post_video.py` |
+| 타입 2 영상 + 소리 | MiniMax-H3 33B + Turbo LoRA (8스텝), 360° 이미지 한 장이 첫 프레임이자 마지막 프레임, 가로와 시간 모두 고리. 몇 프레임 사이에 밝기가 뛰면 고르게 하고, 장면이 바뀌거나 거의 안 움직이거나 깜박이면 다른 시드로 다시 | Wan2.2 + CubeComposer + RIFE + Foley | `scripts/pano_video_h3.py` |
+| 타입 2 8K | 몇 프레임(최대 8)만 나타나는 크고 흐린 얼룩을 지우고 밝기 변화를 고르게 함. 끝과 처음이 만나는 곳은 튀지 않게 잇고, 그 앞뒤에서 멈춰 있던 움직임은 보통 속도로 줄이고, 소리도 이어지게 함. 그다음 FlashVSR+ (turbo), 세로 띠 4개, CLAP 소리 검사, 인코딩 | SeedVR2 | `scripts/pano_upscale.py`, `scripts/post_video.py` |
+| 타입 2 소리 교체 | H3의 소리가 장면과 맞지 않는 영상(CLAP 0.25 미만)만 LTX-2.3으로 다시 만들어 더 맞는 쪽을 씀 | (새 단계) | `scripts/resound.py` |
 
 #### 설치 (한 번)
 
@@ -39,24 +43,30 @@ bash setup/setup_upgrade.sh;  bash setup/download_upgrade.sh                    
 
 ```
 export CUDA_VISIBLE_DEVICES=0
-python3 scripts/pano_jobs.py                                                 # 장면 → jobs/pano_photos.json, jobs/pano_videos.json (결과가 이미 들어 있음)
+env_flux3/bin/python scripts/pano_jobs.py                                    # 장면 → jobs/pano_photos.json, jobs/pano_videos.json (결과가 이미 들어 있음)
 
-# 1. 새 360° 이미지 106장 → out/pano_iris
+# 1. 새 360° 이미지 177장 → out/pano_iris
 env_flux3/bin/python scripts/flux3_gen.py generate jobs/photo_src_r5_captions.json out/photo_src_r5          # 우주, 물속, 동물 25장: 정면 이미지
 env_flux3/bin/python scripts/photo360_flux2.py jobs/photo360_r5_jobs.json out/photo360_r5                    #   360°로 펼치기, 장면마다 두 장
-env_flux3/bin/python scripts/heal_seam.py --pick jobs/photo360_r5_selection.json --out out/pano_iris         #   고른 한 장의 이음매 수리. 끝난 다음에 아래로
+env_flux3/bin/python scripts/heal_seam.py --pick jobs/photo360_r5_selection.json --out out/pano_iris         #   고른 한 장의 이음매 수리
+env_flux3/bin/python scripts/flux3_gen.py generate jobs/photo_src_r6_captions.json out/photo_src_r6          # 추가한 테마의 동물, 물속, 장난감과 음식 나라 43장과 다시 만든 태양계 1장: 같은 방법
+env_flux3/bin/python scripts/photo360_flux2.py jobs/photo360_r6_jobs.json out/photo360_r6
+env_flux3/bin/python scripts/heal_seam.py --pick jobs/photo360_r6_selection.json --out out/pano_iris         #   여기까지 끝난 다음에 아래로
 env_iris/bin/python scripts/pano_image_iris.py                                                               # 나머지 81장
+env_iris/bin/python scripts/pano_image_iris.py --jobs jobs/extra_photos.json                                 # 추가한 테마의 나머지 27장
 
-# 2. 처음 파이프라인으로 만든 사진 106장(out/drive_photos/<이름>.png)의 이음매 수리 → out/pano_joined. 이 사진은 저장소에 없음(아래 설명). 없으면 건너뛰고, 타입 2는 _v3, _v4 106편만 만들어짐
+# 2. 처음 파이프라인으로 만든 사진 106장(out/drive_photos/<이름>.png)의 이음매 수리 → out/pano_joined. 이 사진은 저장소에 없음(아래 설명). 없으면 건너뛰고, 타입 2는 177편(_v3, _v4 106편, 추가한 테마 70편, solar_system_v1)만 만들어짐
 env_flux3/bin/python scripts/heal_seam.py
 
 # 3. 8K mp4. 멈췄다 다시 시작해도 되고, 끝난 것은 건너뜀. 뒤에 이름을 쉼표로 붙이면 그 장면만
 scripts/run_photos.sh 0                                                      # 타입 1 → out/mp4/photo/<테마>_p3.mp4, _p4.mp4
-scripts/run_videos.sh 0 0/2 &  scripts/run_videos.sh 1 1/2 &                 # 타입 2 → out/mp4/video/<테마>_v1.mp4 … _v4.mp4 (_v1, _v2는 2번, _v3, _v4는 1번 이미지에서 시작)
+scripts/run_videos.sh 0 0/2 &  scripts/run_videos.sh 1 1/2 &                 # 타입 2 → out/mp4/video/<테마>_v1.mp4 … _v4.mp4 (_v1, _v2는 2번, _v3, _v4는 1번 이미지에서 시작. 추가한 테마의 _v1, _v2와 solar_system_v1은 1번 이미지)
+env_flux3/bin/python scripts/resound.py                                      # 영상이 끝난 다음, 소리가 맞지 않는 것만 교체
 ```
 
 - `out/drive_photos/`에는 이미 만들어 둔 `<테마>_p1.png`, `_p2.png`를 넣습니다 (8192×4096, 2048×1024 모두 됨). 처음부터 만들려면 `flux3_gen.py generate`로 `jobs/photo_src_captions.json`, `_r2_`, `_r3_`를 `out/photo_src`, `out/photo_src_r2`, `out/photo_src_r3`에 만들고, `photo360_flux2.py jobs/photo360_jobs.json out/photo360`이 장면마다 만든 두 장(`__s0`, `__s1`) 중 하나를 골라 넣습니다. 우리가 어느 장을 골랐는지는 기록이 없어 _v1, _v2는 똑같은 사진에서 시작하지 않을 수 있습니다.
-- 타입 2는 GPU 한 장에서 H3(93 GB)와 8K 업샘플링(40 GB)이 동시에 돌아 140 GB급 GPU(H200)가 필요하고, 한 편에 약 18분 걸립니다. GPU가 여러 장이면 같은 목록을 나눠 만듭니다(`scripts/take_job.py`).
+- 타입 2는 GPU 한 장에서 H3(93 GB)와 8K 업샘플링(40 GB)이 동시에 돌아 140 GB급 GPU(H200)가 필요하고, 한 편에 약 18분, 시드를 바꿔 다시 만드는 장면은 30분에서 1시간 남짓 걸립니다. GPU가 여러 장이면 같은 목록을 나눠 만듭니다(`scripts/take_job.py`).
+- 시드를 바꿔 가며 세 번 만들어도 검사를 통과하지 못한 장면은 mp4가 나오지 않고, `logs/videos_gpu*.txt`(가장 늦게 끝난 GPU의 기록) 끝에 `REFUSED <이름>`으로 남습니다. `out/pano_h3/<이름>.mkv`를 보고 괜찮으면 그 옆 json의 `"ok"`를 `true`로 바꾸고, 아니면 json을 지우고 `pano_video_h3.py --only <이름> --seed_add 6000`으로 다시 만든 뒤 `run_videos.sh`를 한 번 더 돌립니다.
 - 난수 시드는 작업 목록에 들어 있습니다. 라이브러리 버전이나 GPU가 다르면 결과가 조금 다를 수 있습니다.
 - `scripts/pano_video_ltx.py`는 LTX-2.3만으로 타입 2를 만드는 다른 방법입니다. 움직임이 H3보다 작아서 쓰지 않지만, 소리 생성과 H3 스크립트가 이 파일의 함수를 씁니다.
 - 헤드셋에 넣을 폴더: `env_flux3/bin/python scripts/build_content.py` → `deliver/content/`
@@ -88,7 +98,7 @@ scripts/run_videos.sh 0 0/2 &  scripts/run_videos.sh 1 1/2 &                 # �
 ## 폴더
 
 ```
-content/   새 장면 (new_scenes.py), 사진별 움직임 (photo_motions.py), 처음 테마·프롬프트 (themes*.py), 검수 반영본 (video_r*.py, photo_r*.py), 소리 설명 (sounds.py, photo_sounds.py)
+content/   새 장면 (new_scenes.py, extra_scenes.py), 사진별 움직임 (moves.py, photo_motions.py), 처음 테마·프롬프트 (themes*.py), 검수 반영본 (video_r*.py, photo_r*.py), 소리 설명 (sounds.py, photo_sounds.py)
 jobs/      생성 작업 목록 (pano_photos.json, pano_videos.json, 처음 것은 videos_v2.json, photo360_jobs.json)과 검수로 확정된 선택 (*_selection.json, *_captions.json)
 scripts/   파이프라인 스크립트
 setup/     환경 설치·모델 다운로드 스크립트 (경로는 개발 서버 기준)
