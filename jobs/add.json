@@ -1,0 +1,1336 @@
+{
+ "stone_pillars_p1": {
+  "src": "out/pano_iris/stone_pillars_p1.png",
+  "spots": [
+   {
+    "yaw": 27,
+    "pitch": 25.5,
+    "w": 9,
+    "h": 12,
+    "what": "One whole bright red hot-air balloon with thin golden bands and a small wicker basket below it, seen from the side, hanging upright in front of the white clouds, far away, clear morning sun from the upper right, real photo."
+   }
+  ],
+  "seed": 1
+ },
+ "stadium_lights_p1": {
+  "src": "out/pano_iris/stadium_lights_p1.png",
+  "spots": [
+   {
+    "yaw": 12,
+    "pitch": 30,
+    "w": 15,
+    "h": 6,
+    "what": "a white airship with a long smooth hull without any writing, four tail fins and a small cabin below, seen whole from the side with its nose to the left, floating level and still in the deep blue night sky, glowing warmly from within, photo"
+   }
+  ],
+  "seed": 1
+ },
+ "flower_field_p1": {
+  "src": "out/pano_joined/flower_field_p1.png",
+  "spots": [
+   {
+    "yaw": -32,
+    "pitch": 30,
+    "w": 9,
+    "h": 13,
+    "what": "a red and gold striped hot-air balloon with a small wicker basket below it, seen whole from the side, floating upright and still in the clear evening sky far above the hills, its flame lit, warm low sunlight on it from the right, photo"
+   }
+  ],
+  "seed": 1
+ },
+ "lantern_festival_p1": {
+  "src": "out/pano_joined/lantern_festival_p1.png",
+  "spots": [
+   {
+    "yaw": 51.8,
+    "pitch": -10.6,
+    "w": 9,
+    "h": 6.2,
+    "what": "A large floating lotus lantern with broad pink and golden silk petals, glowing warmly from inside, seen from the side, resting on the dark calm lake water at night, its golden reflection on the water below it, realistic photo."
+   }
+  ],
+  "seed": 1
+ },
+ "tropical_beach_p1": {
+  "src": "out/pano_joined/tropical_beach_p1.png",
+  "spots": [
+   {
+    "yaw": 34,
+    "pitch": -1,
+    "w": 11,
+    "h": 11,
+    "what": "A small old wooden sailing boat with one tall orange sail, seen from the side, lying at anchor on the clear turquoise water, its bow to the left, nobody on board, bright midday sun from the upper right, its reflection on the water, realistic photo."
+   }
+  ],
+  "seed": 1
+ },
+ "cliff_coast_p1": {
+  "src": "out/pano_joined/cliff_coast_p1.png",
+  "spots": [
+   {
+    "yaw": 58,
+    "pitch": -2.6,
+    "w": 9,
+    "h": 6.5,
+    "what": "A sturdy cream-coloured pony with a long blond mane and tail blown by the wind, seen from the side and facing left, standing calmly with raised head on the grass between stone path and wall, low sun from behind on the left, real photo."
+   }
+  ],
+  "seed": 1
+ },
+ "earth_orbit_p1": {
+  "src": "out/pano_joined/earth_orbit_p1.png",
+  "spots": [
+   {
+    "yaw": -54,
+    "pitch": 14,
+    "w": 15,
+    "h": 10,
+    "what": "A large space station photographed from far away, like the real one in orbit: a long thin grey truss, a group of white cylinder-shaped modules in its middle and long narrow dark golden solar wings on both ends, seen from the side, hanging level in the empty black space above the curved Earth, the whole station about one third of the picture wide; the right sides of the modules are bright white, the left sides in deep shadow; the space around it keeps exactly the same even black, realistic photo."
+   }
+  ],
+  "seed": 1
+ },
+ "moon_surface_p1": {
+  "src": "out/pano_joined/moon_surface_p1.png",
+  "spots": [
+   {
+    "yaw": -18,
+    "pitch": -2.3,
+    "w": 11,
+    "h": 8,
+    "what": "A white moon rover with six big wire wheels, a boxy body and a round white dish antenna on a mast, seen from the side, parked on grey lunar dust, harsh white sunlight from the left, a sharp black shadow to the right, photo."
+   },
+   {
+    "yaw": 20,
+    "pitch": -3.1,
+    "w": 6,
+    "h": 10,
+    "what": "An astronaut in a white spacesuit with a backpack, seen from behind, standing upright on the grey lunar dust with both arms hanging down, looking up towards the left, harsh white sunlight from the left, a sharp black shadow to the right, realistic photo."
+   }
+  ],
+  "seed": 1
+ },
+ "mars_p1": {
+  "src": "out/pano_joined/mars_p1.png",
+  "spots": [
+   {
+    "yaw": 11.5,
+    "pitch": 22,
+    "w": 14,
+    "h": 7,
+    "what": "One great gentle manta-shaped sky creature with wide smooth wings and one long tail, seen obliquely from below, dark violet with soft turquoise glowing lines, hanging in the sunset sky, warm orange light from the low sun on the right, realistic like the picture."
+   }
+  ],
+  "seed": 1
+ },
+ "alien_planet_p1": {
+  "src": "out/pano_joined/alien_planet_p1.png",
+  "spots": [
+   {
+    "yaw": 55,
+    "pitch": 39,
+    "w": 14,
+    "h": 14,
+    "what": "one small glowing sky jellyfish far away in the sky, the whole animal from the top of its bell to the ends of its tentacles only one third as high as the picture, with wide empty sky above it, below it and on both sides of it. It has a round, translucent turquoise and pink bell seen from the side, and below it a few short, thin, wavy tentacles of soft light that are no longer than the bell is wide and fade out gently at their ends. It floats upright, shining softly from within. The sky around it keeps exactly the same dark violet-grey colour, not black, and the same small stars, photo."
+   }
+  ],
+  "seed": 1
+ },
+ "milky_way_p1": {
+  "src": "out/pano_joined/milky_way_p1.png",
+  "spots": [
+   {
+    "yaw": -32,
+    "pitch": 35,
+    "w": 16,
+    "h": 16,
+    "what": "one small faint comet far away in the night sky, the whole comet with head and tail only one third as wide as the picture, with wide black starry sky on all sides of it. It has the shape of a soft glowing teardrop: a tiny, bright, star-like blue-white head at its lower right end and a short, thin, veil-like tail that narrows towards the upper left and fades away into the black sky long before the edge of the picture. The stars shine through the tail, the sky around it stays just as black and just as full of stars, astronomical photo."
+   }
+  ],
+  "seed": 1
+ },
+ "future_garden_p1": {
+  "src": "out/pano_joined/future_garden_p1.png",
+  "spots": [
+   {
+    "yaw": 0.5,
+    "pitch": -25.5,
+    "w": 14,
+    "h": 6,
+    "what": "A long elegant white hover ship with rounded ends and a wide band of dark windows, seen from the side, floating level just above the lake, soft turquoise light under its hull, reflection in the green water, real photo."
+   }
+  ],
+  "seed": 1
+ },
+ "crystal_cave_p1": {
+  "src": "out/pano_joined/crystal_cave_p1.png",
+  "spots": [
+   {
+    "yaw": -2.5,
+    "pitch": -19,
+    "w": 10,
+    "h": 10,
+    "what": "one slender old wooden rowing boat, empty, of dark weathered wood, seen from the front at a slight angle, lying low and still in the black water, the whole boat only one third as wide as the picture. A small old brass lantern with a warm golden flame stands firmly on the middle bench inside the boat, much smaller than the boat, and lights the planks around it with a soft golden glow. The outer sides of the boat are dark, and a short dark reflection lies on the water right below the hull, photo."
+   }
+  ],
+  "seed": 1
+ },
+ "floating_islands_p1": {
+  "src": "out/pano_joined/floating_islands_p1.png",
+  "spots": [
+   {
+    "yaw": -14,
+    "pitch": 19,
+    "w": 14,
+    "h": 10,
+    "what": "A small wooden airship with a long cream balloon hull, cream sails and two propellers at the stern, seen from its left side, hanging level and calm in the clear blue sky, bright sunlight on it from the upper right, photorealistic."
+   }
+  ],
+  "seed": 1
+ },
+ "sahara_dunes_p1": {
+  "src": "out/pano_joined/sahara_dunes_p1.png",
+  "spots": [
+   {
+    "yaw": -8.5,
+    "pitch": -16,
+    "w": 11,
+    "h": 9,
+    "what": "A white dromedary camel with a red woven saddle cloth and long tassels, seen from the side, standing calmly with raised head on rippled orange sand beside a footprint trail, no rider, low golden light from the left, long shadow to the right, photo."
+   }
+  ],
+  "seed": 1
+ },
+ "oasis_p1": {
+  "src": "out/pano_joined/oasis_p1.png",
+  "spots": [
+   {
+    "yaw": 54.5,
+    "pitch": -2,
+    "w": 12,
+    "h": 8.5,
+    "what": "One light brown camel with a red woven blanket on its hump, seen from the side and facing left towards the pool, lying calmly on the golden sand with folded legs and upright neck, real photo."
+   }
+  ],
+  "seed": 1
+ },
+ "canyon_p1": {
+  "src": "out/pano_joined/canyon_p1.png",
+  "spots": [
+   {
+    "yaw": -2.3,
+    "pitch": -9.5,
+    "w": 8,
+    "h": 14,
+    "what": "a chestnut horse with a long dark mane, seen from the front and turned slightly to the left, standing calmly on all four legs on the bright sand of the narrow passage, head raised, warm sunlight on its back from above and behind, photo"
+   }
+  ],
+  "seed": 1
+ },
+ "salt_flat_p1": {
+  "src": "out/pano_joined/salt_flat_p1.png",
+  "spots": [
+   {
+    "yaw": 2,
+    "pitch": 7,
+    "w": 8,
+    "h": 10,
+    "what": "A red and yellow striped hot-air balloon with its small wicker basket below, seen from the side, hanging upright and calm low in the air above the far shore, its long soft mirror image in the shallow water below, sunlight from the upper left, photorealistic."
+   }
+  ],
+  "seed": 1
+ },
+ "country_farm_p1": {
+  "src": "out/pano_joined/country_farm_p1.png",
+  "spots": [
+   {
+    "yaw": -2,
+    "pitch": -8.8,
+    "w": 11.5,
+    "h": 9.5,
+    "what": "A white horse with a long pale mane and tail, seen from the side, its raised head to the right, standing calmly in the green meadow close in front of the wooden fence, its hooves in the grass, realistic photo."
+   }
+  ],
+  "seed": 1
+ },
+ "vineyard_p1": {
+  "src": "out/pano_joined/vineyard_p1.png",
+  "spots": [
+   {
+    "yaw": -22,
+    "pitch": 28,
+    "w": 9,
+    "h": 12,
+    "what": "One whole hot-air balloon with broad red and gold stripes and a small wicker basket below it, seen from the side, hanging upright in the clear blue evening sky, far away, golden light of the low sun on its right side, real photo."
+   }
+  ],
+  "seed": 1
+ },
+ "jurassic_jungle_p1": {
+  "src": "out/pano_joined/jurassic_jungle_p1.png",
+  "spots": [
+   {
+    "yaw": 2,
+    "pitch": -10.5,
+    "w": 14,
+    "h": 12,
+    "what": "A huge grey-brown long-necked sauropod dinosaur, seen from its left side, standing calmly with its long neck raised, its four thick legs in the shallow muddy river among the fallen logs, thin mist around it, photorealistic."
+   }
+  ],
+  "seed": 1
+ },
+ "jurassic_swamp_p1": {
+  "src": "out/pano_joined/jurassic_swamp_p1.png",
+  "spots": [
+   {
+    "yaw": 6,
+    "pitch": 1,
+    "w": 13,
+    "h": 16,
+    "what": "A young grey-green long-necked sauropod dinosaur with a long tail, seen half from the side, standing knee-deep in the dark swamp water with its neck raised in a calm curve, thin white mist around its legs, realistic photo."
+   }
+  ],
+  "seed": 1
+ },
+ "jurassic_beach_p1": {
+  "src": "out/pano_joined/jurassic_beach_p1.png",
+  "spots": [
+   {
+    "yaw": 14,
+    "pitch": -5.2,
+    "w": 12,
+    "h": 7,
+    "what": "One plesiosaur resting in the turquoise sea, seen from the side and facing left, its long smooth neck raised in a calm curve with a small head, its round grey-green back above the water, soft reflection, warm hazy sun from the upper left, real photo."
+   }
+  ],
+  "seed": 1
+ },
+ "medieval_castle_p1": {
+  "src": "out/pano_joined/medieval_castle_p1.png",
+  "spots": [
+   {
+    "yaw": -0.5,
+    "pitch": -14.8,
+    "w": 14,
+    "h": 11.5,
+    "what": "a white horse with a long pale mane and tail and a red and blue cloth on its back, no rider, seen whole from the side, turned to the left, standing calmly on all four legs on the cobblestones, soft cloudy daylight, photo"
+   }
+  ],
+  "seed": 1
+ },
+ "medieval_town_p1": {
+  "src": "out/pano_joined/medieval_town_p1.png",
+  "spots": [
+   {
+    "yaw": -19,
+    "pitch": 27.5,
+    "w": 9,
+    "h": 12,
+    "what": "A red and cream striped hot-air balloon with its small wicker basket below, seen from the side, hanging upright and calm in the free blue sky above the old roofs, photorealistic."
+   }
+  ],
+  "seed": 1
+ },
+ "medieval_library_p1": {
+  "src": "out/pano_joined/medieval_library_p1.png",
+  "spots": [
+   {
+    "yaw": -3,
+    "pitch": -10.8,
+    "w": 9,
+    "h": 9,
+    "what": "A round celestial globe of glowing golden glass with engraved constellations and one thin brass ring around it, floating in the air above the open spellbook, seen from the front, its glow on the pages below, realistic photo."
+   }
+  ],
+  "seed": 1
+ },
+ "ocean_ring_falls_p1": {
+  "src": "out/pano_iris/ocean_ring_falls_p1.png",
+  "spots": [
+   {
+    "yaw": 4,
+    "pitch": -11.3,
+    "w": 14,
+    "h": 5,
+    "what": "A large dark humpback whale lying calmly at the surface of the turquoise water, seen from the side, its long back with the small fin above the water, its wide tail raised at the right end, realistic photo."
+   }
+  ],
+  "seed": 1
+ },
+ "season_doors_p1": {
+  "src": "out/pano_iris/season_doors_p1.png",
+  "spots": [
+   {
+    "yaw": 11,
+    "pitch": 1.5,
+    "w": 9,
+    "h": 13,
+    "what": "A small white wooden sailing boat with one tall cream sail, seen from the side, empty, lying calmly at anchor in the shallow lilac water with its soft mirror image below the hull, photorealistic."
+   }
+  ],
+  "seed": 1
+ },
+ "balloon_houses_p1": {
+  "src": "out/pano_iris/balloon_houses_p1.png",
+  "spots": [
+   {
+    "yaw": -61,
+    "pitch": 21,
+    "w": 11,
+    "h": 16,
+    "what": "A hot-air balloon with yellow and sky blue stripes carrying a small wooden cottage with lit windows on thick ropes beneath it, seen from the side, hanging in the cloudy blue sky, its cloth glowing warmly from the burner flame, realistic photo."
+   }
+  ],
+  "seed": 1
+ },
+ "fire_rain_p1": {
+  "src": "out/pano_iris/fire_rain_p1.png",
+  "spots": [
+   {
+    "yaw": 45,
+    "pitch": -9.5,
+    "w": 16,
+    "h": 7,
+    "what": "an old flat Korean wooden boat, empty, seen whole from the side, lying still on the dark pond, tied to a wooden pole at its bow, three big paper lanterns glowing on a line above it, photo."
+   }
+  ],
+  "seed": 1
+ },
+ "steam_station_p1": {
+  "src": "out/pano_iris/steam_station_p1.png",
+  "spots": [
+   {
+    "yaw": -49.6,
+    "pitch": 6.4,
+    "w": 8,
+    "h": 13,
+    "what": "A round, thick plume of white steam rising from the mouth of the black chimney directly below, narrow at the bottom, wider at the top, leaning to the left, in front of mountains and sky, realistic photo."
+   }
+  ],
+  "seed": 1
+ },
+ "dyed_cloths_p1": {
+  "src": "out/pano_iris/dyed_cloths_p1.png",
+  "spots": [
+   {
+    "yaw": 12,
+    "pitch": 48,
+    "w": 8,
+    "h": 14,
+    "what": "One traditional Korean shield kite, an upright rectangle of bright red paper with a round hole in the middle and a broad blue band below, two long red ribbon tails under it, seen from the front, in the pale spring sky, real photo."
+   }
+  ],
+  "seed": 1
+ },
+ "mountain_village_p1": {
+  "src": "out/pano_joined/mountain_village_p1.png",
+  "spots": [
+   {
+    "yaw": 27,
+    "pitch": -21,
+    "w": 11,
+    "h": 7.5,
+    "what": "a light brown Swiss cow with a large brass bell on a leather collar, seen whole from the side and turned to the left, standing calmly on all four legs in the green flower meadow, head raised, photo."
+   },
+   {
+    "yaw": -27,
+    "pitch": -23.8,
+    "w": 10,
+    "h": 6,
+    "what": "a cream and brown Swiss cow with a brass bell on its collar, seen whole from the side and turned to the right, lying at rest in the green flower meadow, legs folded under it, head raised, photo."
+   }
+  ],
+  "seed": 1
+ },
+ "city_night_view_p1": {
+  "src": "out/pano_joined/city_night_view_p1.png",
+  "spots": [
+   {
+    "yaw": -12,
+    "pitch": 24,
+    "w": 14,
+    "h": 5,
+    "what": "One long silver airship with tail fins and a small cabin with golden windows, its hull glowing warmly from inside like a lantern, without any writing, seen from the side, hanging level in the clear dark blue night sky, far away, real photo."
+   }
+  ],
+  "seed": 1
+ },
+ "solar_system_p1_new": {
+  "src": "out/pano_iris/solar_system_p1_new.png",
+  "spots": [
+   {
+    "yaw": 176,
+    "pitch": 24,
+    "w": 15,
+    "h": 15,
+    "what": "a large pale blue ice moon with fine cracks and craters, a perfect round ball, its right side in shadow, crisp and clear in the black sky, photo from space."
+   }
+  ],
+  "seed": 1
+ },
+ "lake_dawn_p2": {
+  "src": "out/pano_joined/lake_dawn_p2.png",
+  "spots": [
+   {
+    "yaw": 20,
+    "pitch": -4,
+    "w": 13,
+    "h": 6,
+    "what": "An empty old wooden rowing boat, honey brown with a cream stripe, seen exactly from the side, lying level on the turquoise water, a big unlit brass lantern standing on its rear seat, its bow tied close to one thick weathered wooden post in the water."
+   }
+  ],
+  "seed": 1
+ },
+ "autumn_valley_p2": {
+  "src": "out/pano_joined/autumn_valley_p2.png",
+  "spots": [
+   {
+    "yaw": 38,
+    "pitch": -11,
+    "w": 9,
+    "h": 16,
+    "what": "A large old Korean bronze incense burner, seen from the front: a round bowl with two handles and a roofed lid on three short legs, standing on the stone paving, one thick compact column of white smoke rising from it, as tall as the burner."
+   }
+  ],
+  "seed": 1
+ },
+ "snow_cabin_p2": {
+  "src": "out/pano_joined/snow_cabin_p2.png",
+  "spots": [
+   {
+    "yaw": -27.5,
+    "pitch": 16.5,
+    "w": 14,
+    "h": 13,
+    "what": "White smoke from the brick chimney at the lower left: one thick, soft, compact plume that begins exactly at the chimney top, leans at once to the right, clear of the pine twigs, above the snowy roof and ends in front of the dusk blue sky."
+   }
+  ],
+  "seed": 1
+ },
+ "starry_night_p2": {
+  "src": "out/pano_joined/starry_night_p2.png",
+  "spots": [
+   {
+    "yaw": 11,
+    "pitch": -5,
+    "w": 13,
+    "h": 5,
+    "what": "A small old wooden rowing boat floating empty on the calm dark lake, seen from the side and slightly from behind, its bow pointing left, with one small unlit lantern standing on its middle seat."
+   }
+  ],
+  "seed": 1
+ },
+ "hot_spring_p2": {
+  "src": "out/pano_joined/hot_spring_p2.png",
+  "spots": [
+   {
+    "yaw": 5,
+    "pitch": -2,
+    "w": 10,
+    "h": 11,
+    "what": "An old wooden water wheel, seen from its round side, standing upright in a low timber frame on the snowy stones at the far edge of the pool, in front of the bamboo fence, its lowest paddles touching the water, smooth water running off its paddles."
+   }
+  ],
+  "seed": 1
+ },
+ "sunken_ship_p2": {
+  "src": "out/pano_joined/sunken_ship_p2.png",
+  "spots": [
+   {
+    "yaw": -4,
+    "pitch": 34,
+    "w": 14,
+    "h": 6,
+    "what": "The wooden hull of one small old rowing boat floating level on the water surface, seen from below and from the side as a diver sees it, a compact rounded dark brown hull with its keel, seen whole, calm on the ripples, underwater photograph."
+   }
+  ],
+  "seed": 1
+ },
+ "nebula_p2": {
+  "src": "out/pano_joined/nebula_p2.png",
+  "spots": [
+   {
+    "yaw": 48,
+    "pitch": 26,
+    "w": 14,
+    "h": 14,
+    "what": "One large round gas planet, a smooth whole ball seen from the side, with broad soft bands of cream, copper and dusty blue cloud, hanging calmly in the black starry sky, sharp clean edge, realistic space photograph."
+   }
+  ],
+  "seed": 1
+ },
+ "earth_orbit_p2": {
+  "src": "out/pano_joined/earth_orbit_p2.png",
+  "spots": [
+   {
+    "yaw": 45,
+    "pitch": 22,
+    "w": 13,
+    "h": 11,
+    "what": "One compact white space station seen at an angle from the side, a single thick wheel-shaped ring with four sturdy spokes and a round hub in its middle, seen whole, hanging calmly in the black starry sky, realistic space photograph."
+   }
+  ],
+  "seed": 1
+ },
+ "moon_surface_p2": {
+  "src": "out/pano_joined/moon_surface_p2.png",
+  "spots": [
+   {
+    "yaw": 63,
+    "pitch": -3.5,
+    "w": 12,
+    "h": 13,
+    "what": "One large white radio dish antenna, a smooth deep bowl with one short thick rod in its middle, on a thick stand with a round base, seen from the front at an angle, tilted up, standing on the grey moon dust, black and white photograph."
+   }
+  ],
+  "seed": 1
+ },
+ "mars_p2": {
+  "src": "out/pano_joined/mars_p2.png",
+  "spots": [
+   {
+    "yaw": -8,
+    "pitch": 29,
+    "w": 10,
+    "h": 14,
+    "what": "One large hot-air balloon with broad white and rust-red vertical stripes and a round silver capsule hanging close below it, seen whole from the front, floating upright and quiet in the open pale pink sky, far out between the canyon walls."
+   }
+  ],
+  "seed": 1
+ },
+ "solar_system_p2": {
+  "src": "out/pano_joined/solar_system_p2.png",
+  "spots": [
+   {
+    "yaw": -52,
+    "pitch": 31,
+    "w": 14,
+    "h": 14,
+    "what": "One large white wheel-shaped space station with a broad round rim, a row of small dark windows in it, four thick spokes and a round hub in the middle, seen from the front, the whole wheel visible, floating quietly in the empty black space."
+   }
+  ],
+  "seed": 1
+ },
+ "cyber_city_p2": {
+  "src": "out/pano_joined/cyber_city_p2.png",
+  "spots": [
+   {
+    "yaw": -24,
+    "pitch": 27,
+    "w": 15,
+    "h": 6,
+    "what": "One long silver airship with three violet stripes along its smooth hull, four tail fins and a short gondola with small windows close below it, seen exactly from the side, nose to the right, hanging level in the dark purple night sky high above the towers."
+   }
+  ],
+  "seed": 1
+ },
+ "crystal_cave_p2": {
+  "src": "out/pano_joined/crystal_cave_p2.png",
+  "spots": [
+   {
+    "yaw": 0,
+    "pitch": -8,
+    "w": 13,
+    "h": 6,
+    "what": "a small empty rowing boat of pale weathered planks, seen whole from the side, floating level and calm on the dark still water of the cave lake, a small brass lantern unlit standing on its middle bench, photorealistic like the photo"
+   }
+  ],
+  "seed": 1
+ },
+ "sahara_dunes_p2": {
+  "src": "out/pano_joined/sahara_dunes_p2.png",
+  "spots": [
+   {
+    "yaw": 36,
+    "pitch": -9.5,
+    "w": 15,
+    "h": 10,
+    "what": "a low Bedouin tent of pale cotton cloth with a few dark woven stripes, seen whole from the front, a loose curtain in its open entrance, unlit, without ropes, standing on the smooth rippled sand, in the same dim blue night tones, photorealistic"
+   }
+  ],
+  "seed": 1
+ },
+ "canyon_p2": {
+  "src": "out/pano_joined/canyon_p2.png",
+  "spots": [
+   {
+    "yaw": 14,
+    "pitch": 37,
+    "w": 11,
+    "h": 15,
+    "what": "a round hot-air balloon with broad red and cream stripes and a small brown wicker basket close below it, seen whole from the side, hanging upright and calm in the clear sky, no people visible, no bright flame, photorealistic like the rest of the photo"
+   }
+  ],
+  "seed": 1
+ },
+ "salt_flat_p2": {
+  "src": "out/pano_joined/salt_flat_p2.png",
+  "spots": [
+   {
+    "yaw": -22,
+    "pitch": 21,
+    "w": 12,
+    "h": 16,
+    "what": "a round hot-air balloon with broad turquoise and white stripes and a small brown wicker basket close below it, seen whole from the side, hanging upright and calm in the evening sky, no people visible, no bright flame, photorealistic like the photo"
+   }
+  ],
+  "seed": 1
+ },
+ "vineyard_p2": {
+  "src": "out/pano_joined/vineyard_p2.png",
+  "spots": [
+   {
+    "yaw": 2,
+    "pitch": 30,
+    "w": 10,
+    "h": 14,
+    "what": "a round hot-air balloon with broad golden yellow and violet stripes and a small brown wicker basket close below it, seen whole from the side, hanging upright and calm in the clear blue sky, no people visible, no bright flame, photorealistic like the photo"
+   }
+  ],
+  "seed": 1
+ },
+ "mountain_village_p2": {
+  "src": "out/pano_joined/mountain_village_p2.png",
+  "spots": [
+   {
+    "yaw": -14,
+    "pitch": 28,
+    "w": 11,
+    "h": 14,
+    "what": "a large hot-air balloon with broad red and cream stripes, seen whole from the side, upright and calm, with its brown wicker basket hanging close under it, floating in the free blue sky high above the snowy valley, in the same photo style"
+   }
+  ],
+  "seed": 1
+ },
+ "great_hall_p2": {
+  "src": "out/pano_joined/great_hall_p2.png",
+  "spots": [
+   {
+    "yaw": -2,
+    "pitch": 25,
+    "w": 9,
+    "h": 16,
+    "what": "a large old church lantern of dark bronze, eight-sided, with a pointed roof and plain amber glass panes, unlit, seen whole from slightly below, hanging upright and calm in the middle of the nave on one thick dark chain from the stone rib of the vaulted ceiling, in the same photo style"
+   }
+  ],
+  "seed": 1
+ },
+ "medieval_library_p2": {
+  "src": "out/pano_joined/medieval_library_p2.png",
+  "spots": [
+   {
+    "yaw": -2,
+    "pitch": -21.5,
+    "w": 9,
+    "h": 13,
+    "what": "a large old celestial globe, a solid dark blue ball painted with a few large golden stars, seen whole from the front, resting upright in a low round wooden stand with three sturdy legs that stands on the dark rug, in the same photo style"
+   }
+  ],
+  "seed": 1
+ },
+ "ancient_temple_p2": {
+  "src": "out/pano_joined/ancient_temple_p2.png",
+  "spots": [
+   {
+    "yaw": 43,
+    "pitch": -27,
+    "w": 7,
+    "h": 16,
+    "what": "A tall Tibetan banner of plain heavy red cloth with gold borders, seen from the front, hanging from a short crossbar on a thick upright wooden pole, four metres tall, its round stone foot standing on the grey paving at the edge of the steps."
+   }
+  ],
+  "seed": 1
+ },
+ "city_night_view_p2": {
+  "src": "out/pano_joined/city_night_view_p2.png",
+  "spots": [
+   {
+    "yaw": -14,
+    "pitch": 20,
+    "w": 13,
+    "h": 16,
+    "what": "An unlit hot-air balloon with broad red and cream stripes, seen from the side, whole, with its empty wicker basket close below on short thick ropes, floating upright in the dark blue night sky, its cloth dim and muted as at night, same photo style."
+   }
+  ],
+  "seed": 1
+ },
+ "lake_dawn_p3": {
+  "src": "out/pano_iris/lake_dawn_p3.png",
+  "spots": [
+   {
+    "yaw": -43,
+    "pitch": -7.5,
+    "w": 13,
+    "h": 5,
+    "what": "An old empty wooden rowing boat with weathered grey-brown planks, seen from the side, its oars laid inside, a small unlit lantern standing on its bench, anchored and floating level on the calm pink water with a soft reflection below."
+   }
+  ],
+  "seed": 1
+ },
+ "hot_spring_p3": {
+  "src": "out/pano_iris/hot_spring_p3.png",
+  "spots": [
+   {
+    "yaw": 34,
+    "pitch": 23,
+    "w": 11,
+    "h": 15,
+    "what": "a large hot-air balloon with broad orange, cream and blue stripes, seen from the side, hanging upright and calm in the clear empty sky above the dark pine trees, its small wicker basket close under the round envelope, burner off, photo style"
+   }
+  ],
+  "seed": 1
+ },
+ "fireflies_p3": {
+  "src": "out/pano_iris/fireflies_p3.png",
+  "spots": [
+   {
+    "yaw": 35,
+    "pitch": -0.5,
+    "w": 12,
+    "h": 12,
+    "what": "an old round wooden water wheel of pale weathered wood, about three metres high, with thick spokes and broad paddles, seen from the front as a full circle, standing upright in a low sturdy wooden frame in the shallow water among the young rice, night photo style"
+   }
+  ],
+  "seed": 1
+ },
+ "moon_surface_p3": {
+  "src": "out/pano_iris/moon_surface_p3.png",
+  "spots": [
+   {
+    "yaw": 55,
+    "pitch": 1.5,
+    "w": 13,
+    "h": 15,
+    "what": "A tall wheel for growing plants, seen from the front like a small ferris wheel: a sturdy round white frame with eight broad trays of lush green plants, on a narrow solid white stand, its feet on the grey dusty floor, whole wheel visible."
+   }
+  ],
+  "seed": 1
+ },
+ "mars_p3": {
+  "src": "out/pano_iris/mars_p3.png",
+  "spots": [
+   {
+    "yaw": -26.5,
+    "pitch": 3.5,
+    "w": 10,
+    "h": 16,
+    "what": "A small sturdy windmill seen from the front: a short, thick, round white metal tower with four broad rust-red cloth sails that form a cross, its foot standing firmly on the red sand, the whole mill with all four sails visible."
+   }
+  ],
+  "seed": 1
+ },
+ "crystal_cave_p3": {
+  "src": "out/pano8k/crystal_cave_p3.png",
+  "spots": [
+   {
+    "yaw": 33,
+    "pitch": 29.5,
+    "w": 7,
+    "h": 12,
+    "what": "A tall, smooth waterfall far away in the dark hollow of the cave, one straight pale stream that pours from the edge of the red rock ceiling and disappears behind the small crystals below, in the warm red colours of the cave, photo."
+   }
+  ],
+  "seed": 1
+ },
+ "sahara_dunes_p3": {
+  "src": "out/pano_iris/sahara_dunes_p3.png",
+  "spots": [
+   {
+    "yaw": 22,
+    "pitch": 17,
+    "w": 11,
+    "h": 14,
+    "what": "A big round hot-air balloon with wide red, cream and ochre stripes and a small woven basket close under it, seen whole from the side, hanging upright and calm in the free orange sky high above the far dunes, no people, photo."
+   }
+  ],
+  "seed": 1
+ },
+ "canyon_p3": {
+  "src": "out/pano_iris/canyon_p3.png",
+  "spots": [
+   {
+    "yaw": -19,
+    "pitch": -5,
+    "w": 13,
+    "h": 5,
+    "what": "A small old wooden rowing boat, empty, with one unlit brass lantern standing in its middle, seen whole from its left side, lying at anchor on the calm green river, its hull flat on the water, with its reflection below it, realistic photo like the rest."
+   }
+  ],
+  "seed": 1
+ },
+ "salt_flat_p3": {
+  "src": "out/pano_iris/salt_flat_p3.png",
+  "spots": [
+   {
+    "yaw": 38,
+    "pitch": 26,
+    "w": 11,
+    "h": 14,
+    "what": "One hot air balloon with wide red, orange and cream stripes and a brown wicker basket close below it, seen whole from the side, hanging upright and far away in the clear blue sky, photographed in the same style."
+   }
+  ],
+  "seed": 1
+ },
+ "vineyard_p3": {
+  "src": "out/pano_iris/vineyard_p3.png",
+  "spots": [
+   {
+    "yaw": 57,
+    "pitch": 1,
+    "w": 7,
+    "h": 12,
+    "what": "A heavy wine red cloth banner with one large, simple golden bunch of grapes in its middle, seen whole from the front, hanging from a short wooden rod on the stone pier, its lower edge free above the floor, photographed in the same style."
+   }
+  ],
+  "seed": 1
+ },
+ "giraffe_breakfast_p2": {
+  "src": "out/pano_iris/giraffe_breakfast_p2.png",
+  "spots": [
+   {
+    "yaw": 6,
+    "pitch": 39,
+    "w": 11,
+    "h": 14,
+    "what": "A striped hot-air balloon in warm red, orange and cream seen from the side and slightly from below, round and complete, its brown wicker basket hanging close beneath it, floating calm and upright far away in the open evening sky, photo style."
+   }
+  ],
+  "seed": 1
+ },
+ "baby_penguins_p2": {
+  "src": "out/pano_iris/baby_penguins_p2.png",
+  "spots": [
+   {
+    "yaw": 3,
+    "pitch": 0.5,
+    "w": 11,
+    "h": 6.5,
+    "what": "A small sturdy red wooden fishing boat with a low white cabin, seen from the side, complete with its whole hull, without masts and without people, lying calm and upright on the smooth water of the bay some forty metres away, photo style."
+   }
+  ],
+  "seed": 1
+ },
+ "sled_dogs_p2": {
+  "src": "out/pano_iris/sled_dogs_p2.png",
+  "spots": [
+   {
+    "yaw": -22,
+    "pitch": 35,
+    "w": 12,
+    "h": 15,
+    "what": "A red and white striped hot-air balloon seen from the side and slightly from below, round and complete, its brown wicker basket hanging close beneath it, floating calm and upright far away in the clear blue sky, photo style."
+   }
+  ],
+  "seed": 1
+ },
+ "melon_soda_p2": {
+  "src": "out/pano_iris/melon_soda_p2.png",
+  "spots": [
+   {
+    "yaw": -7,
+    "pitch": 22,
+    "w": 8,
+    "h": 10,
+    "what": "A white sailing boat with one coral red sail, lying at anchor out on the blue sea, seen whole from the side, upright and calm, nobody on board, its hull resting in the water a little below the horizon."
+   }
+  ],
+  "seed": 1
+ },
+ "christmas_village_p2": {
+  "src": "out/pano_iris/christmas_village_p2.png",
+  "spots": [
+   {
+    "yaw": 20,
+    "pitch": 32,
+    "w": 11,
+    "h": 14,
+    "what": "a big hot-air balloon with wide red and white stripes and a small brown wicker basket close below it, seen from the side, whole and far away, hanging upright in the free pale blue winter sky above the snowy hill, like in a real photo"
+   }
+  ],
+  "seed": 1
+ },
+ "great_hall_p3": {
+  "src": "out/pano_iris/great_hall_p3.png",
+  "spots": [
+   {
+    "yaw": -33.8,
+    "pitch": 24,
+    "w": 5,
+    "h": 15,
+    "what": "A long, narrow royal banner of deep blue cloth with golden embroidery and golden fringes at its lower edge, a little narrower than the pillar, seen from the front, hanging in calm folds from a thick golden rod on the flat front of the white marble pillar."
+   }
+  ],
+  "seed": 1
+ },
+ "medieval_library_p3": {
+  "src": "out/pano_iris/medieval_library_p3.png",
+  "spots": [
+   {
+    "yaw": 32,
+    "pitch": 25,
+    "w": 13,
+    "h": 16,
+    "what": "A broad wall hanging of dark red wool with embroidered golden stars and a golden border, seen from the front, hanging in calm folds from a thick wooden rod on the pale stone wall."
+   }
+  ],
+  "seed": 1
+ },
+ "ancient_temple_p3": {
+  "src": "out/pano_iris/ancient_temple_p3.png",
+  "spots": [
+   {
+    "yaw": -7,
+    "pitch": 1,
+    "w": 8,
+    "h": 16,
+    "what": "A tall, thick wooden temple mast in a square stone base with a broad, faded red linen banner hanging in calm folds from a crossbar at its top, seen from the front, standing on the stone slabs of the temple floor."
+   },
+   {
+    "yaw": 19,
+    "pitch": 1,
+    "w": 8,
+    "h": 16,
+    "what": "A tall, thick wooden temple mast in a square stone base with a broad, faded blue linen banner hanging in calm folds from a crossbar at its top, seen from the front, standing on the stone slabs of the temple floor."
+   }
+  ],
+  "seed": 1
+ },
+ "city_night_view_p3": {
+  "src": "out/pano_iris/city_night_view_p3.png",
+  "spots": [
+   {
+    "yaw": -45,
+    "pitch": 16,
+    "w": 11,
+    "h": 14,
+    "what": "One hot-air balloon with broad cream and dark red stripes and an empty wicker basket close under it, seen from the side, hanging upright and calm in the clear evening sky far above the roofs of the old city, in muted dusk colours, realistic photo."
+   }
+  ],
+  "seed": 1
+ },
+ "lake_dawn_p4": {
+  "src": "out/pano_iris/lake_dawn_p4.png",
+  "spots": [
+   {
+    "yaw": -45,
+    "pitch": 2,
+    "w": 12,
+    "h": 14,
+    "what": "One small old wooden sailing boat with a short mast and one compact russet-brown sail, seen from the side, lying empty and level at anchor on the calm lake, its hull resting on the water with a soft mirror image below it, realistic photo."
+   }
+  ],
+  "seed": 1
+ },
+ "snow_cabin_p4": {
+  "src": "out/pano_iris/snow_cabin_p4.png",
+  "spots": [
+   {
+    "yaw": -55,
+    "pitch": -29,
+    "w": 10,
+    "h": 12,
+    "what": "Two tall plain banners of deep red cloth without writing, side by side, each fixed along one edge to its own dark wooden pole, standing upright in deep snow, seen from the front and slightly from above, the cloth billowing calmly, photo at blue hour."
+   }
+  ],
+  "seed": 1
+ },
+ "fireflies_p4": {
+  "src": "out/pano_iris/fireflies_p4.png",
+  "spots": [
+   {
+    "yaw": 14,
+    "pitch": -16.5,
+    "w": 12,
+    "h": 9,
+    "what": "A small empty old rowing boat of dark brown planks, seen straight from behind and slightly from above, floating level on the dark river, whole hull visible with its reflection below, a small unlit brass lantern standing on its middle seat, photo."
+   }
+  ],
+  "seed": 1
+ },
+ "tropical_beach_p4": {
+  "src": "out/pano_iris/tropical_beach_p4.png",
+  "spots": [
+   {
+    "yaw": 30,
+    "pitch": -0.8,
+    "w": 13,
+    "h": 4.5,
+    "what": "One small wooden fishing boat with a raised bow, seen whole from its side, empty, lying level and calm on the dark sea at its anchor rope, a small unlit lantern standing on its middle bench, its hull resting in the water; photo"
+   }
+  ],
+  "seed": 1
+ },
+ "mars_p4": {
+  "src": "out/pano_iris/mars_p4.png",
+  "spots": [
+   {
+    "yaw": -40,
+    "pitch": 2.5,
+    "w": 8,
+    "h": 15,
+    "what": "One compact upright column of matte white vapour that rises out of a low mound of white ice on the flat red plain, seen whole from the side, thick and rounded, its top leaning a short way to the right, photo."
+   }
+  ],
+  "seed": 1
+ },
+ "saturn_rings_p4": {
+  "src": "out/pano_iris/saturn_rings_p4.png",
+  "spots": [
+   {
+    "yaw": -4,
+    "pitch": 0,
+    "w": 11,
+    "h": 8,
+    "what": "A small sturdy white expedition boat with a rounded hull, a low closed cabin and a short thick mast with one broad blue flag, empty, seen whole from its left side, floating level on the smooth black lake, photo."
+   }
+  ],
+  "seed": 1
+ },
+ "milky_way_p4": {
+  "src": "out/pano_iris/milky_way_p4.png",
+  "spots": [
+   {
+    "yaw": -67,
+    "pitch": 0,
+    "w": 13,
+    "h": 14,
+    "what": "Two sturdy wooden poles standing upright side by side, well apart, in the deep snow, each with one broad tall upright banner of plain cloth, the left one red, the right one yellow, seen whole from the front, the cloth held out to the right by the wind."
+   }
+  ],
+  "seed": 1
+ },
+ "solar_system_p4": {
+  "src": "out/pano_iris/solar_system_p4.png",
+  "spots": [
+   {
+    "yaw": -40,
+    "pitch": 2.5,
+    "w": 8,
+    "h": 16,
+    "what": "One compact upright column of matte pale blue-grey vapour that rises out of a low mound of white ice on the frozen plain, seen whole from the side, thick and rounded, its top leaning a short way to the left, photo."
+   }
+  ],
+  "seed": 1
+ },
+ "future_garden_p4": {
+  "src": "out/pano_iris/future_garden_p4.png",
+  "spots": [
+   {
+    "yaw": 6,
+    "pitch": 37,
+    "w": 14,
+    "h": 6,
+    "what": "A small white and pale blue airship with a smooth rounded hull, four short tail fins and a small cabin with a few warm round windows, seen whole from its side, floating level and calm in the clear dark blue night sky above the white trees, photo style."
+   }
+  ],
+  "seed": 1
+ },
+ "sahara_dunes_p4": {
+  "src": "out/pano_iris/sahara_dunes_p4.png",
+  "spots": [
+   {
+    "yaw": -44,
+    "pitch": 0.9,
+    "w": 16,
+    "h": 11,
+    "what": "A low desert tent of cream and rust red striped cloth with a wide open front, seen from the front, and close beside it on the right one tall sturdy wooden pole with a broad plain orange flag blowing to the right, standing on flat pale sand, photo style."
+   }
+  ],
+  "seed": 1
+ },
+ "canyon_p4": {
+  "src": "out/pano_iris/canyon_p4.png",
+  "spots": [
+   {
+    "yaw": 5,
+    "pitch": 24,
+    "w": 12,
+    "h": 15,
+    "what": "A hot-air balloon with a full round envelope of warm red and cream vertical stripes and a small empty brown wicker basket close below it, seen whole from the side, floating upright and calm in the free pale sky above the misty valley, photo style."
+   }
+  ],
+  "seed": 1
+ },
+ "salt_flat_p4": {
+  "src": "out/pano_iris/salt_flat_p4.png",
+  "spots": [
+   {
+    "yaw": 50,
+    "pitch": 7,
+    "w": 14,
+    "h": 12,
+    "what": "Two tall sturdy wooden poles side by side with free space between them, each with one broad plain cloth flag, the left one yellow, the right one turquoise, seen from the front, both blowing to the right, standing on the white salt bank among low golden grass tufts, photo style."
+   }
+  ],
+  "seed": 1
+ },
+ "country_farm_p4": {
+  "src": "out/pano_iris/country_farm_p4.png",
+  "spots": [
+   {
+    "yaw": -20,
+    "pitch": -0.4,
+    "w": 10,
+    "h": 10.5,
+    "what": "A traditional round bamboo water wheel with thick sturdy spokes and short wooden scoops on its rim, seen straight from its round front side, standing between two strong wooden posts at the far edge of the pond, its lowest part in the water."
+   }
+  ],
+  "seed": 1
+ },
+ "vineyard_p4": {
+  "src": "out/pano_iris/vineyard_p4.png",
+  "spots": [
+   {
+    "yaw": 24,
+    "pitch": 16,
+    "w": 9,
+    "h": 12,
+    "what": "A compact round hot-air balloon with broad deep red and golden stripes and a small empty wicker basket close under it, seen whole from the side, hanging calmly and upright in the pale misty sky far above the river valley."
+   }
+  ],
+  "seed": 1
+ },
+ "medieval_castle_p4": {
+  "src": "out/pano_iris/medieval_castle_p4.png",
+  "spots": [
+   {
+    "yaw": 35,
+    "pitch": 32,
+    "w": 9,
+    "h": 15,
+    "what": "A long medieval castle banner of heavy deep red cloth with one large golden rose in its middle, seen whole and straight from the front, hanging down from a thick wooden pole fixed to the bare stone wall, its lower edge hanging free."
+   }
+  ],
+  "seed": 1
+ },
+ "medieval_town_p4": {
+  "src": "out/pano_iris/medieval_town_p4.png",
+  "spots": [
+   {
+    "yaw": -4,
+    "pitch": 12,
+    "w": 8,
+    "h": 9,
+    "what": "A big round weathered wooden bakery sign with one large painted golden pretzel and no letters, seen whole and straight from the front, hanging upright on one short thick iron hook directly under the wooden beam of the gate, high above the lane."
+   }
+  ],
+  "seed": 1
+ },
+ "great_hall_p4": {
+  "src": "out/pano_iris/great_hall_p4.png",
+  "spots": [
+   {
+    "yaw": -1,
+    "pitch": -14,
+    "w": 12,
+    "h": 14,
+    "what": "a big log fire with a broad crown of tall yellow and orange flames on thick crossed logs, seen from the front, standing on the floor of the stone fire pit in place of the small fire that burns there now, photo"
+   }
+  ],
+  "seed": 1
+ },
+ "city_night_view_p4": {
+  "src": "out/pano_iris/city_night_view_p4.png",
+  "spots": [
+   {
+    "yaw": -44.5,
+    "pitch": -4,
+    "w": 9,
+    "h": 12.5,
+    "what": "a small decorative wooden windmill, a little taller than a person, its simple body painted dark green with cream edges, with four broad cream-coloured wooden sails, seen whole and straight from the front, standing on the snowy pavement in front of the blank house corner, photo"
+   }
+  ],
+  "seed": 1
+ },
+ "capybara_pond_p2": {
+  "src": "out/pano_iris/capybara_pond_p2.png",
+  "spots": [
+   {
+    "yaw": -4,
+    "pitch": 28,
+    "w": 10.5,
+    "h": 14,
+    "what": "a classic hot-air balloon with broad coral red and cream stripes, seen whole and upright from the side, its small wicker basket close below it, hanging quite far away in the free evening sky high above the lagoon, photo"
+   }
+  ],
+  "seed": 1
+ },
+ "lake_dawn_p1": {
+  "src": "out/pano_joined/lake_dawn_p1.png",
+  "spots": [
+   {
+    "yaw": 14,
+    "pitch": -1.5,
+    "w": 11,
+    "h": 12,
+    "what": "One old wooden sailing boat with a short mast and one broad cream-white sail, seen from the side, lying empty and level on the calm lake, its hull resting in the water with its soft reflection below, seen whole, photo."
+   }
+  ],
+  "seed": 1
+ },
+ "giraffe_breakfast_p1": {
+  "src": "out/pano_iris/giraffe_breakfast_p1.png",
+  "spots": [
+   {
+    "yaw": -68,
+    "pitch": 18,
+    "w": 9,
+    "h": 12,
+    "what": "One large hot-air balloon with broad red, orange and yellow stripes and a brown wicker basket close under it, seen whole from the side, hanging upright and calm in the clear blue sky far behind the acacia trees of the savanna, a realistic photo."
+   }
+  ],
+  "seed": 1
+ },
+ "baby_penguins_p1": {
+  "src": "out/pano_iris/baby_penguins_p1.png",
+  "spots": [
+   {
+    "yaw": 42,
+    "pitch": 26,
+    "w": 10,
+    "h": 13,
+    "what": "One large hot-air balloon with broad orange and white stripes and a brown wicker basket close under it, seen whole from the side, hanging upright and calm in the clear blue sky far above the white ice cliffs, a realistic photo."
+   }
+  ],
+  "seed": 1
+ },
+ "sled_dogs_p1": {
+  "src": "out/pano_iris/sled_dogs_p1.png",
+  "spots": [
+   {
+    "yaw": -11,
+    "pitch": 29,
+    "w": 10,
+    "h": 13,
+    "what": "One large hot-air balloon with broad dark red and cream white stripes and a brown wicker basket close under it, seen whole from the side, hanging upright and calm in the pale pink sky far above the snowy plain, a realistic photo."
+   }
+  ],
+  "seed": 1
+ },
+ "alpaca_village_p1": {
+  "src": "out/pano_iris/alpaca_village_p1.png",
+  "spots": [
+   {
+    "yaw": -26,
+    "pitch": 30,
+    "w": 10,
+    "h": 13,
+    "what": "One large hot-air balloon with broad plain bands in red, yellow and turquoise and a brown wicker basket close under it, seen whole from the side, hanging upright and calm in the deep blue sky far above the thatched roofs, a realistic photo."
+   }
+  ],
+  "seed": 1
+ },
+ "yarn_farm_p1": {
+  "src": "out/pano_iris/yarn_farm_p1.png",
+  "spots": [
+   {
+    "yaw": 4,
+    "pitch": 31,
+    "w": 11,
+    "h": 14,
+    "what": "one round hot-air balloon knitted from thick wool in broad cream, red and mustard stripes, a small woven basket close below it on short thick yarn cords, seen whole from the side, upright and calm before the plain peach felt sky, handmade wool miniature style"
+   }
+  ],
+  "seed": 1
+ }
+}

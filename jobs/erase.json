@@ -1,0 +1,2616 @@
+{
+ "capybara_pond_p1": {
+  "src": "out/pano_iris/capybara_pond_p1.png",
+  "spots": [
+   [
+    53.3,
+    -17.3,
+    38.6,
+    19.1
+   ],
+   [
+    28.0,
+    -7.1,
+    6.4,
+    8.1
+   ],
+   [
+    40.3,
+    -7.3,
+    5.2,
+    7.4
+   ]
+  ],
+  "fill": "The calm green pond water goes on, with the clean edge of the stone in front of it. No birds, no animals.",
+  "seed": 1
+ },
+ "forest_morning_p1": {
+  "src": "out/pano_joined/forest_morning_p1.png",
+  "spots": [
+   [
+    -22.0,
+    11.5,
+    9.5,
+    42
+   ]
+  ],
+  "fill": "Tall slender pine trees with whole green crowns stand far behind in soft morning mist, their trunks reach up into the crowns. No dead trunk, no broken trunk.",
+  "seed": 1
+ },
+ "coral_reef_p1": {
+  "src": "out/pano_joined/coral_reef_p1.png",
+  "spots": [
+   [
+    -68.8,
+    4.6,
+    22,
+    8
+   ],
+   [
+    -67.4,
+    -46.0,
+    11,
+    7
+   ],
+   [
+    -68.4,
+    -63.6,
+    17,
+    6
+   ],
+   [
+    -89.6,
+    -30.0,
+    14,
+    7
+   ],
+   [
+    -99.8,
+    -19.0,
+    7,
+    5
+   ],
+   [
+    -71.4,
+    -23.2,
+    13,
+    6
+   ],
+   [
+    -38.4,
+    -16.6,
+    5,
+    5
+   ]
+  ],
+  "fill": "The deep blue water, the reef and its corals go on. No turtle, no fish.",
+  "seed": 1
+ },
+ "coral_reef_p1b": {
+  "src": "out/pano_joined/coral_reef_p1.png",
+  "spots": [
+   [
+    46.0,
+    4.4,
+    10,
+    5
+   ],
+   [
+    83.2,
+    -42.8,
+    8,
+    6
+   ],
+   [
+    103.4,
+    -36.8,
+    7,
+    5
+   ],
+   [
+    80.4,
+    -27.6,
+    5,
+    6
+   ]
+  ],
+  "fill": "The deep blue water, the reef and its corals go on. No turtle, no fish.",
+  "seed": 1
+ },
+ "solar_system_p1_new": {
+  "src": "out/pano_iris/solar_system_p1_new.png",
+  "spots": [
+   [
+    -143,
+    9,
+    14,
+    17
+   ],
+   [
+    154.6,
+    9,
+    14,
+    17
+   ],
+   [
+    64.6,
+    3,
+    8,
+    10
+   ],
+   [
+    73,
+    1.5,
+    4,
+    4
+   ],
+   [
+    -87.5,
+    2,
+    6,
+    6
+   ]
+  ],
+  "fill": "The black starry sky goes on down to the plain yellow and white hills of the horizon. No volcano, no smoke, no fire.",
+  "seed": 1
+ },
+ "snow_cabin_p2": {
+  "src": "out/pano_joined/snow_cabin_p2.png",
+  "spots": [
+   [
+    8.2,
+    -15.2,
+    8.5,
+    6.2
+   ],
+   [
+    20.8,
+    -14.9,
+    5,
+    3.6
+   ]
+  ],
+  "fill": "Smooth untouched snow with warm window light on it goes on in front of the dark winter forest, the wooden porch post stands on its stone base. No animals.",
+  "seed": 1
+ },
+ "capybara_pond_p1b": {
+  "src": "out/pano_iris/capybara_pond_p1.png",
+  "spots": [
+   [
+    -44.4,
+    -11.2,
+    8.2,
+    7.4
+   ]
+  ],
+  "fill": "The calm green pond water with soft ripples goes on, with the clean edge of the stone in front of it. No birds, no animals.",
+  "seed": 1
+ },
+ "capybara_pond_p1c": {
+  "src": "out/pano_iris/capybara_pond_p1.png",
+  "spots": [
+   [
+    34.2,
+    3.0,
+    4.6,
+    4.6
+   ]
+  ],
+  "fill": "The calm green pond water with soft ripples goes on. No birds, no animals.",
+  "seed": 1
+ },
+ "alpaca_village_p1": {
+  "src": "out/pano_iris/alpaca_village_p1.png",
+  "spots": [
+   [
+    -31,
+    -5.5,
+    16.1,
+    16.1
+   ]
+  ],
+  "fill": "mud wall of the house, blue door side, straw on the ground, low stone wall",
+  "seed": 1
+ },
+ "balloon_houses_p1": {
+  "src": "out/pano_iris/balloon_houses_p1.png",
+  "spots": [
+   [
+    173,
+    -10.3,
+    17.9,
+    17.5
+   ]
+  ],
+  "fill": "the same pot standing on a small round wooden platform on posts in the water",
+  "seed": 1
+ },
+ "bubble_bath_p1": {
+  "src": "out/pano_iris/bubble_bath_p1.png",
+  "spots": [
+   [
+    -1.9,
+    -19.5,
+    11.5,
+    16.1
+   ]
+  ],
+  "fill": "rippled turquoise bath water and a little white foam inside the tub rim",
+  "seed": 1
+ },
+ "capybara_pond_p1d": {
+  "src": "out/pano_iris/capybara_pond_p1.png",
+  "spots": [
+   [
+    -44.2,
+    -10.9,
+    10.3,
+    8.0
+   ],
+   [
+    -15,
+    7.6,
+    9.2,
+    5.8
+   ]
+  ],
+  "fill": "brown green pond water with soft ripples pond water with soft ripples",
+  "seed": 1
+ },
+ "capybara_pond_p1e": {
+  "src": "out/pano_iris/capybara_pond_p1.png",
+  "spots": [
+   [
+    6.4,
+    1.8,
+    6.3,
+    8.0
+   ]
+  ],
+  "fill": "the capybara's smooth brown head between its ears, pond water behind",
+  "seed": 1
+ },
+ "cat_alley_p1": {
+  "src": "out/pano_iris/cat_alley_p1.png",
+  "spots": [
+   [
+    -21,
+    -4,
+    11.5,
+    10.3
+   ],
+   [
+    -11,
+    -6.3,
+    8.0,
+    8.6
+   ]
+  ],
+  "fill": "empty blue chair, white wall, green vine low white wall with blue sea behind",
+  "seed": 1
+ },
+ "cat_alley_p1b": {
+  "src": "out/pano_iris/cat_alley_p1.png",
+  "spots": [
+   [
+    18,
+    -7.5,
+    10.3,
+    14.9
+   ]
+  ],
+  "fill": "empty blue chair, white wall, stone lane",
+  "seed": 1
+ },
+ "christmas_village_p1": {
+  "src": "out/pano_iris/christmas_village_p1.png",
+  "spots": [
+   [
+    162.7,
+    -1.2,
+    4.6,
+    11.5
+   ]
+  ],
+  "fill": "empty archway with warm yellow lit wall, wooden floor and the open wooden door",
+  "seed": 1
+ },
+ "christmas_village_p1b": {
+  "src": "out/pano_iris/christmas_village_p1.png",
+  "spots": [
+   [
+    -8.6,
+    -11.6,
+    5.8,
+    9.2
+   ]
+  ],
+  "fill": "dark stone wall, end of the iron railing and snowy cobblestones",
+  "seed": 1
+ },
+ "cliff_coast_p1": {
+  "src": "out/pano_joined/cliff_coast_p1.png",
+  "spots": [
+   [
+    52.6,
+    44.6,
+    23.0,
+    37.9
+   ],
+   [
+    68.7,
+    25.3,
+    12.6,
+    8.0
+   ]
+  ],
+  "fill": "the same grey and white clouds the same grey clouds",
+  "seed": 1
+ },
+ "cloud_dragon_p1": {
+  "src": "out/pano_iris/cloud_dragon_p1.png",
+  "spots": [
+   [
+    38.4,
+    -4.3,
+    6.9,
+    7.5
+   ],
+   [
+    22.4,
+    -6.8,
+    5.2,
+    5.8
+   ]
+  ],
+  "fill": "pine boughs and grey rock grey stones and small green bushes",
+  "seed": 1
+ },
+ "coral_spawning_p1": {
+  "src": "out/pano_iris/coral_spawning_p1.png",
+  "spots": [
+   [
+    -62.1,
+    11.7,
+    23.0,
+    12.6
+   ]
+  ],
+  "fill": "deep blue water with tiny pearls",
+  "seed": 1
+ },
+ "coral_spawning_p1b": {
+  "src": "out/pano_iris/coral_spawning_p1.png",
+  "spots": [
+   [
+    54,
+    11.4,
+    23.0,
+    12.6
+   ]
+  ],
+  "fill": "deep blue water, the pink pearl column at the right edge unbroken",
+  "seed": 1
+ },
+ "country_farm_p1": {
+  "src": "out/pano_joined/country_farm_p1.png",
+  "spots": [
+   [
+    35,
+    -6,
+    17.2,
+    9.2
+   ],
+   [
+    54,
+    -4,
+    18.4,
+    6.9
+   ]
+  ],
+  "fill": "green and straw-coloured pasture with the wooden fence",
+  "seed": 1
+ },
+ "country_farm_p1b": {
+  "src": "out/pano_joined/country_farm_p1.png",
+  "spots": [
+   [
+    164,
+    -5.4,
+    8.0,
+    5.8
+   ]
+  ],
+  "fill": "green and straw-coloured pasture with the wooden fence",
+  "seed": 1
+ },
+ "cyber_city_p1": {
+  "src": "out/pano_joined/cyber_city_p1.png",
+  "spots": [
+   [
+    -1.2,
+    -36.3,
+    18.6,
+    13.7
+   ]
+  ],
+  "fill": "wet dark street with soft pink and cyan reflections",
+  "seed": 1
+ },
+ "cyber_city_p1b": {
+  "src": "out/pano_joined/cyber_city_p1.png",
+  "spots": [
+   [
+    82.2,
+    -35.1,
+    28.5,
+    35.4
+   ]
+  ],
+  "fill": "lit shop front and empty wet pavement with warm reflections",
+  "seed": 1
+ },
+ "fairy_forest_p1": {
+  "src": "out/pano_joined/fairy_forest_p1.png",
+  "spots": [
+   [
+    -171,
+    -3,
+    12.6,
+    12.6
+   ]
+  ],
+  "fill": "dark misty forest with distant trunks and tiny golden lights",
+  "seed": 1
+ },
+ "floating_islands_p1": {
+  "src": "out/pano_joined/floating_islands_p1.png",
+  "spots": [
+   [
+    -2.4,
+    -5.3,
+    5.8,
+    10.3
+   ]
+  ],
+  "fill": "grassy island edge, white clouds behind",
+  "seed": 1
+ },
+ "floating_islands_p1b": {
+  "src": "out/pano_joined/floating_islands_p1.png",
+  "spots": [
+   [
+    -36.7,
+    42.5,
+    32.2,
+    14.9
+   ]
+  ],
+  "fill": "plain deep blue sky",
+  "seed": 1
+ },
+ "future_garden_p1": {
+  "src": "out/pano_joined/future_garden_p1.png",
+  "spots": [
+   [
+    -32.3,
+    47.8,
+    10.3,
+    8.0
+   ]
+  ],
+  "fill": "clear blue sky",
+  "seed": 1
+ },
+ "future_garden_p1b": {
+  "src": "out/pano_joined/future_garden_p1.png",
+  "spots": [
+   [
+    25,
+    43,
+    10.3,
+    6.9
+   ]
+  ],
+  "fill": "clear pale blue sky",
+  "seed": 1
+ },
+ "future_garden_p1c": {
+  "src": "out/pano_joined/future_garden_p1.png",
+  "spots": [
+   [
+    128.4,
+    29.6,
+    8.0,
+    5.8
+   ]
+  ],
+  "fill": "clear pale blue sky",
+  "seed": 1
+ },
+ "giraffe_breakfast_p1": {
+  "src": "out/pano_iris/giraffe_breakfast_p1.png",
+  "spots": [
+   [
+    -38,
+    -3,
+    9.2,
+    24.1
+   ]
+  ],
+  "fill": "clay wall arch and acacia savanna seen between the two white curtains",
+  "seed": 1
+ },
+ "ice_palace_p1": {
+  "src": "out/pano_iris/ice_palace_p1.png",
+  "spots": [
+   [
+    -5.2,
+    -7,
+    12.6,
+    7.5
+   ],
+   [
+    -29.7,
+    9,
+    16.1,
+    6.9
+   ],
+   [
+    26,
+    8.2,
+    17.2,
+    6.9
+   ]
+  ],
+  "fill": "blue pool water with low swells bright empty sky behind the same ice arches",
+  "seed": 1
+ },
+ "jellyfish_p1": {
+  "src": "out/pano_joined/jellyfish_p1.png",
+  "spots": [
+   [
+    178.5,
+    -4.5,
+    14.9,
+    26.4
+   ]
+  ],
+  "fill": "dark blue-black water with tiny plankton points",
+  "seed": 1
+ },
+ "jurassic_beach_p1": {
+  "src": "out/pano_joined/jurassic_beach_p1.png",
+  "spots": [
+   [
+    -58.5,
+    21.5,
+    15.5,
+    5.2
+   ],
+   [
+    -27.8,
+    21,
+    21.3,
+    7.5
+   ]
+  ],
+  "fill": "bright hazy sky near the sun plain pale blue sky",
+  "seed": 1
+ },
+ "jurassic_beach_p1b": {
+  "src": "out/pano_joined/jurassic_beach_p1.png",
+  "spots": [
+   [
+    -2,
+    12.6,
+    10.9,
+    4.6
+   ]
+  ],
+  "fill": "plain blue sky",
+  "seed": 1
+ },
+ "jurassic_jungle_p1": {
+  "src": "out/pano_joined/jurassic_jungle_p1.png",
+  "spots": [
+   [
+    97.3,
+    30.2,
+    18.1,
+    12.6
+   ],
+   [
+    114.5,
+    29.4,
+    11.5,
+    28.6
+   ]
+  ],
+  "fill": "plain pale evening sky",
+  "seed": 1
+ },
+ "jurassic_swamp_p1": {
+  "src": "out/pano_joined/jurassic_swamp_p1.png",
+  "spots": [
+   [
+    -19,
+    5.3,
+    20.7,
+    10.3
+   ]
+  ],
+  "fill": "pale mist, hanging moss and the tree trunk behind it",
+  "seed": 1
+ },
+ "jurassic_swamp_p1b": {
+  "src": "out/pano_joined/jurassic_swamp_p1.png",
+  "spots": [
+   [
+    -53,
+    -0.3,
+    24.1,
+    11.5
+   ]
+  ],
+  "fill": "grey mist, the foot of the far tree and dark water",
+  "seed": 1
+ },
+ "jurassic_swamp_p1c": {
+  "src": "out/pano_joined/jurassic_swamp_p1.png",
+  "spots": [
+   [
+    122,
+    14,
+    6.9,
+    8.0
+   ]
+  ],
+  "fill": "pale misty tree crowns",
+  "seed": 1
+ },
+ "kelp_forest_p1": {
+  "src": "out/pano_joined/kelp_forest_p1.png",
+  "spots": [
+   [
+    -123.3,
+    25.5,
+    14.9,
+    6.9
+   ],
+   [
+    -106,
+    29.4,
+    11.5,
+    5.8
+   ]
+  ],
+  "fill": "blue-green water with thin far kelp stalks, the golden kelp stalk in front goes on whole blue-green water with thin far kelp stalks",
+  "seed": 1
+ },
+ "kelp_forest_p1b": {
+  "src": "out/pano_joined/kelp_forest_p1.png",
+  "spots": [
+   [
+    93.3,
+    22,
+    8.6,
+    4.6
+   ]
+  ],
+  "fill": "blue-green water, the golden kelp stalk goes on whole",
+  "seed": 1
+ },
+ "lantern_festival_p1": {
+  "src": "out/pano_joined/lantern_festival_p1.png",
+  "spots": [
+   [
+    103.4,
+    -3,
+    5.8,
+    6.9
+   ]
+  ],
+  "fill": "empty lit pavilion floor, dark lawn and far crowd behind",
+  "seed": 1
+ },
+ "lantern_festival_p1b": {
+  "src": "out/pano_joined/lantern_festival_p1.png",
+  "spots": [
+   [
+    -98,
+    -8,
+    32.2,
+    10.3
+   ]
+  ],
+  "fill": "the same dark wooden boat lies empty, dark water and lit far shore behind",
+  "seed": 1
+ },
+ "mammoth_steppe_p1": {
+  "src": "out/pano_iris/mammoth_steppe_p1.png",
+  "spots": [
+   [
+    11.7,
+    -3.5,
+    20.7,
+    13.8
+   ],
+   [
+    3.2,
+    2.5,
+    10.3,
+    14.9
+   ]
+  ],
+  "fill": "golden grass in snow, pale water and horizon behind pale evening sky with low clouds, straight horizon, snowy plain",
+  "seed": 1
+ },
+ "mammoth_steppe_p1b": {
+  "src": "out/pano_iris/mammoth_steppe_p1.png",
+  "spots": [
+   [
+    -35.7,
+    1.5,
+    5.8,
+    12.6
+   ]
+  ],
+  "fill": "blue ice mountains, water and golden grass",
+  "seed": 1
+ },
+ "mars_p1": {
+  "src": "out/pano_joined/mars_p1.png",
+  "spots": [
+   [
+    -116,
+    19,
+    32.2,
+    29.9
+   ],
+   [
+    -90,
+    19,
+    32.2,
+    29.9
+   ]
+  ],
+  "fill": "dusk sky with violet clouds, thin pale ring arc, red canyon rim below",
+  "seed": 1
+ },
+ "mars_p1b": {
+  "src": "out/pano_joined/mars_p1.png",
+  "spots": [
+   [
+    -64,
+    19,
+    32.2,
+    29.9
+   ]
+  ],
+  "fill": "dusk sky with violet clouds, thin pale ring arc, red canyon rim below",
+  "seed": 1
+ },
+ "medieval_town_p1": {
+  "src": "out/pano_joined/medieval_town_p1.png",
+  "spots": [
+   [
+    -137.7,
+    -16.5,
+    19.5,
+    19.5
+   ]
+  ],
+  "fill": "empty sunlit cobblestones, wooden market stalls and the lane behind",
+  "seed": 1
+ },
+ "medieval_town_p1b": {
+  "src": "out/pano_joined/medieval_town_p1.png",
+  "spots": [
+   [
+    -93.4,
+    -15.8,
+    16.1,
+    21.8
+   ]
+  ],
+  "fill": "dark empty open doorway in the stone arch, cobblestones in front",
+  "seed": 1
+ },
+ "melon_soda_p1": {
+  "src": "out/pano_iris/melon_soda_p1.png",
+  "spots": [
+   [
+    64.3,
+    75.5,
+    11.5,
+    24.1
+   ]
+  ],
+  "fill": "clear blue sky",
+  "seed": 1
+ },
+ "moon_surface_p1": {
+  "src": "out/pano_joined/moon_surface_p1.png",
+  "spots": [
+   [
+    24,
+    -6,
+    14.9,
+    12.1
+   ]
+  ],
+  "fill": "grey moon ground with small stones and craters",
+  "seed": 1
+ },
+ "sahara_dunes_p1": {
+  "src": "out/pano_joined/sahara_dunes_p1.png",
+  "spots": [
+   [
+    -132,
+    6,
+    34.5,
+    29.9
+   ]
+  ],
+  "fill": "pale, even evening sky with a soft orange glow above the far dune horizon",
+  "seed": 1
+ },
+ "sled_dogs_p1": {
+  "src": "out/pano_iris/sled_dogs_p1.png",
+  "spots": [
+   [
+    -1.2,
+    -3.1,
+    10.9,
+    8.6
+   ]
+  ],
+  "fill": "straw bed and flat snow behind",
+  "seed": 1
+ },
+ "sleeping_robot_p1": {
+  "src": "out/pano_iris/sleeping_robot_p1.png",
+  "spots": [
+   [
+    -15.4,
+    -14.3,
+    8.0,
+    9.0
+   ],
+   [
+    7.8,
+    -13.7,
+    10.7,
+    13.9
+   ]
+  ],
+  "fill": "grass, flowers and the robot's green belly in shadow grass, the robot's green belly and dark shadow beside the round metal foot",
+  "seed": 1
+ },
+ "snow_cabin_p1": {
+  "src": "out/pano_joined/snow_cabin_p1.png",
+  "spots": [
+   [
+    3.5,
+    2.7,
+    6.9,
+    10.3
+   ]
+  ],
+  "fill": "smooth snow-covered roof with a straight ridge, dark firs and evening sky behind",
+  "seed": 1
+ },
+ "space_station_p1": {
+  "src": "out/pano_joined/space_station_p1.png",
+  "spots": [
+   [
+    -101,
+    -9.3,
+    13.8,
+    9.2
+   ],
+   [
+    -135.7,
+    -8,
+    9.2,
+    9.2
+   ]
+  ],
+  "fill": "the same small blue hologram screen showing a simple round planet and a few lines",
+  "seed": 1
+ },
+ "stadium_lights_p1": {
+  "src": "out/pano_iris/stadium_lights_p1.png",
+  "spots": [
+   [
+    -179,
+    -10,
+    4.6,
+    8.0
+   ]
+  ],
+  "fill": "plain green grass with the thin white line",
+  "seed": 1
+ },
+ "under_ice_p1": {
+  "src": "out/pano_iris/under_ice_p1.png",
+  "spots": [
+   [
+    26,
+    -4.7,
+    16.1,
+    8.0
+   ]
+  ],
+  "fill": "clear deep blue water",
+  "seed": 1
+ },
+ "vineyard_p1": {
+  "src": "out/pano_joined/vineyard_p1.png",
+  "spots": [
+   [
+    -44,
+    -9,
+    9.2,
+    32.2
+   ]
+  ],
+  "fill": "vine rows, leaves and the far road with cypresses continue evenly",
+  "seed": 1
+ },
+ "alpaca_village_p2": {
+  "src": "out/pano_iris/alpaca_village_p2.png",
+  "spots": [
+   [
+    21.1,
+    -6.1,
+    14.3,
+    9.5
+   ]
+  ],
+  "fill": "golden grass, low stone wall and hut wall with the dark doorway",
+  "seed": 1
+ },
+ "ancient_temple_p2": {
+  "src": "out/pano_joined/ancient_temple_p2.png",
+  "spots": [
+   [
+    49.2,
+    -42.9,
+    10.3,
+    10.3
+   ]
+  ],
+  "fill": "empty grey stone paving and steps",
+  "seed": 1
+ },
+ "ancient_temple_p2b": {
+  "src": "out/pano_joined/ancient_temple_p2.png",
+  "spots": [
+   [
+    -6,
+    -19.9,
+    12.6,
+    12.6
+   ]
+  ],
+  "fill": "empty grey stone steps and rocks at the edge",
+  "seed": 1
+ },
+ "aquarium_tunnel_p2": {
+  "src": "out/pano_iris/aquarium_tunnel_p2.png",
+  "spots": [
+   [
+    94.6,
+    -38.5,
+    13.8,
+    9.2
+   ]
+  ],
+  "fill": "smooth rounded spotted wing edge of the ray, pale sand in front of it",
+  "seed": 1
+ },
+ "aquarium_tunnel_p2b": {
+  "src": "out/pano_iris/aquarium_tunnel_p2.png",
+  "spots": [
+   [
+    -66,
+    -14,
+    12.6,
+    10.3
+   ]
+  ],
+  "fill": "green water plants, dark water and pale sand behind the glass",
+  "seed": 1
+ },
+ "aquarium_tunnel_p2c": {
+  "src": "out/pano_iris/aquarium_tunnel_p2.png",
+  "spots": [
+   [
+    56,
+    -14,
+    14.9,
+    10.3
+   ]
+  ],
+  "fill": "green water plants, dark water and pale sand behind the glass",
+  "seed": 1
+ },
+ "baby_penguins_p2": {
+  "src": "out/pano_iris/baby_penguins_p2.png",
+  "spots": [
+   [
+    43,
+    -24.7,
+    14.9,
+    14.9
+   ]
+  ],
+  "fill": "smooth shaded snow",
+  "seed": 1
+ },
+ "baby_penguins_p2b": {
+  "src": "out/pano_iris/baby_penguins_p2.png",
+  "spots": [
+   [
+    -57.7,
+    -2,
+    18.4,
+    12.6
+   ]
+  ],
+  "fill": "smooth snow ridge before the blue ice wall",
+  "seed": 1
+ },
+ "baby_penguins_p2c": {
+  "src": "out/pano_iris/baby_penguins_p2.png",
+  "spots": [
+   [
+    -152.6,
+    -17.3,
+    12.6,
+    26.4
+   ]
+  ],
+  "fill": "snow edge and dark turquoise water with the far ice wall",
+  "seed": 1
+ },
+ "balloon_houses_p2": {
+  "src": "out/pano_iris/balloon_houses_p2.png",
+  "spots": [
+   [
+    174.5,
+    -5.2,
+    5.8,
+    19.5
+   ]
+  ],
+  "fill": "green lawn, stone wall and autumn trees behind",
+  "seed": 1
+ },
+ "butterfly_forest_p2": {
+  "src": "out/pano_iris/butterfly_forest_p2.png",
+  "spots": [
+   [
+    -147.7,
+    -4.5,
+    16.1,
+    13.8
+   ]
+  ],
+  "fill": "green leaves, small flowers and dim forest behind",
+  "seed": 1
+ },
+ "butterfly_forest_p2b": {
+  "src": "out/pano_iris/butterfly_forest_p2.png",
+  "spots": [
+   [
+    79.8,
+    -12.5,
+    16.1,
+    18.4
+   ]
+  ],
+  "fill": "dark mossy tree trunk with green leaves at its foot",
+  "seed": 1
+ },
+ "butterfly_forest_p2c": {
+  "src": "out/pano_iris/butterfly_forest_p2.png",
+  "spots": [
+   [
+    -109.6,
+    -4.8,
+    20.7,
+    20.7
+   ]
+  ],
+  "fill": "green leaves, small red flowers and tree trunks behind",
+  "seed": 1
+ },
+ "capybara_pond_p2": {
+  "src": "out/pano_iris/capybara_pond_p2.png",
+  "spots": [
+   [
+    -31,
+    -8.7,
+    5.8,
+    13.8
+   ]
+  ],
+  "fill": "lily pads on calm evening water with pink reflections",
+  "seed": 1
+ },
+ "capybara_pond_p2b": {
+  "src": "out/pano_iris/capybara_pond_p2.png",
+  "spots": [
+   [
+    99.5,
+    13.4,
+    8.6,
+    19.0
+   ]
+  ],
+  "fill": "bare curved branch before the glowing evening sky",
+  "seed": 1
+ },
+ "capybara_pond_p2c": {
+  "src": "out/pano_iris/capybara_pond_p2.png",
+  "spots": [
+   [
+    -129,
+    36.3,
+    6.9,
+    11.5
+   ]
+  ],
+  "fill": "branches, pink blossoms and blue sky",
+  "seed": 1
+ },
+ "christmas_village_p2": {
+  "src": "out/pano_iris/christmas_village_p2.png",
+  "spots": [
+   [
+    -165,
+    -15.5,
+    21.8,
+    21.8
+   ]
+  ],
+  "fill": "bright white snow with the same rough, sunlit texture as beside it",
+  "seed": 1
+ },
+ "cliff_coast_p2": {
+  "src": "out/pano_joined/cliff_coast_p2.png",
+  "spots": [
+   [
+    -50.5,
+    2.2,
+    23.0,
+    14.9
+   ]
+  ],
+  "fill": "evening sky, calm sea and the grassy clifftop edge",
+  "seed": 1
+ },
+ "coral_reef_p2": {
+  "src": "out/pano_joined/coral_reef_p2.png",
+  "spots": [
+   [
+    8.6,
+    -23.5,
+    32.2,
+    28.7
+   ]
+  ],
+  "fill": "long green anemone tentacles with violet tips over the pink anemone body",
+  "seed": 1
+ },
+ "coral_reef_p2b": {
+  "src": "out/pano_joined/coral_reef_p2.png",
+  "spots": [
+   [
+    -30.3,
+    -27.4,
+    27.6,
+    13.8
+   ]
+  ],
+  "fill": "white sand with shell bits, brown anemones behind, green tentacles at both edges",
+  "seed": 1
+ },
+ "country_farm_p2": {
+  "src": "out/pano_joined/country_farm_p2.png",
+  "spots": [
+   [
+    -34.7,
+    -9.9,
+    9.2,
+    8.0
+   ]
+  ],
+  "fill": "stone terrace and house wall behind the golden rice",
+  "seed": 1
+ },
+ "cyber_city_p2": {
+  "src": "out/pano_joined/cyber_city_p2.png",
+  "spots": [
+   [
+    -53.5,
+    37.4,
+    17.2,
+    13.8
+   ]
+  ],
+  "fill": "dark night sky",
+  "seed": 1
+ },
+ "earth_orbit_p2": {
+  "src": "out/pano_joined/earth_orbit_p2.png",
+  "spots": [
+   [
+    -12.5,
+    50.5,
+    25.3,
+    14.9
+   ]
+  ],
+  "fill": "black starry sky with faint Milky Way",
+  "seed": 1
+ },
+ "earth_orbit_p2b": {
+  "src": "out/pano_joined/earth_orbit_p2.png",
+  "spots": [
+   [
+    94.2,
+    21.6,
+    21.8,
+    16.1
+   ]
+  ],
+  "fill": "black starry sky with Milky Way clouds",
+  "seed": 1
+ },
+ "earth_orbit_p2c": {
+  "src": "out/pano_joined/earth_orbit_p2.png",
+  "spots": [
+   [
+    180,
+    -19,
+    18.4,
+    25.3
+   ]
+  ],
+  "fill": "dark ocean with grey cloud veils, thin orange rim of the Earth above",
+  "seed": 1
+ },
+ "fireflies_p2": {
+  "src": "out/pano_joined/fireflies_p2.png",
+  "spots": [
+   [
+    2.5,
+    54,
+    32.2,
+    23.0
+   ]
+  ],
+  "fill": "plain dark blue-grey night sky between the tree crowns",
+  "seed": 1
+ },
+ "flower_field_p2": {
+  "src": "out/pano_joined/flower_field_p2.png",
+  "spots": [
+   [
+    52.7,
+    45.8,
+    11.5,
+    18.4
+   ],
+   [
+    24.7,
+    35.5,
+    19.5,
+    6.9
+   ]
+  ],
+  "fill": "bright hazy sky beside the sun blue sky with thin haze",
+  "seed": 1
+ },
+ "flower_field_p2b": {
+  "src": "out/pano_joined/flower_field_p2.png",
+  "spots": [
+   [
+    103.2,
+    32,
+    5.8,
+    9.2
+   ]
+  ],
+  "fill": "pale blue sky",
+  "seed": 1
+ },
+ "forest_morning_p2": {
+  "src": "out/pano_joined/forest_morning_p2.png",
+  "spots": [
+   [
+    83.5,
+    -43.5,
+    33.3,
+    36.8
+   ]
+  ],
+  "fill": "green meadow grass with small purple and yellow flowers",
+  "seed": 1
+ },
+ "forest_morning_p2b": {
+  "src": "out/pano_joined/forest_morning_p2.png",
+  "spots": [
+   [
+    -26.2,
+    -72.3,
+    19.5,
+    6.9
+   ]
+  ],
+  "fill": "green meadow grass with small flowers",
+  "seed": 1
+ },
+ "forest_morning_p2c": {
+  "src": "out/pano_joined/forest_morning_p2.png",
+  "spots": [
+   [
+    152,
+    -29.5,
+    6.3,
+    5.8
+   ]
+  ],
+  "fill": "green meadow grass with small flowers",
+  "seed": 1
+ },
+ "giant_kites_p2": {
+  "src": "out/pano_iris/giant_kites_p2.png",
+  "spots": [
+   [
+    148.1,
+    24.5,
+    23.0,
+    16.1
+   ]
+  ],
+  "fill": "plain violet evening sky",
+  "seed": 1
+ },
+ "giraffe_breakfast_p2": {
+  "src": "out/pano_iris/giraffe_breakfast_p2.png",
+  "spots": [
+   [
+    25.8,
+    -6.3,
+    10.3,
+    18.4
+   ]
+  ],
+  "fill": "sandy path, thatched hut and dry savanna bushes, wooden deck edge below",
+  "seed": 1
+ },
+ "hot_spring_p2": {
+  "src": "out/pano_joined/hot_spring_p2.png",
+  "spots": [
+   [
+    26.3,
+    -26.3,
+    12.6,
+    6.9
+   ]
+  ],
+  "fill": "dark clear pool water over stones with soft blue reflections",
+  "seed": 1
+ },
+ "jurassic_beach_p2": {
+  "src": "out/pano_joined/jurassic_beach_p2.png",
+  "spots": [
+   [
+    107.2,
+    -8,
+    20.7,
+    12.6
+   ]
+  ],
+  "fill": "green fern plain with far herds",
+  "seed": 1
+ },
+ "jurassic_beach_p2b": {
+  "src": "out/pano_joined/jurassic_beach_p2.png",
+  "spots": [
+   [
+    176,
+    -12,
+    9.2,
+    20.7
+   ]
+  ],
+  "fill": "green fern plain, far herd and evening horizon behind the dinosaur's rounded back",
+  "seed": 1
+ },
+ "jurassic_jungle_p2": {
+  "src": "out/pano_joined/jurassic_jungle_p2.png",
+  "spots": [
+   [
+    72,
+    -23.4,
+    16.1,
+    11.5
+   ],
+   [
+    100.8,
+    -26.8,
+    23.6,
+    13.2
+   ]
+  ],
+  "fill": "stony grassy shore and calm grey-green water stony grassy shore, ferns and calm grey-green water",
+  "seed": 1
+ },
+ "jurassic_jungle_p2b": {
+  "src": "out/pano_joined/jurassic_jungle_p2.png",
+  "spots": [
+   [
+    147.2,
+    -19.5,
+    16.1,
+    11.5
+   ]
+  ],
+  "fill": "stony grassy shore and calm grey-green water",
+  "seed": 1
+ },
+ "mammoth_steppe_p2": {
+  "src": "out/pano_iris/mammoth_steppe_p2.png",
+  "spots": [
+   [
+    -38.2,
+    8.7,
+    16.7,
+    24.1
+   ],
+   [
+    -25.4,
+    3.7,
+    10.3,
+    10.9
+   ]
+  ],
+  "fill": "meadow, small birches and blue glacier wall behind sunny meadow, trees and glacier foot",
+  "seed": 1
+ },
+ "mammoth_steppe_p2b": {
+  "src": "out/pano_iris/mammoth_steppe_p2.png",
+  "spots": [
+   [
+    85,
+    5,
+    18.4,
+    11.5
+   ]
+  ],
+  "fill": "sunny golden meadow, dark forest edge behind",
+  "seed": 1
+ },
+ "medieval_town_p2": {
+  "src": "out/pano_joined/medieval_town_p2.png",
+  "spots": [
+   [
+    -103.5,
+    -35.5,
+    16.1,
+    24.1
+   ]
+  ],
+  "fill": "pale stone quay edge and paving slabs, green harbor water beside it",
+  "seed": 1
+ },
+ "medieval_town_p2b": {
+  "src": "out/pano_joined/medieval_town_p2.png",
+  "spots": [
+   [
+    127.8,
+    -20.3,
+    6.9,
+    6.9
+   ],
+   [
+    97.9,
+    -4.9,
+    24.1,
+    5.8
+   ]
+  ],
+  "fill": "pale stone paving slabs foot of the stone house wall and empty stone quay",
+  "seed": 1
+ },
+ "mountain_village_p2": {
+  "src": "out/pano_joined/mountain_village_p2.png",
+  "spots": [
+   [
+    26,
+    -15,
+    17.8,
+    13.8
+   ]
+  ],
+  "fill": "green pasture with yellow and purple flowers",
+  "seed": 1
+ },
+ "oasis_p2": {
+  "src": "out/pano_joined/oasis_p2.png",
+  "spots": [
+   [
+    -18.8,
+    -9.2,
+    9.2,
+    12.6
+   ]
+  ],
+  "fill": "plain desert sand behind the neck of the front camel",
+  "seed": 1
+ },
+ "paper_sea_p2": {
+  "src": "out/pano_iris/paper_sea_p2.png",
+  "spots": [
+   [
+    -86.2,
+    1,
+    31.0,
+    18.4
+   ]
+  ],
+  "fill": "the plain cream and pink tissue paper layers behind, green ribbon below",
+  "seed": 1
+ },
+ "paper_sea_p2b": {
+  "src": "out/pano_iris/paper_sea_p2.png",
+  "spots": [
+   [
+    86.9,
+    -7.7,
+    34.5,
+    17.2
+   ]
+  ],
+  "fill": "the plain cream tissue paper layers behind, green tissue ribbon along the lower edge",
+  "seed": 1
+ },
+ "sahara_dunes_p2": {
+  "src": "out/pano_joined/sahara_dunes_p2.png",
+  "spots": [
+   [
+    30.5,
+    55.8,
+    17.2,
+    6.9
+   ]
+  ],
+  "fill": "dark blue night sky with small stars",
+  "seed": 1
+ },
+ "sahara_dunes_p2b": {
+  "src": "out/pano_joined/sahara_dunes_p2.png",
+  "spots": [
+   [
+    150.5,
+    49.5,
+    21.8,
+    10.3
+   ],
+   [
+    167.1,
+    52,
+    20.7,
+    6.9
+   ]
+  ],
+  "fill": "dark blue night sky with small stars",
+  "seed": 1
+ },
+ "saturn_rings_p2": {
+  "src": "out/pano_joined/saturn_rings_p2.png",
+  "spots": [
+   [
+    23.5,
+    -28,
+    10.3,
+    9.2
+   ]
+  ],
+  "fill": "dark gravel with small white and brown stones",
+  "seed": 1
+ },
+ "sled_dogs_p2": {
+  "src": "out/pano_iris/sled_dogs_p2.png",
+  "spots": [
+   [
+    -16.1,
+    10.8,
+    20.7,
+    8.9
+   ]
+  ],
+  "fill": "flat grey shore rocks and green grass with white cotton grass",
+  "seed": 1
+ },
+ "sleeping_robot_p2": {
+  "src": "out/pano_iris/sleeping_robot_p2.png",
+  "spots": [
+   [
+    -82.9,
+    -36.4,
+    20.7,
+    9.2
+   ]
+  ],
+  "fill": "pale smooth sand with small pebbles",
+  "seed": 1
+ },
+ "sleeping_robot_p2b": {
+  "src": "out/pano_iris/sleeping_robot_p2.png",
+  "spots": [
+   [
+    -7.2,
+    -30.1,
+    13.8,
+    5.8
+   ]
+  ],
+  "fill": "pale smooth sand at the water's edge",
+  "seed": 1
+ },
+ "solar_system_p2": {
+  "src": "out/pano_joined/solar_system_p2.png",
+  "spots": [
+   [
+    -17.3,
+    -16.9,
+    10.3,
+    8.6
+   ]
+  ],
+  "fill": "grey cratered moon ground",
+  "seed": 1
+ },
+ "stone_pillars_p2": {
+  "src": "out/pano_iris/stone_pillars_p2.png",
+  "spots": [
+   [
+    -129.4,
+    14.5,
+    10.3,
+    6.9
+   ]
+  ],
+  "fill": "weathered grey-green bridge stones",
+  "seed": 1
+ },
+ "sunken_ship_p2": {
+  "src": "out/pano_joined/sunken_ship_p2.png",
+  "spots": [
+   [
+    126.9,
+    27.1,
+    34.2,
+    30.2
+   ],
+   [
+    129.4,
+    -1.4,
+    11.5,
+    9.2
+   ]
+  ],
+  "fill": "plain deep blue water dark blue water and dim far ruins",
+  "seed": 1
+ },
+ "sunken_ship_p2b": {
+  "src": "out/pano_joined/sunken_ship_p2.png",
+  "spots": [
+   [
+    98.8,
+    20,
+    34.3,
+    30.7
+   ]
+  ],
+  "fill": "plain deep blue water",
+  "seed": 1
+ },
+ "tropical_beach_p2": {
+  "src": "out/pano_joined/tropical_beach_p2.png",
+  "spots": [
+   [
+    31.4,
+    -2.3,
+    9.8,
+    13.2
+   ]
+  ],
+  "fill": "orange evening sky, straight clear horizon, calm lagoon water with soft ripples",
+  "seed": 1
+ },
+ "bamboo_grove_p3": {
+  "src": "out/pano_iris/bamboo_grove_p3.png",
+  "spots": [
+   [
+    -154.5,
+    -15.4,
+    12.1,
+    10.9
+   ]
+  ],
+  "fill": "dark timber wall, stone path and the green bamboo stem",
+  "seed": 1
+ },
+ "city_night_view_p3": {
+  "src": "out/pano_iris/city_night_view_p3.png",
+  "spots": [
+   [
+    108,
+    -7,
+    8.0,
+    10.3
+   ]
+  ],
+  "fill": "earth in the clay pot, thin olive trunk, dry golden grass behind",
+  "seed": 1
+ },
+ "coral_reef_p3": {
+  "src": "out/pano_iris/coral_reef_p3.png",
+  "spots": [
+   [
+    21.4,
+    5.6,
+    23.0,
+    9.2
+   ]
+  ],
+  "fill": "clear blue water above the reef and the tiny golden fish",
+  "seed": 1
+ },
+ "country_farm_p3": {
+  "src": "out/pano_iris/country_farm_p3.png",
+  "spots": [
+   [
+    -0.8,
+    -21,
+    33.9,
+    16.1
+   ]
+  ],
+  "fill": "calm pond water with soft ripples and mirrored branches",
+  "seed": 1
+ },
+ "country_farm_p3b": {
+  "src": "out/pano_iris/country_farm_p3.png",
+  "spots": [
+   [
+    68.3,
+    -14,
+    29.9,
+    8.0
+   ],
+   [
+    48.4,
+    -12.9,
+    6.9,
+    5.8
+   ]
+  ],
+  "fill": "green sunlit grass",
+  "seed": 1
+ },
+ "cyber_city_p3": {
+  "src": "out/pano_iris/cyber_city_p3.png",
+  "spots": [
+   [
+    132.5,
+    11.5,
+    32.2,
+    20.7
+   ],
+   [
+    107.5,
+    10,
+    20.7,
+    10.3
+   ]
+  ],
+  "fill": "plain pink glowing curved bridge wall with one smooth turquoise neon line lower floors of the pink tower with small lit windows",
+  "seed": 1
+ },
+ "floating_islands_p3": {
+  "src": "out/pano_iris/floating_islands_p3.png",
+  "spots": [
+   [
+    -162.5,
+    22.1,
+    6.1,
+    6.1
+   ]
+  ],
+  "fill": "plain lilac evening sky",
+  "seed": 1
+ },
+ "forest_morning_p3": {
+  "src": "out/pano_iris/forest_morning_p3.png",
+  "spots": [
+   [
+    -37.2,
+    -23.9,
+    14.9,
+    14.9
+   ]
+  ],
+  "fill": "mossy log with bluebells and green leaves behind",
+  "seed": 1
+ },
+ "jurassic_beach_p3": {
+  "src": "out/pano_iris/jurassic_beach_p3.png",
+  "spots": [
+   [
+    22.5,
+    37.9,
+    11.5,
+    10.3
+   ]
+  ],
+  "fill": "clear blue sky",
+  "seed": 1
+ },
+ "jurassic_beach_p3b": {
+  "src": "out/pano_iris/jurassic_beach_p3.png",
+  "spots": [
+   [
+    134.6,
+    47.7,
+    14.9,
+    8.0
+   ]
+  ],
+  "fill": "clear blue sky",
+  "seed": 1
+ },
+ "lake_dawn_p3": {
+  "src": "out/pano_iris/lake_dawn_p3.png",
+  "spots": [
+   [
+    -1.9,
+    -11.7,
+    7.6,
+    5.9
+   ]
+  ],
+  "fill": "calm pink and grey-green water",
+  "seed": 1
+ },
+ "lantern_festival_p3": {
+  "src": "out/pano8k/lantern_festival_p3.png",
+  "spots": [
+   [
+    -134,
+    33.6,
+    12.6,
+    11.5
+   ]
+  ],
+  "fill": "one evenly lit, pale full moon with a soft halo in the blue night sky",
+  "seed": 1
+ },
+ "snow_cabin_p3": {
+  "src": "out/pano_iris/snow_cabin_p3.png",
+  "spots": [
+   [
+    -103.7,
+    11.5,
+    9.2,
+    9.2
+   ],
+   [
+    -70.5,
+    11,
+    6.9,
+    6.9
+   ]
+  ],
+  "fill": "snowy dark fir and blue evening sky blue evening sky beside the snowy fir",
+  "seed": 1
+ },
+ "sunken_ship_p3": {
+  "src": "out/pano_iris/sunken_ship_p3.png",
+  "spots": [
+   [
+    -28.6,
+    -68.3,
+    20.7,
+    8.0
+   ],
+   [
+    -10,
+    -61.3,
+    5.8,
+    5.8
+   ]
+  ],
+  "fill": "cracked yellow-brown stone floor",
+  "seed": 1
+ },
+ "alien_planet_p4": {
+  "src": "out/pano_iris/alien_planet_p4.png",
+  "spots": [
+   [
+    -80,
+    -70,
+    34.5,
+    34.5
+   ]
+  ],
+  "fill": "dark clear ice with white frozen bubbles and a soft teal glow",
+  "seed": 1
+ },
+ "city_night_view_p4": {
+  "src": "out/pano_iris/city_night_view_p4.png",
+  "spots": [
+   [
+    -82,
+    -3.9,
+    9.2,
+    6.9
+   ]
+  ],
+  "fill": "empty snowy street between old houses with warm lamps",
+  "seed": 1
+ },
+ "coral_reef_p4": {
+  "src": "out/pano8k/coral_reef_p4.png",
+  "spots": [
+   [
+    -40.6,
+    -13.6,
+    21.8,
+    16.1
+   ]
+  ],
+  "fill": "white sand with a few green seagrass blades in front",
+  "seed": 1
+ },
+ "hot_spring_p4": {
+  "src": "out/pano8k/hot_spring_p4.png",
+  "spots": [
+   [
+    -56.7,
+    22.2,
+    11.7,
+    15.8
+   ]
+  ],
+  "fill": "plain lit stone vault and pale wall under the arch",
+  "seed": 1
+ },
+ "jellyfish_p4": {
+  "src": "out/pano8k/jellyfish_p4.png",
+  "spots": [
+   [
+    180,
+    -32,
+    34.5,
+    20.7
+   ]
+  ],
+  "fill": "dark floor with the same soft, blurred blue glow as on both sides",
+  "seed": 1
+ },
+ "jurassic_beach_p4": {
+  "src": "out/pano_iris/jurassic_beach_p4.png",
+  "spots": [
+   [
+    26.1,
+    3,
+    27.6,
+    16.1
+   ]
+  ],
+  "fill": "hazy blue-green water with soft sunlight above the sandy floor",
+  "seed": 1
+ },
+ "jurassic_beach_p4b": {
+  "src": "out/pano_iris/jurassic_beach_p4.png",
+  "spots": [
+   [
+    -14.6,
+    12.8,
+    18.4,
+    12.6
+   ]
+  ],
+  "fill": "hazy blue-green water below the golden surface",
+  "seed": 1
+ },
+ "jurassic_swamp_p4": {
+  "src": "out/pano_iris/jurassic_swamp_p4.png",
+  "spots": [
+   [
+    -99,
+    25,
+    23.0,
+    13.8
+   ]
+  ],
+  "fill": "plain orange and copper evening clouds",
+  "seed": 1
+ },
+ "kelp_forest_p4": {
+  "src": "out/pano8k/kelp_forest_p4.png",
+  "spots": [
+   [
+    -20.7,
+    -6.4,
+    34.5,
+    34.5
+   ]
+  ],
+  "fill": "reef rock with golden kelp, green and brown weed, blue-green water behind",
+  "seed": 1
+ },
+ "kelp_forest_p4b": {
+  "src": "out/pano8k/kelp_forest_p4.png",
+  "spots": [
+   [
+    14.6,
+    -3.8,
+    31.0,
+    33.3
+   ]
+  ],
+  "fill": "reef rock with golden kelp, green and brown weed, blue-green water behind",
+  "seed": 1
+ },
+ "lake_dawn_p4": {
+  "src": "out/pano_iris/lake_dawn_p4.png",
+  "spots": [
+   [
+    -20.7,
+    -15.2,
+    13.8,
+    12.6
+   ]
+  ],
+  "fill": "calm pink and lilac lake water, edge of the pine reflection on the right",
+  "seed": 1
+ },
+ "lantern_festival_p4": {
+  "src": "out/pano_iris/lantern_festival_p4.png",
+  "spots": [
+   [
+    49.5,
+    42,
+    9.2,
+    6.9
+   ]
+  ],
+  "fill": "plain dark blue dusk sky",
+  "seed": 1
+ },
+ "medieval_town_p4": {
+  "src": "out/pano_iris/medieval_town_p4.png",
+  "spots": [
+   [
+    111.3,
+    -9.2,
+    19.2,
+    12.6
+   ]
+  ],
+  "fill": "closed round wooden lids on both barrels, dark red door and leaning picture frames behind",
+  "seed": 1
+ },
+ "rainy_window_p4": {
+  "src": "out/pano8k/rainy_window_p4.png",
+  "spots": [
+   [
+    131.4,
+    10.6,
+    6.9,
+    4.6
+   ]
+  ],
+  "fill": "dark wooden lintel beam",
+  "seed": 1
+ },
+ "salt_flat_p4": {
+  "src": "out/pano_iris/salt_flat_p4.png",
+  "spots": [
+   [
+    -70.7,
+    -11.7,
+    10.3,
+    19.5
+   ]
+  ],
+  "fill": "still pink lake water with the mirrored red mountain",
+  "seed": 1
+ },
+ "salt_flat_p4b": {
+  "src": "out/pano_iris/salt_flat_p4.png",
+  "spots": [
+   [
+    12.2,
+    -14.5,
+    8.0,
+    11.5
+   ]
+  ],
+  "fill": "still pale pink and blue lake water",
+  "seed": 1
+ },
+ "snow_cabin_p4": {
+  "src": "out/pano_iris/snow_cabin_p4.png",
+  "spots": [
+   [
+    -64,
+    30.5,
+    20.7,
+    14.9
+   ],
+   [
+    -40,
+    70.8,
+    34.5,
+    9.2
+   ]
+  ],
+  "fill": "clear light blue dusk sky above the dark mountains plain blue dusk sky",
+  "seed": 1
+ },
+ "starry_night_p4": {
+  "src": "out/pano8k/starry_night_p4.png",
+  "spots": [
+   [
+    -130.8,
+    33.8,
+    6.9,
+    6.3
+   ]
+  ],
+  "fill": "dark blue-grey night sky with small stars",
+  "seed": 1
+ },
+ "sunset_meadow_p4": {
+  "src": "out/pano8k/sunset_meadow_p4.png",
+  "spots": [
+   [
+    -21.5,
+    -8,
+    23.0,
+    18.4
+   ]
+  ],
+  "fill": "glittering golden river in the low sun, grassy bank edge below",
+  "seed": 1
+ },
+ "sunset_meadow_p4b": {
+  "src": "out/pano8k/sunset_meadow_p4.png",
+  "spots": [
+   [
+    -100,
+    31.5,
+    18.4,
+    17.2
+   ]
+  ],
+  "fill": "plain golden evening sky with soft haze",
+  "seed": 1
+ },
+ "sunset_meadow_p4c": {
+  "src": "out/pano8k/sunset_meadow_p4.png",
+  "spots": [
+   [
+    28.9,
+    30.5,
+    6.9,
+    7.5
+   ]
+  ],
+  "fill": "plain golden evening sky with soft haze",
+  "seed": 1
+ },
+ "whale_ocean_p4": {
+  "src": "out/pano8k/whale_ocean_p4.png",
+  "spots": [
+   [
+    -77.4,
+    0.7,
+    4.4,
+    2.9
+   ]
+  ],
+  "fill": "dark blue horizon and grey cloud",
+  "seed": 1
+ },
+ "lantern_festival_p1c": {
+  "src": "out/pano_joined/lantern_festival_p1.png",
+  "spots": [
+   [
+    103.6,
+    -4,
+    8,
+    8.5
+   ]
+  ],
+  "fill": "dark green lawn in front of dark trees and a far crowd at night",
+  "seed": 3
+ },
+ "capybara_pond_p2_p3": {
+  "src": "out/pano_iris/capybara_pond_p2.png",
+  "spots": [
+   [
+    99,
+    12.5,
+    15,
+    24
+   ]
+  ],
+  "fill": "palm trees and green bushes in front of the glowing yellow evening sky, thin curved tree trunk",
+  "seed": 2
+ },
+ "sleeping_robot_p2_p3": {
+  "src": "out/pano_iris/sleeping_robot_p2.png",
+  "spots": [
+   [
+    -80,
+    -36.5,
+    22,
+    12
+   ]
+  ],
+  "fill": "plain smooth pale pink sand, evenly lit, a few small pebbles",
+  "seed": 2
+ },
+ "jellyfish_p2_p3a": {
+  "src": "out/pano_joined/jellyfish_p2.png",
+  "spots": [
+   [
+    -73,
+    -43,
+    17,
+    22
+   ]
+  ],
+  "fill": "pale rippled sand of the sea floor under clear blue water",
+  "seed": 1
+ },
+ "jellyfish_p2_p3b": {
+  "src": "out/pano_joined/jellyfish_p2.png",
+  "spots": [
+   [
+    -61.5,
+    -16,
+    8,
+    9
+   ],
+   [
+    -93.5,
+    -19.5,
+    6,
+    12
+   ],
+   [
+    -78.5,
+    -12.5,
+    5,
+    7
+   ]
+  ],
+  "fill": "pale rippled sand of the sea floor under clear blue water",
+  "seed": 1
+ },
+ "jellyfish_p2_p3c": {
+  "src": "out/pano_joined/jellyfish_p2.png",
+  "spots": [
+   [
+    41,
+    -17,
+    7,
+    9
+   ],
+   [
+    73,
+    -13.5,
+    5,
+    6
+   ]
+  ],
+  "fill": "pale rippled sand of the sea floor under clear blue water",
+  "seed": 1
+ },
+ "butterfly_forest_p2_p3": {
+  "src": "out/pano_iris/butterfly_forest_p2.png",
+  "spots": [
+   [
+    -55,
+    24,
+    9,
+    8
+   ]
+  ],
+  "fill": "blurred green fern fronds in soft light",
+  "seed": 1
+ },
+ "cliff_coast_p4a": {
+  "src": "out/pano8k/cliff_coast_p4.png",
+  "spots": [
+   [
+    125.5,
+    -17.5,
+    5,
+    4
+   ],
+   [
+    143,
+    -19,
+    4,
+    3.5
+   ],
+   [
+    152,
+    -19.5,
+    3.5,
+    3
+   ],
+   [
+    107,
+    -15.5,
+    4,
+    3.5
+   ],
+   [
+    101.5,
+    -17.5,
+    3.5,
+    3
+   ]
+  ],
+  "fill": "short green grass on a windy hilltop",
+  "seed": 1
+ },
+ "cliff_coast_p4b": {
+  "src": "out/pano8k/cliff_coast_p4.png",
+  "spots": [
+   [
+    -143,
+    -21.5,
+    4,
+    3.5
+   ],
+   [
+    -152,
+    -14.5,
+    5,
+    3
+   ]
+  ],
+  "fill": "short green grass on a windy hilltop",
+  "seed": 1
+ },
+ "cliff_coast_p4c": {
+  "src": "out/pano8k/cliff_coast_p4.png",
+  "spots": [
+   [
+    -53.5,
+    -13,
+    3.5,
+    4
+   ],
+   [
+    -67.5,
+    -16.5,
+    3,
+    4
+   ],
+   [
+    -78.5,
+    -20,
+    3.5,
+    3.5
+   ],
+   [
+    -79.5,
+    -17,
+    3,
+    3
+   ],
+   [
+    -86,
+    -25.5,
+    4.5,
+    3
+   ]
+  ],
+  "fill": "deep blue sea and green grass with pink flowers",
+  "seed": 1
+ },
+ "sunken_ship_p4a": {
+  "src": "out/pano8k/sunken_ship_p4.png",
+  "spots": [
+   [
+    -136.5,
+    -3.2,
+    6,
+    4
+   ],
+   [
+    -105,
+    -1.5,
+    6,
+    4.5
+   ],
+   [
+    -83.5,
+    -2.7,
+    5,
+    3.5
+   ],
+   [
+    -125.5,
+    -6,
+    3.5,
+    3
+   ]
+  ],
+  "fill": "turquoise water over pale sand, blue far away",
+  "seed": 1
+ },
+ "sunken_ship_p4b": {
+  "src": "out/pano8k/sunken_ship_p4.png",
+  "spots": [
+   [
+    44.3,
+    -2.7,
+    5.5,
+    4
+   ],
+   [
+    54.8,
+    -4.5,
+    7,
+    5
+   ],
+   [
+    66.5,
+    -4.2,
+    4,
+    3
+   ]
+  ],
+  "fill": "turquoise water over pale sand, blue far away",
+  "seed": 1
+ },
+ "sunken_ship_p4c": {
+  "src": "out/pano8k/sunken_ship_p4.png",
+  "spots": [
+   [
+    116.3,
+    -2.3,
+    4.5,
+    4
+   ],
+   [
+    148.7,
+    -6,
+    5.5,
+    4
+   ],
+   [
+    125,
+    -4.7,
+    2.5,
+    3
+   ]
+  ],
+  "fill": "turquoise water over pale sand, blue far away",
+  "seed": 1
+ },
+ "autumn_palley_p4a": {
+  "src": "out/pano8k/autumn_valley_p4.png",
+  "spots": [
+   [
+    27.3,
+    -11,
+    4,
+    4
+   ],
+   [
+    22,
+    -9.6,
+    3,
+    3
+   ]
+  ],
+  "fill": "dry golden mountain grass",
+  "seed": 1
+ },
+ "autumn_palley_p4b": {
+  "src": "out/pano8k/autumn_valley_p4.png",
+  "spots": [
+   [
+    -48.3,
+    4.2,
+    3,
+    3.5
+   ]
+  ],
+  "fill": "dry golden mountain grass",
+  "seed": 1
+ },
+ "autumn_palley_p4c": {
+  "src": "out/pano8k/autumn_valley_p4.png",
+  "spots": [
+   [
+    96.5,
+    -17.3,
+    4.5,
+    5
+   ]
+  ],
+  "fill": "dark fir trees above dry golden grass",
+  "seed": 1
+ },
+ "autumn_palley_p4d": {
+  "src": "out/pano8k/autumn_valley_p4.png",
+  "spots": [
+   [
+    -151,
+    -8.3,
+    6,
+    5
+   ]
+  ],
+  "fill": "dark green bushes and a yellow birch tree",
+  "seed": 1
+ },
+ "autumn_palley_p3a": {
+  "src": "out/pano_iris/autumn_valley_p3.png",
+  "spots": [
+   [
+    5.6,
+    11.4,
+    5,
+    5
+   ],
+   [
+    10,
+    3.2,
+    4,
+    4
+   ],
+   [
+    15,
+    -12.3,
+    4.5,
+    4.5
+   ]
+  ],
+  "fill": "old roof covered with green moss, hazy sunlight",
+  "seed": 1
+ },
+ "flower_field_p3a": {
+  "src": "out/pano_iris/flower_field_p3.png",
+  "spots": [
+   [
+    -22.3,
+    -20.3,
+    8,
+    8
+   ]
+  ],
+  "fill": "big green sunflower leaves and stems",
+  "seed": 1
+ }
+}

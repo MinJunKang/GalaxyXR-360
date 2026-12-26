@@ -51,10 +51,12 @@ def main():
     from diffusers import LTX2ConditionPipeline
     pipe = LTX2ConditionPipeline.from_pretrained(ROOT / a.model, torch_dtype=torch.bfloat16)
     pipe.load_lora_weights((MC / LORAS['distilled']).parent, weight_name=Path(LORAS['distilled']).name, adapter_name='distilled')
-    pipe.fuse_lora(components=['transformer', 'connectors']); pipe.unload_lora_weights(); pipe.to('cuda'); pipe.audio_vae.float(); pipe.vocoder.float()
+    pipe.fuse_lora(components=['transformer', 'connectors']); pipe.unload_lora_weights(); [getattr(pipe, k).to('cuda') for k in ('text_encoder', 'connectors')]; move = lambda x, d: tuple(y.to(d) for y in x)
+    texts = {j['name']: move(encode_text(pipe, full_prompt(j['motion'], j['sound'])), 'cpu') for j in jobs}; pipe.text_encoder = pipe.connectors = None; torch.cuda.empty_cache()     # without them there is room for this beside H3
+    pipe.to('cuda'); pipe.audio_vae.float(); pipe.vocoder.float()
     ring, pic = Ring(pipe.transformer), Pictures(pipe.vae)
     for j in jobs:
-        t0 = time.time(); still = pic.encode(Image.open(pano(j)).convert('RGB'), W, H); text = encode_text(pipe, full_prompt(j['motion'], j['sound'])); best = None; f = out / (j['name'] + '.wav')
+        t0 = time.time(); still = pic.encode(Image.open(pano(j)).convert('RGB'), W, H); text = move(texts[j['name']], 'cuda'); best = None; f = out / (j['name'] + '.wav')
         for k in range(a.tries):
             seed = j['seed'] + 1000 * k; rng = np.random.default_rng(seed); gen = torch.Generator('cuda').manual_seed(seed); noise = lambda *x: torch.randn(x, device='cuda', generator=gen)
             z, snd = noise(1, 128, L, H // CELL, W // CELL), noise(1, L * SOUND // 3, 128)
@@ -65,7 +67,7 @@ def main():
             else: t.unlink()
             if c['ok']: break
         info = dict(name=j['name'], seconds=round(len(wav) / 48000, 2), **best, tries=k + 1, sec=round(time.time() - t0, 1), sound=j['sound'], forbid=j['forbid'])
-        f.with_suffix('.json').write_text(json.dumps(info, indent=1, ensure_ascii=False)); print('SOUND', json.dumps(info), flush=True)
+        f.with_suffix('.json').write_text(json.dumps(info, indent=1, ensure_ascii=False)); print('SOUND', json.dumps(info), round(torch.cuda.max_memory_reserved() / 2**30, 1), 'GB', flush=True)
     print('DONE', len(jobs), flush=True)
 
 

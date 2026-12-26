@@ -1,11 +1,11 @@
 """Raw 360 loops of pano_video_h3.py (1536x768, 24 fps, sound) -> finished 7680x3840 mp4 (HEVC, equirectangular, stereo sound).
-  0. what flies past close to the viewer is taken out, see take_flashes, the light of all frames is made equal, see even_light, a jump just before the end is dissolved, see soft_end, the photo's own look at the first frames is hidden, see hide_photo,
-     and the rest around the loop point is shortened, see no_rest, so a clip gets 8.5 to 12.75 s long
+  0. what flies past close to the viewer is taken out, see take_flashes and take_spots, the light of all frames is made equal, see even_light, a jump just before the end is dissolved, see soft_end, the photo's own look at the first frames is hidden, see hide_photo,
+     and the photo itself, where everything stands still, is passed over, see bridge, so a clip gets 8.5 to 12.4 s long
   1. FlashVSR+ (turbo) on four upright strips of the ring, 1920 wide plus 128 columns of the neighbour on both sides; the shared columns cross-fade
   2. the clip runs with LEAD frames of its end in front, so the detail has settled at the first frame, and TAIL frames of its start behind, which cross-fade into the first ones: the loop stays closed
   3. the sound goes on over the loop point, see join_sound; -20 LUFS, checked by CLAP; then the encoder of post_video.py (it works while the next clip is on the GPU)
   env_flashvsr/bin/python scripts/pano_upscale.py [--only NAME,NAME] [--shard 0/2] [--src out/pano_h3] [--out out/mp4/video]     40 GB VRAM"""
-import argparse, json, os, subprocess, sys, time
+import argparse, json, os, queue, subprocess, sys, time
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 import cv2, numpy as np, torch
@@ -41,23 +41,40 @@ def load():
     from inference import build_inference_pipeline
     from inference.presets import model_paths_for_mode, stream_config_for_mode
     from inference.runners import stream
+    from models import attention
     from models.conditioning import CausalConv3d
+    from pano_fast import patch
+    patch(attention)                                                                     # less work around the model, the same picture
     CausalConv3d.forward = conv; stream.WaveletColorCorrector = Tone; stream._offload_dit = stream._restore_dit = lambda *a: None      # the card has room for the model and the decoder
     return build_inference_pipeline(stream_config_for_mode('turbo', decode_every=8, cache_offload_mode='never', color_correction=True), model_paths_for_mode(CODE, 'turbo'))
 
 
 class Strip:
-    """Takes the finished frames of one strip and puts them into the ring."""
-    def __init__(self, full, i): self.full, self.i, self.k = full, i, 0; self.x0 = i * W8 // PARTS - SIDE; self.cols = np.arange(self.x0, self.x0 + W8 // PARTS + 2 * SIDE) % W8
+    """Takes the finished frames of one strip and puts them into the ring. They go to the CPU while the card works on: over three page-locked buffers of 8 frames, which two threads empty."""
+    free, pool = None, ThreadPoolExecutor(2)
+
+    def __init__(self, full, i):
+        self.full, self.i, self.k, self.jobs = full, i, 0, []; self.x0 = i * W8 // PARTS - SIDE; self.cols = np.arange(self.x0, self.x0 + W8 // PARTS + 2 * SIDE) % W8
+        if Strip.free is None:
+            Strip.free = queue.Queue()
+            for _ in range(3): Strip.free.put(torch.empty(8, *full.shape[1:2], len(self.cols), 3, dtype=torch.uint8, pin_memory=True))
 
     def append(self, v):
-        v = ((v[0].cuda().permute(1, 2, 3, 0).float() + 1) * 127.5)[:len(self.full) - self.k]; e = 2 * SIDE; w = ((torch.arange(e, device=v.device) + .5) / e)[None, None, :, None]; f = self.full[self.k:self.k + len(v)]
-        for s, c, old in ((slice(0, e), w, self.i > 0), (slice(-e, None), 1 - w, self.i == PARTS - 1)):         # neighbours that are already there
-            if old: v[:, :, s] = v[:, :, s] * c + torch.from_numpy(f[:, :, self.cols[s]]).to(v.device) * (1 - c)
-        v = v.round().byte().cpu().numpy(); a, b = self.cols[0], self.cols[-1] + 1
-        if a < b: f[:, :, a:b] = v
-        else: f[:, :, a:] = v[:, :, :W8 - a]; f[:, :, :b] = v[:, :, W8 - a:]
-        self.k += len(v)
+        for p in v[0, :, :len(self.full) - self.k].split(8, 1):
+            p = (p.cuda().permute(1, 2, 3, 0).float() + 1) * 127.5; e = 2 * SIDE; w = ((torch.arange(e, device=p.device) + .5) / e)[None, None, :, None]; f = self.full[self.k:self.k + len(p)]; self.k += len(p)
+            for s, c, old in ((slice(0, e), w, self.i > 0), (slice(-e, None), 1 - w, self.i == PARTS - 1)):     # neighbours that are already there
+                if old: p[:, :, s] = p[:, :, s] * c + torch.from_numpy(f[:, :, self.cols[s]]).to(p.device) * (1 - c)
+            b = Strip.free.get(); b[:len(p)].copy_(p.round().byte(), non_blocking=True); done = torch.cuda.Event(blocking=True); done.record(); self.jobs.append(Strip.pool.submit(self.put, f, b, done))
+
+    def put(self, f, b, done):
+        try:
+            done.synchronize(); f, v = torch.from_numpy(f), b[:len(f)]; a, e = self.cols[0], self.cols[-1] + 1
+            if a < e: f[:, :, a:e].copy_(v)
+            else: f[:, :, a:].copy_(v[:, :, :W8 - a]); f[:, :, :e].copy_(v[:, :, W8 - a:])
+        finally: Strip.free.put(b)
+
+    def close(self):
+        for j in self.jobs: j.result()                                                   # the next strip reads the shared columns
 
 
 @torch.inference_mode()
@@ -71,34 +88,108 @@ def upscale(pipe, x):
             for i in [order[:17], *(order[k:k + 16] for k in range(17, len(order), 16))]:
                 y = torch.from_numpy(x[i]).cuda().permute(0, 3, 1, 2).float() / 127.5 - 1; y = torch.cat([y[..., -WRAP:], y, y[..., :WRAP]], -1)
                 yield torch.stack([F.interpolate(f[None], scale_factor=s, mode='bicubic', align_corners=False)[0, :, :, a:b].clamp(-1, 1).half() for f in y], 1)[None]
-        torch.manual_seed(1); pipe.runner.run(TemporalVideoStream(chunks(), 4), None, segment_writer=t, output_frame_limit=len(order)); assert t.k == len(order), t.k
+        torch.manual_seed(1); pipe.runner.run(TemporalVideoStream(chunks(), 4), None, segment_writer=t, output_frame_limit=len(order)); t.close(); assert t.k == len(order), t.k
     for k in range(TAIL):
         c = (k + 1) / (TAIL + 1); f = full[LEAD + k]; f[:] = (torch.from_numpy(f).cuda() * c + torch.from_numpy(full[LEAD + n + k]).cuda() * (1 - c)).round().byte().cpu().numpy()
     return full[LEAD:LEAD + n]
 
 
+def life(s, t, spot, K):
+    """In how many frames in a row, up to K before and K after frame t, the thing at `spot` can be found along its path in the soft pictures s."""
+    n, _, H, W = s.shape; m = s[[(t + q) % n for q in range(-K, K + 1)]].median(0).values; y, x = torch.nonzero(spot, as_tuple=True); p = torch.linspace(0, len(y) - 1, min(len(y), 400), device=s.device).long(); y, x = y[p], x[p]
+    ref = s[t][:, y, x][:, None]; most = .5 * (ref[:, 0] - m[:, y, x]).abs().mean(); step = [torch.cartesian_prod(*[torch.arange(-r, r + 1, device=s.device)] * 2) for r in (16, 4)]; found = 1
+    off = lambda q, at: (s[(t + q) % n][:, (y + at[:, :1]).clamp(0, H - 1), (x + at[:, 1:]) % W] - ref).abs().mean((0, 2))
+    for way in (-1, 1):
+        v = step[0][(off(way, step[0]) + off(2 * way, 2 * step[0])).argmin()]; at = 0 * v     # a steady path tells the speed, which is high for a fish
+        for q in range(1, K + 1):
+            c = at + v + step[1]; d = off(way * q, c); i = d.argmin()
+            if d[i] > most: break
+            v, at = c[i] - at, c[i]; found += 1
+    return found
+
+
+def brief(s, M, K, small=64):
+    """Of the spots in the masks M of a loop (frames, height, width) only the large ones of things that are gone within K frames. Spots of neighbouring frames that touch belong to one thing, which stays
+    whole in all frames when it is there for longer: a balloon that sails by, a fish, the play of light."""
+    n = len(M); lab = []
+    for m in M:
+        k, l, stat, _ = cv2.connectedComponentsWithStats(m); l[stat[l, cv2.CC_STAT_AREA] < small] = 0; lab.append(np.unique(l, return_inverse=True)[1].reshape(l.shape) if l.any() else l)
+    first = np.cumsum([0] + [l.max() for l in lab]); of = np.arange(first[-1] + 1); wide = [cv2.dilate(l.astype(np.float32), np.ones((5, 5), np.uint8)).astype(int) for l in lab]
+    def top(i):
+        while of[i] != i: of[i] = of[of[i]]; i = of[i]
+        return i
+    for t in range(n):
+        for q in (1, 2):                                                                 # over a gap of one frame too
+            u = (t + q) % n; both = (wide[t] > 0) & (lab[u] > 0)
+            for i, j in np.unique(np.stack([wide[t][both], lab[u][both]], 1), axis=0): of[top(first[t] + i)] = top(first[u] + j)
+    parts = {}
+    for t, l in enumerate(lab):
+        for i in range(1, l.max() + 1): parts.setdefault(top(first[t] + i), []).append((t, i))
+    out = np.zeros_like(M)
+    for P in parts.values():
+        k = len({t for t, _ in P})                                                       # what can be followed for longer than it stands out would blink if it were taken out in these frames only
+        if k > K or any(life(s, t, torch.from_numpy(lab[t] == i).to(s.device), K) > min(K, k + 2) for t, i in P): continue
+        for t, i in P: out[t][lab[t] == i] = 1
+    return out
+
+
 def take_flashes(x, K=8, most=.3):
     """H3 lets things fly past right in front of the viewer: a petal or a drop as a blurred disc of 10 to 30 degrees, there for one to eight frames; and parts of a field flash up. A large soft spot that differs from
-    the frames before and after it, far more than that place moves by itself, gets the median of these frames. Small flakes and rain stay, and so does what sways: its median would be a blur.
+    the frames before and after it, far more than that place moves by itself, gets the median of these frames. Small flakes and rain stay, and so does what sways: its median would be a blur; and what is there for longer, as a balloon that sails by.
     uint8 loop -> uint8 loop, [frames repaired, largest share of a picture]"""
     n, H, W = x.shape[:3]; dev = 'cuda' if torch.cuda.is_available() else 'cpu'; ring = lambda y, r: F.pad(F.pad(y, (r, r, 0, 0), mode='circular'), (0, 0, r, r), mode='replicate'); grow = lambda y, r: F.max_pool2d(ring(y, r), 2 * r + 1, 1)
     k = torch.exp(-.5 * (torch.arange(-6, 7, device=dev) / 2.) ** 2); k = k / k.sum(); soft = lambda y: F.conv2d(F.conv2d(ring(y, 6), k.view(1, 1, 1, -1)), k.view(1, 1, -1, 1)); win = lambda t: [(t + q) % n for q in range(-K, K + 1)]
     fine = lambda y: soft(F.avg_pool2d((y - soft(y)).abs(), 2)); s, g, e = [], [], []                       # large parts in colour, a grey picture of half the size, how much detail it has where
     for t in range(0, n, 16):
         y = torch.from_numpy(x[t:t + 16].copy()).to(dev).permute(0, 3, 1, 2).float(); s.append(soft(F.avg_pool2d(y, 4).flatten(0, 1)[:, None]).view(-1, 3, H // 4, W // 4)); g.append(F.avg_pool2d(y.mean(1, keepdim=True), 2)); e.append(fine(g[-1]))
-    s, g, e = torch.cat(s), torch.cat(g), torch.cat(e); out = x.copy(); done, share = 0, 0.
+    s, g, e = torch.cat(s), torch.cat(g), torch.cat(e); out = x.copy(); done, share, M = 0, 0., np.zeros((n, H // 4, W // 4), np.uint8)
     for t in range(n):
         v = s[win(t)]; m = v.median(0).values; usual = (v - m).abs().median(0).values.amax(0); r = (s[t] - m).abs().amax(0)
         new = torch.maximum(s[t] - grow(m[None], 3)[0], -s[t] - grow(-m[None], 3)[0]).amax(0)                          # not to be found close by, as it is when something sways or drifts
         seed = ((new > 8) & (r > (4 * usual).clamp(min=10))).float()[None, None]
         if not seed.any(): continue
-        sharp = fine(g[win(t)].median(0).values[None]) > .7 * e[win(t)].median(0).values[None] - .3; may = (r > (2 * usual).clamp(min=4)).float()[None, None] * sharp; seed = seed * sharp
+        sharp = fine(g[win(t)].median(0).values[None]) > .85 * e[win(t)].median(0).values[None] - .3; may = (r > (2 * usual).clamp(min=4)).float()[None, None] * sharp; seed = seed * sharp
         for _ in range(12): seed = grow(seed, 2) * may
-        a = seed.mean().item()
+        M[t] = seed[0, 0].cpu().numpy()
+    for t, m in enumerate(brief(s, M, K)):
+        seed = torch.from_numpy(m).to(dev).float()[None, None]; a = float(m.mean())
         if a < 2e-4 or a > most: continue                                                # nothing, or the light of the whole scene
         w = F.interpolate(soft(grow(seed, 4)), size=(H, W), mode='bilinear')[0, 0]; y, c = torch.nonzero(w > .004, as_tuple=True); w = w[y, c][:, None]; y, c = y.cpu().numpy(), c.cpu().numpy()
         med = torch.stack([torch.from_numpy(x[q][y, c]).to(dev) for q in win(t)]).median(0).values.float(); out[t][y, c] = (torch.from_numpy(x[t][y, c]).to(dev).float() * (1 - w) + med * w).round().byte().cpu().numpy(); done += 1; share = max(share, a)
     return out, [done, round(share, 3)]
+
+
+def take_spots(x, K=3, cell=8, small=3):
+    """The small ones of these discs, 3 degrees and more, that pass in one or two frames in front of a place which is still in the K frames before and after: there the median of those frames is sharp. A place that
+    sways, flows or glitters by itself is left alone. uint8 loop -> uint8 loop, [frames repaired, spots]"""
+    n, H, W = x.shape[:3]; dev = 'cuda' if torch.cuda.is_available() else 'cpu'; pool = lambda y: F.avg_pool2d(y, cell); grow = lambda y, r=1: F.max_pool2d(F.pad(F.pad(y, (r, r, 0, 0), mode='circular'), (0, 0, r, r), mode='replicate'), 2 * r + 1, 1)
+    fine = lambda y: pool((y - F.avg_pool2d(y, 5, 1, 2)).abs()); q, d = [], []
+    for t in range(0, n, 32):
+        y = torch.from_numpy(x[t:t + 32].copy()).to(dev).permute(0, 3, 1, 2).float(); q.append(pool(y)); d.append(fine(y.mean(1, keepdim=True)))
+    q, d = torch.cat(q), torch.cat(d); near = lambda y: torch.stack([torch.roll(y, k, 0) for k in range(-K, K + 1) if k]); v = near(q); m = v.median(0).values
+    r = (q - m).abs().amax(1, keepdim=True); usual = (v - m).abs().amax(2, keepdim=True).topk(2, 0).values[1]; e = near(d).topk(2, 0, largest=False).values[1]   # one of the neighbours may show the disc too
+    usual_d = near(d).median(0).values; seed = ((r > 2 * usual + 6) | (d < .6 * e) & (e > 1.5)).float(); may = ((r > usual + 2.5) | (d < .8 * e) & (e > 1.5)).float()
+    for _ in range(4): seed = grow(seed) * may
+    out = x.copy(); done = spots = 0; M = seed[:, 0].byte().cpu().numpy()
+    for t in range(n):
+        k, l, st, _ = cv2.connectedComponentsWithStats(M[t], connectivity=4); keep = [i for i in range(1, k) if st[i, 4] >= small]
+        if not keep or M[t].mean() > .3: continue
+        med = torch.stack([torch.from_numpy(x[(t + k) % n]).to(dev) for k in range(-K, K + 1) if k]).float(); every = med; med = med.sort(0).values[2:4].mean(0); rest = pool((every - med).abs().mean(3).sort(0).values[2:5].mean(0)[None, None])[0, 0].cpu().numpy()
+        a = fine(med.mean(2)[None, None])[0, 0].cpu().numpy(); b = usual_d[t, 0].cpu().numpy(); c, f = r[t, 0].cpu().numpy(), d[t, 0].cpu().numpy()
+        keep = [i for i in keep if a[l == i].sum() > .92 * b[l == i].sum() - .1 * st[i, 4] and (f[l == i].sum() < .8 * b[l == i].sum() or c[l == i].max() > 12) and rest[l == i].sum() < .5 * b[l == i].sum() + .8 * st[i, 4]]      # not where the median is a blur, as something sways there; a disc is soft or has a colour of its own
+        if not keep: continue
+        w = torch.from_numpy(np.isin(l, keep).astype(np.float32)).to(dev)[None, None]; w = F.interpolate(F.avg_pool2d(F.pad(grow(w), (1, 1, 1, 1), mode='replicate'), 3, 1), size=(H, W), mode='bilinear')[0, 0, ..., None] * 1.5; w = w.clamp(max=1)
+        out[t] = (torch.from_numpy(x[t]).to(dev).float() * (1 - w) + med * w).round().byte().cpu().numpy(); done += 1; spots += len(keep)
+    return out, [done, spots]
+
+
+def even_colour(x, most=.12):
+    """H3 lets the colour of a whole scene swing, as pink blossom from lilac to salmon and back. What all the parts of a frame have in common is taken out; how light they are stays. uint8 loop -> uint8 loop, largest correction as a share"""
+    g = np.stack([cv2.resize(y, (192, 96), interpolation=cv2.INTER_AREA) for y in x]).astype(np.float32)[:, 10:-10]; ref = np.median(g[24:-24], 0); on = (ref > 16).all(-1)
+    if on.mean() < .2: return x, 0.
+    r = np.median(g[:, on] / ref[on], 1); r /= (r @ (.21, .72, .07))[:, None]; r = np.median([np.roll(r, k, 0) for k in range(-3, 4)], 0); r = np.mean([np.roll(r, k, 0) for k in range(-3, 4)], 0).clip(1 - most, 1 + most); big = float(np.abs(r - 1).max())
+    if big < .008: return x, round(big, 3)
+    return np.stack([np.stack([cv2.LUT(y[..., c], (np.arange(256) / r[k, c]).round().clip(0, 255).astype(np.uint8)) for c in range(3)], -1) for k, y in enumerate(x)]), round(big, 3)
 
 
 def even_light(x):
@@ -148,26 +239,34 @@ def hide_photo(x, first=9, near=16):
     d = torch.cat(change).abs(); return out, [round(d.mean().item(), 1), round(d.max().item(), 1), round(still.mean().item(), 2)]
 
 
-def no_rest(x, reach=102, least=204):
-    """H3 begins and ends in the photo and comes to rest there, for half a second up to four: at every loop the scene stood still for a while. The frames on both sides of the loop point are walked in larger
-    steps, none of which carries anything further, or changes the picture more, than the usual steps of this clip. uint8 loop -> the frames that stay, at least 8.5 s"""
-    n, W, H = len(x), 1024, 512; lat = lambda k: np.cos((np.arange(k) + .5) / k * np.pi - np.pi / 2) / k * np.pi / 2; area = np.repeat(lat(32) / 64, 64)
+def bridge(x, least=204, far=72):
+    """H3 begins and ends in the photo: before it everything comes to rest, clouds and smoke shrink back to what they are there, a waterfall stands still for a moment. So the photo and the frames around it go, and
+    the scene passes from the frames before them straight into those after them: for K frames both run on, the later ones coming in, bent towards each other where they show the same thing in two places. The cuts are
+    where the least rest stays and both sides fit; the more they differ, the longer the passage. uint8 loop -> shorter one (at least 8.5 s), its frames' numbers in the old one, [cut before, after, K, difference in usual steps]"""
+    n, H, W = x.shape[:3]; lat = np.cos((np.arange(96) + .5) / 96 * np.pi - np.pi / 2); area = np.repeat(lat, 192) / lat.sum() / 192; pad = 64
     with ThreadPoolExecutor(16) as pool:
-        g = list(pool.map(lambda y: cv2.cvtColor(cv2.resize(y, (W, H), interpolation=cv2.INTER_AREA), cv2.COLOR_RGB2GRAY), x)); s = [cv2.resize(y, (256, 128), interpolation=cv2.INTER_AREA).astype(np.float32) for y in g]
-        v = np.stack(list(pool.map(lambda k: cv2.resize(np.linalg.norm(cv2.calcOpticalFlowFarneback(g[(k - 2) % n], g[(k + 2) % n], None, .5, 4, 21, 3, 5, 1.1, 0), axis=-1), (64, 32), interpolation=cv2.INTER_AREA).ravel() / 4, range(n))))      # pixels a frame in 32x64 fields
-    o = np.argsort(-v.mean(0)); busy = o[np.cumsum(area[o]) < .2]; mean = lambda m: (m[busy] * area[busy]).sum() / area[busy].sum()                                  # the fifth of the sphere where most happens
-    fast = lambda m, share=.02: (o := np.argsort(-m), m[o][np.searchsorted(np.cumsum(area[o]), share)])[1]; change = lambda a, b: np.abs(s[a % n] - s[b % n]).mean(1) @ lat(128)      # the fastest fiftieth; the difference of two frames
-    um, uf, us = (np.median([f(v[k]) for k in range(reach, n - reach)]) for f in (mean, fast, lambda m: fast(m, .002)))      # the last one for a plume of smoke, a bird
-    uc = np.percentile([change(k, k + 1) for k in range(reach, n - reach)], 95)             # resting frames flicker too: with the median hardly any of them went
-    while True:
-        t, path = -reach, []
-        while t < reach:
-            path.append(t % n); k, m = 1, v[t % n] + v[(t + 1) % n]
-            while t + k < reach and mean(m) < .6 * um and fast(m) < .8 * uf and fast(m, .002) < us and change(t, t + k + 1) < uc: k += 1; m = m + v[(t + k) % n]
-            t += k
-        keep = np.array(sorted({*path, *range(reach, n - reach)}))
-        if len(keep) >= least: return keep
-        reach -= 6
+        s = np.stack(list(pool.map(lambda y: cv2.blur(cv2.resize(y, (192, 96), interpolation=cv2.INTER_AREA).astype(np.float32), (3, 3)), x)))
+        g = list(pool.map(lambda y: cv2.cvtColor(cv2.resize(y, (1024, 512), interpolation=cv2.INTER_AREA), cv2.COLOR_RGB2GRAY), x))
+        v = np.stack(list(pool.map(lambda k: cv2.resize(np.linalg.norm(cv2.calcOpticalFlowFarneback(g[(k - 2) % n], g[(k + 2) % n], None, .5, 4, 21, 3, 5, 1.1, 0), axis=-1), (192, 96), interpolation=cv2.INTER_AREA).ravel(), range(n))))
+        def differ(p, q): d = np.abs(s[p % n] - s[q % n]).mean(-1).ravel(); o = np.argsort(-d); return np.array([d @ area, *d[o][np.searchsorted(np.cumsum(area[o]), (.02, .002))]])      # everywhere, and where it is most
+        o = np.argsort(-v.mean(0)); speed = v[:, (busy := o[np.cumsum(area[o]) < .2])] @ area[busy]; slow = speed < .6 * np.median(speed); E = far + 32; usual = np.median([differ(k, k + 1) for k in range(E, n - E)], 0)      # the fifth of the sphere where most happens
+        fine = np.array(list(pool.map(lambda y: np.abs(cv2.Laplacian(y[102:-102], cv2.CV_32F)).mean(), g))); dull = np.convolve(np.r_[(q := fine < .6 * np.median(fine))[-2:], q, q[:2]], np.ones(5), 'valid') > 0      # a film with a soft start (SOFT in pano_video_h3.py) can be out of focus around the photo
+        d = np.abs(s - np.median(s, 0)).mean(-1); seen = d > np.maximum(18, 4 * np.percentile(d, 60, 0))                                                     # a boat or a deer that passes where all is quiet: laid over an empty place it would be a ghost
+        def ghost(p, q): p, q = p % n, q % n; return 2e4 * ((seen[p] | seen[q]) & (np.abs(s[p] - s[q]).mean(-1) > 12)).ravel() @ area
+        def cost(c): i, j, K = c; r = (differ(-i - K // 2, j + K // 2) / usual).max(); return slow[n - E:n - i - K // 2].sum() + slow[j + K // 2:E].sum() + 1e3 * (dull[n - E:n - i].sum() + dull[j:E].sum()) + 32 * r / K + K / 2 + min(60, max(ghost(-i - K + k, j + k) for k in range(K // 4, K, K // 4))), r, c
+        _, r, (i, j, K) = min(pool.map(cost, [(i, j, K) for i in range(4, far, 2) for j in range(4, far, 2) for K in (16, 24, 32, 48) if n - i - j - K >= least]))
+        wide = lambda y: np.pad(y, ((0, 0), (pad, pad), (0, 0)), 'wrap'); a, b = [wide(x[n - i - K + k]) for k in range(K)], [wide(x[j + k]) for k in range(K)]; soft = lambda y, t=8: cv2.GaussianBlur(y, (0, 0), t)
+        yy, xx = np.mgrid[:H, :W + 2 * pad].astype(np.float32); warp = lambda y, f: cv2.remap(y, xx + f[..., 0], yy + f[..., 1], cv2.INTER_LINEAR, borderMode=cv2.BORDER_REPLICATE)
+        def flow(p, q):
+            """Where in q the things of p are; 0 where bending brings the two no closer"""
+            p, q = [cv2.cvtColor(y, cv2.COLOR_RGB2GRAY) for y in (p, q)]; f = soft(cv2.calcOpticalFlowFarneback(p, q, None, .5, 5, 31, 4, 7, 1.5, 0), 6); off = lambda z: soft(np.abs(z.astype(np.float32) - p))
+            return f * soft(((off(q) - 1.3 * off(warp(q, f))) / 2).clip(0, 1))[..., None]
+        ab, ba = [np.stack(list(pool.map(flow, *z))) for z in ((a, b), (b, a))]; even = lambda f: np.stack([f[max(0, k - 2):k + 3].mean(0) for k in range(K)]); ab, ba = even(ab), even(ba)
+        def mix(k):
+            w = float(.5 - .5 * np.cos(np.pi * (k + 1) / (K + 1))); p, q = warp(a[k].astype(np.float32), w * ba[k]), warp(b[k].astype(np.float32), (1 - w) * ab[k]); y = p * (1 - w) + q * w
+            rough = lambda z: np.sqrt((soft((z := z.mean(-1)) * z) - soft(z) ** 2).clip(0)) + 1; m = soft(y)                                              # two pictures of moving water laid over each other are paler than either
+            return (m + (y - m) * ((rough(p) * (1 - w) + rough(q) * w) / rough(y)).clip(1, 1.4)[..., None])[:, pad:-pad].round().clip(0, 255).astype(np.uint8)
+        return np.concatenate([np.stack(list(pool.map(mix, range(K)))), x[j + K:n - i - K]]), np.arange(j, n - i - K), [i, j, K, round(float(r), 1)]
 
 
 def join_sound(a, keep, n, sr=48000, fps=24):
@@ -204,16 +303,22 @@ def main():
     jobs = [j for j in json.loads((ROOT / a.jobs).read_text()) if not only or j['name'] in only]
     jobs = [j for k in range(n) for j in jobs[(i + k) % n::n] if (f := src / (j['name'] + '.json')).exists() and json.loads(f.read_text()).get('ok', True) and not (out / f.name).exists()]     # "ok" is false: the clip left its scene, to be looked at
     if not jobs: return print('DONE nothing to do', flush=True)
-    pipe = load()
-    with ThreadPoolExecutor(1) as pool:
-        last = None
-        for j in jobs:
+    todo = iter(jobs); h, w = 768, 1536
+    def ready():
+        """The next clip, prepared on the CPU while the card works on the one before it"""
+        for j in todo:
             if not take(out, j['name']): continue
-            t0 = time.time(); f = src / j['name']; h, w = 768, 1536
+            t0 = time.time(); f = src / j['name']
             x = np.frombuffer(subprocess.run(['ffmpeg', '-v', 'error', '-i', f'{f}.mkv', '-vf', f'scale={w}:{h}', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-'], capture_output=True, check=True).stdout, np.uint8).reshape(-1, h, w, 3)
-            torch.cuda.reset_peak_memory_stats(); x, flash = take_flashes(x); x, light = even_light(x); x, jump = soft_end(x); x, photo = hide_photo(x); keep = no_rest(x); v = upscale(pipe, x[keep]); info = dict(name=j['name'], theme=j['theme'], frames=len(v), rest=len(x) - len(v), flash=flash, light=round(light, 1), jump=jump, photo=photo, sr_sec=round(time.time() - t0, 1), vram_gb=round(torch.cuda.max_memory_allocated() / 2**30, 1)); print('SR', json.dumps(info), flush=True)
+            x, flash = take_flashes(x); x, spots = take_spots(x); x, hue = even_colour(x); x, light = even_light(x); x, jump = soft_end(x); x, photo = hide_photo(x); N = len(x); x, keep, join = bridge(x)
+            return j, f, x, keep, N, time.time() - t0, dict(name=j['name'], theme=j['theme'], frames=len(x), cut=join, flash=flash, spots=spots, hue=hue, light=round(light, 1), jump=jump, photo=photo)
+    with ThreadPoolExecutor(1) as pool, ThreadPoolExecutor(1) as ahead:
+        last = None; soon = ahead.submit(ready); pipe = load()
+        while clip := soon.result():
+            j, f, x, keep, N, before, info = clip; soon = ahead.submit(ready); t0 = time.time() - before; torch.cuda.reset_peak_memory_stats(); v = upscale(pipe, x)
+            info.update(sr_sec=round(time.time() - t0, 1), vram_gb=round(torch.cuda.max_memory_allocated() / 2**30, 1)); print('SR', json.dumps(info), flush=True)
             if last: last.result()                                                       # at most one clip waits for the encoder: a clip takes 29 GB of memory
-            last = pool.submit(finish, v, keep, len(x), f, out / (j['name'] + '.mp4'), j, info, t0); del v
+            last = pool.submit(finish, v, keep, N, f, out / (j['name'] + '.mp4'), j, info, t0); del v
         if last: last.result()
     print('DONE', len(jobs), flush=True)
 
