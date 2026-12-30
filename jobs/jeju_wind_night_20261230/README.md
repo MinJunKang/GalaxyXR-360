@@ -17,6 +17,8 @@ env_flashvsr/bin/python scripts/pano_upscale.py --jobs jobs/jeju_wind_night_2026
 env_flux3/bin/python scripts/pano_video_h3.py --jobs jobs/jeju_wind_night_20261230/videos_sharp.json --out out/jeju_wind_night_sharp --seed_add 1000
 ```
 
+두 번째 병렬 비교는 같은 명령의 출력 경로를 `out/jeju_wind_night_sharp_b`, `--seed_add`를 `7000`으로 바꾼다. 선택된 시드는 결과 JSON에 저장된다.
+
 첫 원본의 움직임 보존 비교본은 별도 경로에 저장한다. 얼룩 제거를 끄기 때문에 흐린 잡음도 남을 수 있다.
 
 ```bash
