@@ -10,8 +10,8 @@ android {
         applicationId = "com.panocalm.xr"
         minSdk = 34
         targetSdk = 36
-        versionCode = 15
-        versionName = "2.0"
+        versionCode = 16
+        versionName = "2.1"
         ndk { abiFilters += listOf("arm64-v8a") }   // Galaxy XR is arm64
     }
     buildTypes {
