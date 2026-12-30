@@ -33,6 +33,10 @@ WRITER = CALM.replace('- Every motion is gentle, goes on all the time', '- Begin
 FA3 = [f for f in (MC / 'flash_attn_3/_C.abi3.so', Path('/home/irteam/minjun/code/Geo4D/.venv/lib/python3.11/site-packages/flash_attn_3/_C.abi3.so')) if f.exists()]      # FlashAttention 2.8.3 built for torch 2.7.1
 STILL = 'A still photograph of this place. Everything in it is frozen and stands completely still: the trees, the leaves, the plants, the water, the mist, the light and the clouds do not move at all, and every frame is the same picture. ' * 8      # as long as the longest text
 CLEAR = 'The view is perfectly clear and empty of floating specks, and everything is in crisp focus from near to far.'
+DETAIL_CLEAR = ('Keep visible small objects and petals coherent and individually shaped across frames. '
+                'Visible subjects remain present as they move; do not abruptly remove or replace them. '
+                'Avoid sudden changes in size, shape or position, oversized blurry foreground blobs, '
+                'and flickering. The whole scene stays in crisp focus.')
 Image.MAX_IMAGE_PIXELS = None
 
 
@@ -78,20 +82,20 @@ def fast(dit, vae):
     for b in vae.decoder.transformer_blocks: b.attn.processor = vae.decoder.transformer_blocks[0].attn.processor; b.compile()       # one processor for all: else each block is compiled anew
 
 
-def clear(text, sep):
+def clear(text, sep, preserve_small=False):
     """Without the clauses about things that the model cannot draw: small things in the air or in the water become large blurred spots in front of the viewer,
     and small animals on the way (a bird is about 10 pixels long) change into blobs and strokes. They keep the small movements that the model gives them by itself."""
     bad = r'particle|dust|mote|spray|drople|bubble|speck|plankton|^no |^(?!.*(water|pool|stream|sunlight)).*sparkl'; small = r'(?<!jelly)fish|bird|gull|butterfl|insect|\bbees?\b|\bbats?\b|dragonfl|pterosaur|drone|flock|swallow|eagle|hawk'
     way = r'fly|flies|flap|glid|dart|swim|swoop|circl|drift|hover|danc|soar|cross|wheel|float|turn'; f = lambda r, s: re.search(r, s, re.I)
     text = re.sub(r' *\b(gently|slightly|subtly|faintly|softly|barely|a little|a bit)\b|\b(gentle|slight|subtle|faint|tiny), ', '', text)      # these words stop the movement
-    return sep.join(s for s in text.split(sep) if not f(bad, s) and not f(r'remains? |no other motion|stands? still|hangs? still', s) and not (f(small, s) and f(way, s))) or text
+    return sep.join(s for s in text.split(sep) if not f(bad, s) and not f(r'remains? |no other motion|stands? still|hangs? still', s) and not (not preserve_small and f(small, s) and f(way, s))) or text
 
 
 @torch.no_grad()
-def write_motion(p, im, wish):
-    wish = clear(wish, ', '); im = views(im); chat = [{'role': 'system', 'content': [{'type': 'text', 'text': WRITER}]}, {'role': 'user', 'content': [{'type': 'image', 'image': x} for x in im] + [{'type': 'text', 'text': f'Wished motions: {wish}.'}]}]
+def write_motion(p, im, wish, preserve_small=False):
+    wish = clear(wish, ', ', preserve_small); im = views(im); chat = [{'role': 'system', 'content': [{'type': 'text', 'text': WRITER}]}, {'role': 'user', 'content': [{'type': 'image', 'image': x} for x in im] + [{'type': 'text', 'text': f'Wished motions: {wish}.'}]}]
     x = p.processor.apply_chat_template(chat, tokenize=True, add_generation_prompt=True, return_dict=True, return_tensors='pt').to('cuda')
-    return clear(' '.join(p.processor.decode(p.text_encoder.generate(**x, max_new_tokens=300, do_sample=False)[0, x['input_ids'].shape[1]:], skip_special_tokens=True).split()), '. ')
+    return clear(' '.join(p.processor.decode(p.text_encoder.generate(**x, max_new_tokens=300, do_sample=False)[0, x['input_ids'].shape[1]:], skip_special_tokens=True).split()), '. ', preserve_small)
 
 
 def like(x, y):
@@ -164,7 +168,8 @@ def stays(v, im):
     m, c = y.mean((1, 2)), x.mean((1, 2)); c = c - (c * m).sum(1, keepdim=True) / (m * m).sum() * m; g = (x[-1] - x[0]).mean(-1); like_ = max(like(x, y).min().item(), like(x[:, h:], y[:, h:]).min().item()); hue = c.abs().max().item(); far, most = moved(v); loop = (g - g.mean()).abs().mean().item(); go = glide(v); flick = flicker(v)
     s = v[:, ::8, ::8].astype(np.float32); s = np.abs(np.roll(s, -1, 0) - s).mean((1, 2, 3)); join = float(s[-1] / s.mean()); stir_ = stir(v); calm = far < .05 and (far < .03 or stir_ < .9) and most < .18 or far < .05 and stir_ < .7 and v[0].mean() > 50 or far < .058 and most < .35
     blur, edge, bad = blurred(v)
-    return dict(like=round(like_, 2), hue=round(hue, 1), loop=round(loop, 1), join=round(join, 2), glide=round(go, 3), moved=round(far, 3), most=round(most, 2), flick=round(flick, 1), stir=round(stir_, 2), blur=blur, calm=bool(calm), ok=bool(like_ > .85 and hue < 25 and loop < 12 and (join < 2.2 or edge) and not bad and go < .01 and not calm and flick < 35))
+    sound = loop < 12 and (join < 2.2 or edge) and not bad and go < .01 and not calm; ok = bool(sound and like_ > .85 and hue < 25 and flick < 35)
+    return dict(like=round(like_, 2), hue=round(hue, 1), loop=round(loop, 1), join=round(join, 2), glide=round(go, 3), moved=round(far, 3), most=round(most, 2), flick=round(flick, 1), stir=round(stir_, 2), blur=blur, calm=bool(calm), look=bool(sound and not ok and like_ > .45 and hue < 30), ok=ok)       # look: only light, colour or flicker speak against it. Most of these are fine (dust in a light beam, sunset clouds, blinking lights): judge by eye
 
 
 def ahead(x, clean, K=3, floor=.3):
@@ -269,10 +274,10 @@ def make(ring, pic, text, im, groups, seed, tries=None, push=PUSH[2]):
         for s in sorted((seed + 1000 * k for k in range(SEEDS)), key=lambda s: -sum(first.get(s, (0, 0)))):
             if s in first and (s in gone or any(c[2]['seed'] == s for c in clips) or first[s][0] < least[0] or first[s][1] < least[1]): continue
             k = len(clips)
-            if k < CLIPS and not (clips and clips[-1][2]['ok']): clip(s, least)
-            if len(clips) > k: push *= 1.5 if clips[-1][2]['calm'] else .5                                                   # a clip that was too wild gets a smaller push
+            if k < CLIPS and not (clips and (clips[-1][2]['ok'] or clips[-1][2]['look'])) and not (k == 2 and (all(c[2]['calm'] for c in clips) or all(c[2]['blur'] for c in clips))): clip(s, least)       # twice the same: calm = the text is too weak, blur = mostly dust or moving shadows, which is right there (judge by eye)
+            if len(clips) > k: push *= (1.5 if k else 2.25) if clips[-1][2]['calm'] else .67 if any(c[2]['calm'] for c in clips) else .5       # a clip that was too wild gets a smaller push
     if not clips: clip(max(first, key=lambda s: sum(first[s])), None, {})
-    v, snd, note = max(clips, key=lambda c: (c[2]['ok'], c[2]['like'] - c[2]['loop'] / 40 - 5 * c[2]['glide'] + min(4 * c[2]['moved'], .2) - max(c[2]['flick'] - 25, 0) / 50)); return v, snd, dict(**note, first=first, way=way, tries=[{'passed' if k == 'ok' else k: x for k, x in c[2].items()} for c in clips])
+    v, snd, note = max(clips, key=lambda c: (c[2]['ok'], c[2]['look'], c[2]['like'] - c[2]['loop'] / 40 - 5 * c[2]['glide'] + min(4 * c[2]['moved'], .2) - max(c[2]['flick'] - 25, 0) / 50)); return v, snd, dict(**note, first=first, way=way, tries=[{'passed' if k == 'ok' else k: x for k, x in c[2].items()} for c in clips])
 
 
 def main():
@@ -280,6 +285,7 @@ def main():
     ap.add_argument('--only', default='', help='comma separated job names'); ap.add_argument('--shard', default='0/1', help='i/n: every n-th job from i first, then the rest')
     ap.add_argument('--size', default='1536x768'); ap.add_argument('--groups', type=int, default=18, help='length in groups of 17 frames, a multiple of 3 and at least 12 (12 = 8.5 s, 18 = 12.75 s)')
     ap.add_argument('--seed_add', type=int, default=0)
+    ap.add_argument('--preserve-small-motion', action=argparse.BooleanOptionalAction, default=True, help='experimental: request small-object continuity in generation (default: on; disable with --no-preserve-small-motion)')
     a = ap.parse_args()
     out = ROOT / a.out; out.mkdir(parents=True, exist_ok=True); i, n = map(int, a.shard.split('/')); only = set(filter(None, a.only.split(','))); w, h = map(int, a.size.split('x'))
     jobs = [j for j in json.loads((ROOT / a.jobs).read_text()) if not only or j['name'] in only]
@@ -288,15 +294,18 @@ def main():
     if skip := [j['name'] for j in jobs if not pano_of(j)]: print('no panorama yet:', ' '.join(skip), flush=True)
     jobs = [j for j in jobs if pano_of(j)]
     if not jobs: return print('DONE nothing to do', flush=True)
-    open_pano = lambda j: Image.open(pano_of(j)).convert('RGB').resize((w, h), Image.LANCZOS); text_of = lambda j, k='text': out / f"{j['name']}.{w}.{k}.pt"
+    open_pano = lambda j: Image.open(pano_of(j)).convert('RGB').resize((w, h), Image.LANCZOS); text_of = lambda j, k='text': out / f"{j['name']}.{w}.{k + '_detail_v3' if k == 'text' and a.preserve_small_motion else k}.pt"
 
+    # Keep curated motion instructions; the continuity instruction supplements
+    # them. Explicit prompts retain their existing exact-override semantics.
     want = lambda j: j.get('prompt') or j.get('moves'); fresh = lambda j: all(f.exists() and f.stat().st_mtime > pano_of(j).stat().st_mtime for f in (text_of(j), text_of(j, 'still'))) and want(j) in (None, torch.load(text_of(j), mmap=True)['motion'])
     if new := [j for j in jobs if not (out / f"{j['name']}.json").exists() and not fresh(j)]:   # encoder and transformer do not fit on the GPU together
         p = load(['text_encoder', 'tokenizer', 'processor']); p.text_encoder.cuda()
         for j in new:
             if fresh(j): continue
-            motion = want(j) or write_motion(p, Image.open(pano_of(j)).convert('RGB'), j['motion'])
-            for f, d in (text_of(j, 'still'), dict(still=encode_text(p, STYLE + STILL, open_pano(j))['e'])), (text_of(j), dict(**encode_text(p, full_prompt(motion, j['sound'], '' if 'prompt' in j else CLEAR), open_pano(j)), motion=motion)):
+            motion = want(j) or write_motion(p, Image.open(pano_of(j)).convert('RGB'), j['motion'], preserve_small=a.preserve_small_motion)
+            extra = '' if 'prompt' in j else (DETAIL_CLEAR if a.preserve_small_motion else CLEAR)
+            for f, d in (text_of(j, 'still'), dict(still=encode_text(p, STYLE + STILL, open_pano(j))['e'])), (text_of(j), dict(**encode_text(p, full_prompt(motion, j['sound'], extra), open_pano(j)), motion=motion)):
                 torch.save(d, t := f.with_suffix(f'.{os.getpid()}')); t.replace(f)
             print('TEXT', j['name'], motion, flush=True)
         del p; torch.cuda.empty_cache()
@@ -317,7 +326,8 @@ def main():
         g = v[:, ::2, ::2].astype(np.float32); step = np.abs(np.roll(g, -1, 0) - g).mean((1, 2, 3)); lum = v[:, ::8, ::8].astype(float).mean((1, 2, 3))
         info = dict(name=j['name'], **note, pano=str(pano_of(j).relative_to(ROOT)), size=[w, h], frames=L, fps=FPS, sec=dict(zip(('picture', 'sound', 'write'), np.diff(clock).round(1).tolist())),
                     sound_sec=round(len(wav) / 48000, 3), vram_gb=round(torch.cuda.max_memory_allocated() / 2**30, 1), step=round(float(step.mean()), 2), loop_step=round(float(step[-1]), 2), worst_step=[round(float(step.max()), 2), int(step.argmax())],
-                    seam=round(float(np.abs(v[..., 0, :].astype(int) - v[..., -1, :]).mean()), 2), column_step=round(float(np.abs(np.diff(v[::8].astype(int), axis=2)).mean()), 2), light=[round(float(x)) for x in lum[::17]], motion=text['motion'], sound=j['sound'])
+                    seam=round(float(np.abs(v[..., 0, :].astype(int) - v[..., -1, :]).mean()), 2), column_step=round(float(np.abs(np.diff(v[::8].astype(int), axis=2)).mean()), 2), light=[round(float(x)) for x in lum[::17]], motion=text['motion'], sound=j['sound'],
+                    generation_detail_policy=('explicit_prompt_override' if 'prompt' in j else 'continuity_v3' if a.preserve_small_motion else 'legacy'))
         Path(f'{f}.json').write_text(json.dumps(info, indent=1, ensure_ascii=False)); print('VIDEO', json.dumps({k: x for k, x in info.items() if k not in ('motion', 'sound', 'way', 'tries')}), flush=True)
     print('DONE', len(jobs), flush=True)
 

@@ -1,0 +1,15 @@
+[
+  {
+    "theme": "jeju_wind_night",
+    "ko": "제주 푸른 풍력발전기 밤바다",
+    "seed": 261230,
+    "caption": "A realistic 360-degree panoramic view from Jeju Island on a broad black volcanic rock coast at blue hour night. Several tall offshore wind turbines stand clearly on the open sea, their slender white towers and three-bladed rotors illuminated by vivid electric blue lights like the reference photo, distinct evenly spaced turbines stretching across the horizon. The turbine blades are clearly visible, complete and correctly shaped. Cool moonlight and soft blue coastal lighting make the sea, basalt shoreline and turbines clearly visible, not dark or underexposed. Deep turquoise ocean with long gentle waves and silver-blue reflections; a clear navy night sky with moonlight and a few thin clouds. Refreshing, breezy, spacious cinematic atmosphere, natural photorealism, continuous horizon, no buildings, no people, no text.",
+    "motion": "The three blades of each illuminated offshore wind turbine rotate continuously and smoothly around their fixed hubs, maintaining their shape and size. The towers remain upright in place. Long rolling waves travel steadily towards the basalt shore and the blue reflections shimmer on the sea. Thin clouds drift slowly across the moonlit sky. The viewpoint stays fixed.",
+    "sound": "steady coastal wind and gentle ocean waves washing over volcanic rocks",
+    "forbid": "music, speech, voices, traffic",
+    "people": false,
+    "name": "jeju_wind_night_v1",
+    "photo": "jeju_wind_night_p1",
+    "moves": "The three blades of each illuminated offshore wind turbine rotate continuously and smoothly around their fixed hubs, maintaining their shape and size. The towers remain upright in place. Long rolling waves travel steadily towards the basalt shore and the blue reflections shimmer on the sea. Thin clouds drift slowly across the moonlit sky. The viewpoint stays fixed."
+  }
+]

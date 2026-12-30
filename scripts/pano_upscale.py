@@ -36,7 +36,7 @@ def conv(self, x, cache=None):
     return torch.cat([F.conv2d(x[:, k:k + n].transpose(0, 1).flatten(0, 1)[None], w, self.bias) for k in range(0, x.shape[1] - n + 1, s)]).transpose(0, 1)[None]
 
 
-def load():
+def load(temporal_compression=4):
     os.chdir(CODE); sys.path.insert(0, str(CODE))
     from inference import build_inference_pipeline
     from inference.presets import model_paths_for_mode, stream_config_for_mode
@@ -46,7 +46,7 @@ def load():
     from pano_fast import patch
     patch(attention)                                                                     # less work around the model, the same picture
     CausalConv3d.forward = conv; stream.WaveletColorCorrector = Tone; stream._offload_dit = stream._restore_dit = lambda *a: None      # the card has room for the model and the decoder
-    return build_inference_pipeline(stream_config_for_mode('turbo', decode_every=8, cache_offload_mode='never', color_correction=True), model_paths_for_mode(CODE, 'turbo'))
+    return build_inference_pipeline(stream_config_for_mode('turbo', decode_every=8, cache_offload_mode='never', color_correction=True, temporal_compression=temporal_compression), model_paths_for_mode(CODE, 'turbo'))
 
 
 class Strip:
@@ -78,7 +78,7 @@ class Strip:
 
 
 @torch.inference_mode()
-def upscale(pipe, x):
+def upscale(pipe, x, temporal_compression=4):
     """uint8 loop [n, h, w, 3] -> uint8 [n, H8, W8, 3]"""
     from inference.preprocessing import TemporalVideoStream
     n, h, w = x.shape[:3]; order = np.arange(-LEAD, n + TAIL) % n; s = W8 // w; assert (w * s, h * s) == (W8, H8), (w, h); full = np.empty((len(order), H8, W8, 3), np.uint8)
@@ -88,7 +88,7 @@ def upscale(pipe, x):
             for i in [order[:17], *(order[k:k + 16] for k in range(17, len(order), 16))]:
                 y = torch.from_numpy(x[i]).cuda().permute(0, 3, 1, 2).float() / 127.5 - 1; y = torch.cat([y[..., -WRAP:], y, y[..., :WRAP]], -1)
                 yield torch.stack([F.interpolate(f[None], scale_factor=s, mode='bicubic', align_corners=False)[0, :, :, a:b].clamp(-1, 1).half() for f in y], 1)[None]
-        torch.manual_seed(1); pipe.runner.run(TemporalVideoStream(chunks(), 4), None, segment_writer=t, output_frame_limit=len(order)); t.close(); assert t.k == len(order), t.k
+        torch.manual_seed(1); pipe.runner.run(TemporalVideoStream(chunks(), temporal_compression), None, segment_writer=t, output_frame_limit=len(order)); t.close(); assert t.k == len(order), t.k
     for k in range(TAIL):
         c = (k + 1) / (TAIL + 1); f = full[LEAD + k]; f[:] = (torch.from_numpy(f).cuda() * c + torch.from_numpy(full[LEAD + n + k]).cuda() * (1 - c)).round().byte().cpu().numpy()
     return full[LEAD:LEAD + n]
@@ -159,9 +159,11 @@ def take_flashes(x, K=8, most=.3):
     return out, [done, round(share, 3)]
 
 
-def take_spots(x, K=3, cell=8, small=3):
+def take_spots(x, K=3, cell=8, small=3, policy='tracked'):
     """The small ones of these discs, 3 degrees and more, that pass in one or two frames in front of a place which is still in the K frames before and after: there the median of those frames is sharp. A place that
     sways, flows or glitters by itself is left alone. uint8 loop -> uint8 loop, [frames repaired, spots]"""
+    if policy not in ('detail', 'tracked', 'legacy', 'off'): raise ValueError(f'unknown spot policy: {policy}')
+    if policy == 'off': return x.copy(), [0, 0]
     n, H, W = x.shape[:3]; dev = 'cuda' if torch.cuda.is_available() else 'cpu'; pool = lambda y: F.avg_pool2d(y, cell); grow = lambda y, r=1: F.max_pool2d(F.pad(F.pad(y, (r, r, 0, 0), mode='circular'), (0, 0, r, r), mode='replicate'), 2 * r + 1, 1)
     fine = lambda y: pool((y - F.avg_pool2d(y, 5, 1, 2)).abs()); q, d = [], []
     for t in range(0, n, 32):
@@ -171,12 +173,45 @@ def take_spots(x, K=3, cell=8, small=3):
     usual_d = near(d).median(0).values; seed = ((r > 2 * usual + 6) | (d < .6 * e) & (e > 1.5)).float(); may = ((r > usual + 2.5) | (d < .8 * e) & (e > 1.5)).float()
     for _ in range(4): seed = grow(seed) * may
     out = x.copy(); done = spots = 0; M = seed[:, 0].byte().cpu().numpy()
+    def has_track(t, component):
+        # Candidates may move several pooled cells between frames. Search a
+        # wrapped neighbourhood on both sides in time; two nearby detections
+        # protect a coherent small object from the transient-spot filter.
+        hits = 0
+        for dt in (-2, -1, 1, 2):
+            neighbour = M[(t + dt) % n]
+            neighbour = np.pad(neighbour, ((0, 0), (4, 4)), mode='wrap')
+            neighbour = cv2.dilate(neighbour, np.ones((9, 9), np.uint8))[:, 4:-4]
+            hits += bool(np.any(neighbour & component))
+        return hits >= 2
+    def sharp_track(t, component, median):
+        # A moving sharp subject should survive even when its flat interior
+        # resembles a spot. Do not protect an out-of-focus tracked blob.
+        if not has_track(t, component): return False
+        ys, xs = np.nonzero(component)
+        y0, y1 = max(0, ys.min() * cell - 4), min(H, (ys.max() + 1) * cell + 4)
+        x0, x1 = max(0, xs.min() * cell - 4), min(W, (xs.max() + 1) * cell + 4)
+        cur = x[t, y0:y1, x0:x1].astype(np.float32)
+        ref = median[y0:y1, x0:x1].detach().cpu().numpy()
+        diff = np.max(np.abs(cur - ref), axis=2)
+        contrast = float(np.percentile(diff, 95))
+        if contrast < 15: return False
+        gx = cv2.Sobel(diff, cv2.CV_32F, 1, 0, ksize=3)
+        gy = cv2.Sobel(diff, cv2.CV_32F, 0, 1, ksize=3)
+        edge = np.sqrt(gx * gx + gy * gy) / 4
+        return float(np.percentile(edge, 90)) / contrast > .32
     for t in range(n):
         k, l, st, _ = cv2.connectedComponentsWithStats(M[t], connectivity=4); keep = [i for i in range(1, k) if st[i, 4] >= small]
         if not keep or M[t].mean() > .3: continue
         med = torch.stack([torch.from_numpy(x[(t + k) % n]).to(dev) for k in range(-K, K + 1) if k]).float(); every = med; med = med.sort(0).values[2:4].mean(0); rest = pool((every - med).abs().mean(3).sort(0).values[2:5].mean(0)[None, None])[0, 0].cpu().numpy()
         a = fine(med.mean(2)[None, None])[0, 0].cpu().numpy(); b = usual_d[t, 0].cpu().numpy(); c, f = r[t, 0].cpu().numpy(), d[t, 0].cpu().numpy()
         keep = [i for i in keep if a[l == i].sum() > .92 * b[l == i].sum() - .1 * st[i, 4] and (f[l == i].sum() < .8 * b[l == i].sum() or c[l == i].max() > 12) and rest[l == i].sum() < .5 * b[l == i].sum() + .8 * st[i, 4]]      # not where the median is a blur, as something sways there; a disc is soft or has a colour of its own
+        if policy == 'detail':
+            # A colour change or flat interior can also be a real moving
+            # petal or fish. Require a local detail loss AND no nearby track.
+            keep = [i for i in keep if f[l == i].sum() < .65 * b[l == i].sum() and b[l == i].sum() > 1.5 * st[i, 4] and not has_track(t, l == i)]
+        elif policy == 'tracked':
+            keep = [i for i in keep if not sharp_track(t, l == i, med)]
         if not keep: continue
         w = torch.from_numpy(np.isin(l, keep).astype(np.float32)).to(dev)[None, None]; w = F.interpolate(F.avg_pool2d(F.pad(grow(w), (1, 1, 1, 1), mode='replicate'), 3, 1), size=(H, W), mode='bilinear')[0, 0, ..., None] * 1.5; w = w.clamp(max=1)
         out[t] = (torch.from_numpy(x[t]).to(dev).float() * (1 - w) + med * w).round().byte().cpu().numpy(); done += 1; spots += len(keep)
@@ -298,10 +333,13 @@ def finish(v, keep, n, src, out, job, info, t0):
 
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument('--jobs', default='jobs/pano_videos.json'); ap.add_argument('--src', default='out/pano_h3'); ap.add_argument('--out', default='out/mp4/video')
-    ap.add_argument('--only', default='', help='comma separated job names'); ap.add_argument('--shard', default='0/1', help='i/n: every n-th job from i first, then the rest'); a = ap.parse_args()
+    ap.add_argument('--only', default='', help='comma separated job names'); ap.add_argument('--shard', default='0/1', help='i/n: every n-th job from i first, then the rest')
+    ap.add_argument('--spot-policy', choices=('detail', 'tracked', 'legacy', 'off'), default='tracked', help='tracked: preserve sharp moving subjects; legacy: previous filter; detail: experimental; off: keep all spots')
+    ap.add_argument('--temporal-compression', type=int, choices=(1, 2, 4), default=4, help='FlashVSR+ input frames per latent; 2 or 1 retains more motion detail but takes longer')
+    a = ap.parse_args()
     src, out = (ROOT / a.src).resolve(), (ROOT / a.out).resolve(); i, n = map(int, a.shard.split('/')); only = set(filter(None, a.only.split(',')))
     jobs = [j for j in json.loads((ROOT / a.jobs).read_text()) if not only or j['name'] in only]
-    jobs = [j for k in range(n) for j in jobs[(i + k) % n::n] if (f := src / (j['name'] + '.json')).exists() and json.loads(f.read_text()).get('ok', True) and not (out / f.name).exists()]     # "ok" is false: the clip left its scene, to be looked at
+    jobs = [j for k in range(n) for j in jobs[(i + k) % n::n] if (f := src / (j['name'] + '.json')).exists() and (json.loads(f.read_text()).get('ok', True) or j['name'] in only) and not (out / f.name).exists()]     # "ok" is false: the clip left its scene or hardly moves; named with --only it is made all the same (somebody looked at it)
     if not jobs: return print('DONE nothing to do', flush=True)
     todo = iter(jobs); h, w = 768, 1536
     def ready():
@@ -310,12 +348,12 @@ def main():
             if not take(out, j['name']): continue
             t0 = time.time(); f = src / j['name']
             x = np.frombuffer(subprocess.run(['ffmpeg', '-v', 'error', '-i', f'{f}.mkv', '-vf', f'scale={w}:{h}', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-'], capture_output=True, check=True).stdout, np.uint8).reshape(-1, h, w, 3)
-            x, flash = take_flashes(x); x, spots = take_spots(x); x, hue = even_colour(x); x, light = even_light(x); x, jump = soft_end(x); x, photo = hide_photo(x); N = len(x); x, keep, join = bridge(x)
-            return j, f, x, keep, N, time.time() - t0, dict(name=j['name'], theme=j['theme'], frames=len(x), cut=join, flash=flash, spots=spots, hue=hue, light=round(light, 1), jump=jump, photo=photo)
+            x, flash = take_flashes(x); x, spots = take_spots(x, policy=a.spot_policy); x, hue = even_colour(x); x, light = even_light(x); x, jump = soft_end(x); x, photo = hide_photo(x); N = len(x); x, keep, join = bridge(x)
+            return j, f, x, keep, N, time.time() - t0, dict(name=j['name'], theme=j['theme'], frames=len(x), cut=join, flash=flash, spots=spots, spot_policy=a.spot_policy, temporal_compression=a.temporal_compression, hue=hue, light=round(light, 1), jump=jump, photo=photo)
     with ThreadPoolExecutor(1) as pool, ThreadPoolExecutor(1) as ahead:
-        last = None; soon = ahead.submit(ready); pipe = load()
+        last = None; soon = ahead.submit(ready); pipe = load(a.temporal_compression)
         while clip := soon.result():
-            j, f, x, keep, N, before, info = clip; soon = ahead.submit(ready); t0 = time.time() - before; torch.cuda.reset_peak_memory_stats(); v = upscale(pipe, x)
+            j, f, x, keep, N, before, info = clip; soon = ahead.submit(ready); t0 = time.time() - before; torch.cuda.reset_peak_memory_stats(); v = upscale(pipe, x, a.temporal_compression)
             info.update(sr_sec=round(time.time() - t0, 1), vram_gb=round(torch.cuda.max_memory_allocated() / 2**30, 1)); print('SR', json.dumps(info), flush=True)
             if last: last.result()                                                       # at most one clip waits for the encoder: a clip takes 29 GB of memory
             last = pool.submit(finish, v, keep, N, f, out / (j['name'] + '.mp4'), j, info, t0); del v
