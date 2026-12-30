@@ -36,7 +36,7 @@
   "sound": "a very still mountain lake at dawn, faint lapping of tiny ripples on pebbles, deep quiet",
   "forbid": "birds, wind, rain, waves crashing",
   "people": false,
-  "moves": "Ahead, the wooden sailing boat rocks clearly from side to side on its place, its cream-white sail sways with it, and soft round ripples spread from its hull over the calm water again and again. The lake lies level and calm, and the pink light and the mirrored mountains tremble softly in it. The thin pink clouds above the mountains sail steadily to the right and change their shape as they go, and their mirror image in the lake goes with them. All around, the branches of the tall firs rise and sink again and again in the wind and their needles stir without pause, while the trunks, the pebbles and the shore stand firm in their places. All of this goes on without pause until the last second."
+  "moves": "A strong morning breeze sweeps over the lake: broad ripples roll across the whole water surface from left to right, one long wave after another, and the pink mirror image of the mountains breaks up, stretches and flows together again. Great pink clouds roll across the sky above the peaks and change their shape. The dark firs all around bow their tops and swing back together. The sailing boat ahead rocks from side to side on the waves. All of this goes on without pause until the last second."
  },
  {
   "name": "waterfall_v1",
@@ -88,7 +88,7 @@
   "sound": "an autumn wind blowing over a forested valley, dry leaves rustling and falling",
   "forbid": "water, stream, birds, rain",
   "people": false,
-  "moves": "Thin white clouds stream steadily across the whole blue sky, ahead, behind and on both sides, always the same way, and slowly change their shapes. A gentle breeze goes through the forest all the time, equally strong from the first second to the last: the branches of the red tree on the left, the golden tree on the right and the tall red tree behind rise and sink softly again and again and their leaves flutter without pause, while the trunks stand firm and the hills keep their place. Far ahead, the river between the hills streams on and glitters. The carpet of red leaves on the ground lies still in steady sunlight. All of this goes on without pause until the last second."
+  "moves": "A strong autumn wind rolls through the valley: the crowns of the red, orange and golden trees all around heave to one side and swing back together, wave after wave, and their leaves flutter and flash in the sun. The carpet of red leaves on the ground ripples in long, broad waves that roll down the slope. White streaks of cloud sail across the blue sky, and their big soft shadows glide over the forested hills. All of this goes on without pause until the last second."
  },
  {
   "name": "snow_cabin_v1",
@@ -101,7 +101,7 @@
   "sound": "a crackling wood fire, gentle snowfall, a quiet winter forest",
   "forbid": "birds, rain, water",
   "people": false,
-  "moves": "A steady wind goes through the forest, and the branches of the dark pines ahead, on both sides and behind rise and sink slowly, again and again, while the trunks stand firm in their places. Ahead, one thin, soft ribbon of pale smoke climbs from the cabin chimney without pause, curls a little and fades close above the roof, as slim and as pale at the last moment as at the first. Warm light glows in the two windows and on the snow before the door. The air is clear, the snow lies firm on branches and ground, and the evening light stays the same. All of this goes on without pause until the last second."
+  "moves": "A strong wind rolls through the night forest: broad veils of powder snow stream low over the snowy ground from left to right, one after another, all around. The dark snowy crowns of the pines heave to one side and swing back together while their trunks stand. Thick grey smoke billows up from the chimney of the cabin and streams away over the roof. The warm light from the windows swells and sinks over the snow. All of this goes on without pause until the last second."
  },
  {
   "name": "rainy_window_v1",
@@ -178,7 +178,7 @@
   "sound": "a summer night forest, crickets and katydids chirping, a soft breeze in the leaves",
   "forbid": "water, stream, rain",
   "people": false,
-  "moves": "The golden glow low over the meadow brightens and dims in long, slow waves that wander on between the dark trunks on every side. Ahead, the glowing grass of the meadow bows and rises in broad, slow waves from left to right. The leafy branches on every side rise and sink in the warm wind again and again, their leaves flutter without pause, while the trunks stand firm in their places, and the big ferns bow and rise. All of this goes on without pause until the last second."
+  "moves": "The night wind rolls through the forest: the leafy branches overhead and all around heave up and down together, wave after wave, and their leaves flutter in the moonlight. The dark grass of the clearing bows and rises in long, broad waves from left to right. The golden lights above the grass swell bright and sink again in slow waves that travel through the whole clearing. The moon shines steadily. All of this goes on without pause until the last second."
  },
  {
   "name": "tropical_beach_v1",
@@ -191,7 +191,7 @@
   "sound": "gentle ocean waves washing onto a sandy beach, palm leaves rustling in the sea breeze",
   "forbid": "birds, rain, thunder",
   "people": false,
-  "moves": "Broad, smooth swells travel steadily across the turquoise lagoon on the right and behind, and one low smooth wave after another glides up the sand and slides back. The fronds of the coconut palms on the left rise and sink in slow, long sweeps, and the hammock swings to and fro in calm, even arcs. Ahead on the right the sailing boat lies at its anchor, always at the same distance as in the picture: it rocks slowly from side to side, its mast swings over and back, and its orange sail fills in the wind and loosens again. The white clouds low over the horizon roll in place. All of this goes on without pause until the last second."
+  "moves": "Bright turquoise waves roll in one after another, swell up, break into white foam on the long beach and slide back. A strong sea wind sweeps the palms: their big fronds stream to one side, rise and toss again and again, and the hammock between them swings widely. The orange sail of the boat ahead billows and the boat rocks on the swell. White clouds sail along the horizon to the right. All of this goes on without pause until the last second."
  },
  {
   "name": "cliff_coast_v1",
@@ -204,7 +204,7 @@
   "sound": "ocean waves crashing against sea cliffs far below, strong sea wind, seagulls",
   "forbid": "rain",
   "people": false,
-  "moves": "The huge grey and white clouds churn and roll in place over the sea, the headland and the meadow. A steady wind runs in wide, slow waves through the short green grass on the right and behind; the grass keeps its height and colour. On the left, long, smooth swells travel over the dark blue sea. Ahead on the right, the cream-coloured pony on the stone path keeps its head, neck and legs exactly as in the picture; only its tail swings slowly. All of this goes on without pause until the last second."
+  "moves": "Huge grey and white clouds roll across the whole sky from left to right, tear open and close again, and their broad soft shadows slide over the plain green meadow. Big waves roll into the bay, burst into white foam on the black rocks and pour back, again and again. Sunbeams break through the clouds and sweep over the sea. The short green grass ripples softly in the wind; nothing else grows there. All of this goes on without pause until the last second."
  },
  {
   "name": "coral_reef_v1",
@@ -281,7 +281,7 @@
   "sound": "a deep ambient space drone, slow evolving low tones",
   "forbid": "birds, water, wind, voices",
   "people": false,
-  "moves": "The huge teal ring of glowing gas ahead keeps its full size as in the picture and streams round and round, its broad bright bands flowing slowly along the great circle. Inside it, purple and magenta clouds roll, coil and unfold in place like smoke in water, and one broad warm glow after another wanders through them. Behind, the violet clouds with their blue edges churn slowly, and their long streamers wave like silk. Below, the dark clouds roll like a wide, calm sea, and the pale spiral galaxies turn round and round like great slow wheels. All of this goes on without pause until the last second."
+  "moves": "The great purple and blue clouds of the nebula billow and roll on all sides: their glowing folds swell up, curl over and flow into each other like thick smoke, on and on. The wide blue veils around them wave like curtains in the wind. The violet light inside the clouds swells and sinks in slow, strong beats that travel through the whole nebula. The stars shine steadily on their places. All of this goes on without pause until the last second."
  },
  {
   "name": "earth_orbit_v1",
@@ -307,7 +307,7 @@
   "sound": "near silence on the moon heard through a helmet, a soft breathing and suit hum",
   "forbid": "birds, water, wind",
   "people": true,
-  "moves": "The blue and white Earth turns steadily on its place above the horizon ahead, always as large as in the picture, and its white clouds and dark blue oceans travel across it from left to right. The many small stars around it sail slowly together to the right behind the grey hills. Below the Earth on the left, the round dish on the mast of the small white box turns slowly round and round, always at the same distance as in the picture. All of this goes on without pause until the last second."
+  "moves": "The sunlight travels over the moon: the long black shadows of the rocks and craters sweep across the grey ground, grow long, swing around and shrink again, all together. The bright light flows over the wide plain in one broad wave after another. Above the horizon the blue and white Earth turns, and its white clouds swirl over the oceans. The sky is black and empty. All of this goes on without pause until the last second."
  },
  {
   "name": "mars_v1",
@@ -320,7 +320,7 @@
   "sound": "a glowing alien river flowing over crystals, a soft alien wind, distant winged creatures calling",
   "forbid": "traffic",
   "people": false,
-  "moves": "The red sunset clouds ahead and on the right churn and roll in place and drift very slowly to the left. High above the river ahead the great manta-shaped creature hangs on its place in the wind, always at the same distance as in the picture. It keeps its shape with its wide wings spread as in the picture; the whole animal leans slowly to one side and back like a kite on the wind. The turquoise river ahead and the second river on the right pour through the canyons in broad, steady streams. Turquoise light swells up inside the giant crystals, one cluster after another, and sinks back in slow waves. All of this goes on without pause until the last second."
+  "moves": "Great orange and red clouds roll across the whole sky from left to right, swell up and change their shape, and their light flows over the red ridges. The turquoise river ahead rushes through the valley in broad, shining waves. The blue crystals flare up and dim in waves of light that run from one group to the next. The dark winged ray high ahead beats its wide wings up and down on its place. All of this goes on without pause until the last second."
  },
  {
   "name": "saturn_rings_v1",
@@ -333,7 +333,7 @@
   "sound": "a cold silent icy moon, a deep low space drone",
   "forbid": "birds, water, wind",
   "people": false,
-  "moves": "Ahead, the giant Saturn turns steadily on its place, its golden cloud bands stream past each other, and its wide rings circle around it along their tilted path, on and on. In the long cracks of the ice ahead, on both sides and behind, broad, slow waves of turquoise light travel along the icy walls, one after another. The ice is solid and still, and the sunlight on it keeps its brightness. All of this goes on without pause until the last second."
+  "moves": "The sunlight travels over the icy plain: long dark shadows sweep across the white ground, grow and shrink again, and the light runs through the blue cracks in broad, glowing waves. Wide veils of ice vapour billow up out of the blue cracks, roll over the ground from left to right and dissolve. Ahead the great banded planet turns, its bands stream around it, and its rings glitter from end to end. All of this goes on without pause until the last second."
  },
  {
   "name": "alien_planet_v1",
@@ -359,7 +359,7 @@
   "sound": "a calm deep space drone with slow shimmering tones",
   "forbid": "birds, water, wind, voices",
   "people": false,
-  "moves": "One broad wave of light after another travels along the whole Milky Way, from the left over the bright core ahead to the right. The golden star clouds and the dark lanes of the band roll and fold in place in broad, slow waves. Above the band, left of the bright core, the blue-white comet hangs on its place, and its straight, pale tail streams away from its head and keeps its length. The small blue and golden stars around the core glow calmly. All of this goes on without pause until the last second."
+  "moves": "The glowing clouds of the Milky Way billow and roll along the whole band from left to right: bright white and rose clouds swell up, fold over and flow into the dark lanes between them, on and on, like a great river of light. Waves of light run through the band from one end to the other. The comet above it shines, and its long tail waves and streams out like a veil. The stars shine steadily. All of this goes on without pause until the last second."
  },
  {
   "name": "solar_system_v1",
@@ -385,7 +385,7 @@
   "sound": "a quiet space station interior, soft ventilation hum, gentle computer beeps",
   "forbid": "birds, water, wind",
   "people": false,
-  "moves": "The Earth turns very slowly in the window straight ahead, and its white cloud swirls glide past in one steady stream. The round star maps in the blue holograms on the left, on the right and behind turn like slow wheels. Broad waves of blue light wander around the floor ring, along the wall strips and through the great light arch overhead. The potted plants sway slowly. All of this goes on without pause until the last second."
+  "moves": "Through the big window ahead the blue Earth rolls past below, its white clouds and oceans stream steadily from right to left. The blue rings of light on the floor and the ceiling glow up and dim in strong waves that run around the hall, and their mirror images flow over the shining floor. The round diagrams on the screens turn like wheels. The big leaves of the plants sway widely in a warm stream of air. All of this goes on without pause until the last second."
  },
  {
   "name": "cyber_city_v1",
@@ -450,7 +450,7 @@
   "sound": "desert wind blowing sand across dunes",
   "forbid": "water, birds, rain",
   "people": false,
-  "moves": "A steady wind carries long, wide bands of thin, pale golden cloud slowly and steadily from left to right, low over the horizon ahead, on both sides and behind. Ahead, left of the footprints, the white camel stands on its place, its raised head, long neck and legs exactly as in the picture; its red saddle cloth and tassels wave in the wind. The distant caravan keeps its place, the dunes their shape, the low sun its light. All of this goes on without pause until the last second."
+  "moves": "A strong desert wind sweeps over the dunes: broad veils of golden sand stream over all the ridges and low over the ground from left to right, one after another, and curl into the air at the crests. The ripples in the sand travel down the slopes in long waves. The low sun flares and its orange light flows over the dunes, and the long shadows stretch and shrink. The rider ahead stays on the ridge. All of this goes on without pause until the last second."
  },
  {
   "name": "oasis_v1",
@@ -463,7 +463,7 @@
   "sound": "palm fronds rustling in a warm desert wind, gentle spring water",
   "forbid": "rain, traffic",
   "people": false,
-  "moves": "A warm wind streams through the oasis, and the long fronds of the date palms rise and sink together, again and again, while the trunks stand firm in their places. The low green grass around the pool and the dry brown grass behind sway and keep their height and colour. The camel with the red blanket, right of the pool, lies on its place, head, neck and folded legs exactly as in the picture. The palm reflections sway on the pool as wide soft shapes. All of this goes on without pause until the last second."
+  "moves": "A strong hot wind sweeps through the oasis: the long fronds of all the date palms stream to one side, toss and swing back, again and again. The green plants around the pool bow and rise in broad waves that run from left to right. Wide ripples roll over the pool, and the mirrored palms break up and flow together again. Broad veils of sand stream low over the desert ground behind. All of this goes on without pause until the last second."
  },
  {
   "name": "canyon_v1",
@@ -476,7 +476,7 @@
   "sound": "wind whistling through a narrow sandstone slot canyon",
   "forbid": "water, birds, rain",
   "people": false,
-  "moves": "Large, soft patches of warm golden light wander along the curved walls on the left, on the right and behind, following the long stripes from fold to fold, on and on. At the foot of the sunbeam ahead, the chestnut horse stands on its place, always at the same distance as in the picture, its long dark mane waving in the canyon wind. It keeps its head, its neck and its legs exactly as in the picture from the first moment to the last; only its long tail swings slowly from side to side and its mane stirs in the wind. Above it, golden haze streams slowly upward inside the tall sunbeam in broad, endless ribbons. All of this goes on without pause until the last second."
+  "moves": "The great sunbeam ahead sweeps slowly through the canyon like a searchlight, and thick golden dust billows and rolls in it from top to bottom without end. Its orange light flows in broad waves over the curved red walls on both sides, so that they glow up and darken again one after another. Wide veils of sand pour down over the ledges and stream along the floor. The dark horse below the beam swings its long tail. All of this goes on without pause until the last second."
  },
  {
   "name": "salt_flat_v1",
@@ -502,7 +502,7 @@
   "sound": "a peaceful farm, horses neighing softly, a windmill creaking, birds, a light breeze",
   "forbid": "traffic, rain",
   "people": false,
-  "moves": "The wind rolls through the green grass all around in long, broad waves that travel from left to right. The wheels of both windmills ahead turn round and round. In front of the fence the white horse stands on its place, its head, neck and legs exactly as in the picture; only its long tail swings slowly from side to side and its mane stirs in the wind. The great oak on the right sways slowly, and the white clouds roll in place. All of this goes on without pause until the last second."
+  "moves": "Great white clouds sail over the whole blue sky from left to right and slowly change their shape. Their broad soft shadows glide slowly over the meadow, the red barn and the white house, so that the light grows bright and dim again. The big trees sway their leafy crowns gently in the wind. The grass is short and stands still. The white horse grazes quietly in its place and swishes its tail. All of this goes on without pause until the last second."
  },
  {
   "name": "vineyard_v1",
@@ -554,7 +554,7 @@
   "sound": "a primeval swamp, frogs croaking, insects buzzing, water bubbling",
   "forbid": "traffic, music",
   "people": false,
-  "moves": "All around, the long curtains of moss sway in slow, wide arcs, on and on. Ahead, in the pale mist between the great trees, the long-necked dinosaur stands on its place in the black water, always at the same distance as in the picture. It keeps its head, its raised long neck and its legs exactly as in the picture from the first moment to the last; only its long tail sweeps slowly from side to side above the black water, and soft rings spread around its legs. On both sides and behind, thin mist drifts steadily one way, low over the water between the far trees. All of this goes on without pause until the last second."
+  "moves": "A strong wind rolls through the swamp: the long curtains of moss on all the trees swing far to one side and back together, wave after wave, and the leafy crowns overhead heave up and down. Thick white mist billows over the black water from left to right, wraps the far trees and opens again. The big ferns in front bow and rise. Broad ripples roll over the dark water and break the mirrored trees. All of this goes on without pause until the last second."
  },
  {
   "name": "jurassic_beach_v1",
@@ -606,7 +606,7 @@
   "sound": "a roaring fireplace crackling in a great stone hall, candles, quiet echoes",
   "forbid": "cars, traffic, water",
   "people": false,
-  "moves": "The great tapestries on both sides and behind move in the draught, one long, slow wave after another rolling through the cloth from top to bottom. In the great stone fireplace ahead the fire burns at full height, its flames leap and coil, and its warm glow wanders over the stone floor. The iron chandeliers ahead and behind swing on their long chains in wide, slow, even arcs, and their big calm shadows wander over the wooden roof beams. The candle flames on the long tables stretch tall and sway together in slow waves. All of this goes on without pause until the last second."
+  "moves": "Broad beams of daylight stream in through all the tall windows and sweep slowly through the whole hall, one after another: they glide over the long tables, the stone floor and the walls, and golden dust drifts and whirls in them. Big soft shadows of clouds outside pass over the arched wooden roof. The great blue tapestries billow like sails in the draught, swell out and sink back. The chandeliers swing slowly on their chains. The fire stays small inside the fireplace ahead. All of this goes on without pause until the last second."
  },
  {
   "name": "medieval_library_v1",
@@ -619,7 +619,7 @@
   "sound": "a wizard library, soft magical chimes, pages turning, candle flames",
   "forbid": "traffic, water",
   "people": true,
-  "moves": "The torch flames on the stone pillars lean and rise in long, slow licks, and broad, soft patches of amber light and shadow wander over the bookshelves, arches and floor on every side. The floating books rise and dip above the desk, and the loose parchments beside the pillars sway in the air. Above the open spellbook the golden globe hovers on its place and turns round and round in one slow, even turn without end, and its warm light wanders over the pages. Blue light turns inside the crystal ball, and the brass rings of the astrolabe wheel around each other. All of this goes on without pause until the last second."
+  "moves": "Broad beams of silver moonlight move slowly through the dark library: they glide over the bookshelves, the pillars, the arches and the stone floor, one after another, and fine silver dust whirls in them. Thin white mist rolls over the whole floor from left to right in long, low waves. The pages of the big open book ahead lift, wave and fall back, again and again. The small candle flames only tremble and stay as small as they are now. All of this goes on without pause until the last second."
  },
  {
   "name": "ancient_temple_v1",
@@ -645,7 +645,7 @@
   "sound": "an enchanted forest at night, soft magical chimes, crickets",
   "forbid": "traffic, rain, water",
   "people": false,
-  "moves": "One after another, the giant blue mushroom on the left and the blue and violet mushrooms on both sides of the path ahead glow bright and dim again in long, slow waves. Low pale mist streams steadily one way between the dark trunks and over the path ahead. The big golden orbs, one on the left and one on the right, sway in slow arcs around their places, and the golden flowers on the ground close and open again in the same rhythm. All of this goes on without pause until the last second."
+  "moves": "Pale blue mist billows and rolls between the trees all around, from left to right, wave after wave, and glows. The golden and blue lights of the flowers and mushrooms swell up bright and sink again in broad waves that travel through the whole forest and over the moss. The bent branches overhead heave up and down together in the wind. The big blue mushrooms and the violet flowers bow and rise on their stems. All of this goes on without pause until the last second."
  },
  {
   "name": "mystic_world_v1",
@@ -671,7 +671,7 @@
   "sound": "water lapping against wooden boats on a calm lake at night, quiet voices far away",
   "forbid": "traffic, cars",
   "people": true,
-  "moves": "The glowing paper lanterns in the night sky on every side float up and down in long, slow waves, as many as in the picture: each one rises a short way towards the stars, hangs there and sinks back to its place. On the right the great lotus lantern rides on its place on the dark water, always at the same distance as in the picture: it rises and sinks on low, smooth swells, leans to one side and swings back. The lanterns on the water ahead ride on the same swells, and their reflections sway as wide golden shapes. All of this goes on without pause until the last second."
+  "moves": "All the golden sky lanterns above the lake float slowly upwards and to the right together, near and far, and their flames flicker. The dark water rolls in broad, smooth ripples from left to right, and the long golden reflections of the lanterns, of the lights on the shore and of the pavilion stretch, break up and flow together again. The boats rock from side to side on the waves. Thin night clouds roll across the starry sky. Nothing new comes into the picture. All of this goes on without pause until the last second."
  },
  {
   "name": "city_night_view_v1",
@@ -684,7 +684,7 @@
   "sound": "a city at night from high above, distant traffic hum, wind on a glass deck",
   "forbid": "birds",
   "people": false,
-  "moves": "Car lights pour in thick, bright, steady streams along the broad avenue ahead, along the golden streets on both sides and over the bridges. The red lights on the tower tops all around swell and dim in long, slow waves. Above the skyline the long silver airship hangs on its place, always at the same distance as in the picture, and sways slowly from side to side. On the right the golden lights of the banks sway on the dark river as soft shapes. All of this goes on without pause until the last second."
+  "moves": "Endless streams of white and red car lights flow through all the avenues of the city ahead, in both directions, and the light trails on the street below the terrace race on like shining rivers. Waves of light run through the windows of the towers, one tower after another. Broad dark blue clouds roll across the night sky from left to right and glow from the city below. The golden airship ahead rises and sinks on its place. All of this goes on without pause until the last second."
  },
  {
   "name": "forest_morning_v2",
@@ -723,7 +723,7 @@
   "sound": "gentle water lapping against a wooden pier and canoes on an alpine lake, a soft morning breeze",
   "forbid": "birds, rain, waves crashing",
   "people": false,
-  "moves": "Broad, smooth swells travel slowly from left to right over the whole turquoise lake, and the mirrored mountains and forests sway and stretch on them as wide, soft shapes. On the water ahead the wooden rowing boat rocks at its post, always at the same distance as in the picture: its bow rises and sinks, its hull rolls slowly from side to side. The red canoes at the wooden pier ahead rock from side to side on their places. A morning wind rolls through the forests, and the tall pines on the left, on the right and behind, and the single tall spruce in the water ahead on the right, sway in long, slow sweeps. All of this goes on without pause until the last second."
+  "moves": "Broad, smooth swells travel slowly from left to right over the turquoise lake, and the mirrored mountains and forests sway and stretch on them as wide, soft shapes. Ahead the wooden rowing boat rocks slowly at its post, always at the same distance, and the red canoes rock on their places at the pier. The wind blows through the forests and the single spruce in the water: the branches rise and sink again and again and the needles flutter, while the trunks stand firm. All of this goes on without pause until the last second."
  },
  {
   "name": "waterfall_v2",
@@ -736,7 +736,7 @@
   "sound": "a tall thin waterfall pouring into a rocky pool inside a narrow echoing canyon",
   "forbid": "birds, rain",
   "people": false,
-  "moves": "The tall waterfall ahead pours down the rock in one steady white ribbon, and thin mist drifts low at its foot. The stream glides between the dark stones in one smooth, steady current, bending around one stone after another. Above the waterfall, the branches of the green trees rise and sink again and again and their leaves flutter without pause, while the trunks stand firm. On the left, right and behind, the ferns on the mossy walls rock on their stems. All of this goes on without pause until the last second."
+  "moves": "The waterfall ahead thunders down in a wide, white, foaming stream, and thick white mist billows up from its foot and rolls through the whole gorge. The river rushes towards the front in strong, foaming waves over and around the dark stones, on and on. A strong wind heaves the bright green trees above the gorge, and all the ferns on the mossy walls on both sides bow and swing back together in broad waves. All of this goes on without pause until the last second."
  },
  {
   "name": "flower_field_v2",
@@ -775,7 +775,7 @@
   "sound": "a quiet buddhist temple courtyard, a deep temple bell ringing slowly, dry autumn leaves rustling on stone, a soft wind",
   "forbid": "water, stream, river, birds, rain",
   "people": false,
-  "moves": "A strong wind rolls through the treetops again and again: the crowns of the red maples ahead and on the right swing to one side and back in long, slow sweeps, and the tall golden ginkgo beside the pagoda bends and heaves in waves. In the courtyard, right of the pagoda, thick white smoke pours without end from the bronze incense burner: the plume keeps the height of the picture, coils and curls on its place and bends in the wind. The dark pines and the big red maple on the left sway above the tiled roofs in the same wide rhythm. Wide, soft tree shadows sway slowly over the stone paving of the courtyard. All of this goes on without pause until the last second."
+  "moves": "White smoke pours without end from the bronze incense burner right of the pagoda: the plume keeps the height of the picture, coils and curls on its place and bends in the wind. A strong wind blows through the red maples ahead and on the left, the golden ginkgo beside the pagoda and the dark pines above the roofs: the branches rise and sink again and again and the leaves flutter on their twigs, while the trunks stand firm in their places. All of this goes on without pause until the last second."
  },
  {
   "name": "snow_cabin_v2",
@@ -788,7 +788,7 @@
   "sound": "a quiet snowfall at dusk, soft wind, a cabin wood stove crackling faintly",
   "forbid": "birds, rain, water",
   "people": false,
-  "moves": "White smoke pours without end from the chimney of the cabin ahead: the plume keeps the height of the picture, coils and curls on its place and bends to the right over the snowy roof. The tall dark pines on the left, right and behind rock their crowns over and back in long, slow sweeps. Warm hearth light wanders over the snow by the porch, where the lanterns swing to and fro. All of this goes on without pause until the last second."
+  "moves": "White smoke pours without end from the chimney of the cabin ahead: the plume keeps the height of the picture, coils and curls on its place and leans to the right. On the left, right and behind, the branches of the tall snowy pines rise and sink again and again and the needles flutter without pause, while the trunks stand firm in their places. Warm light wanders over the snow by the porch, where the lanterns swing slowly to and fro. All of this goes on without pause until the last second."
  },
  {
   "name": "rainy_window_v2",
@@ -801,7 +801,7 @@
   "sound": "rain pattering on a glass greenhouse roof, water streaming down glass panes",
   "forbid": "thunder, birds",
   "people": false,
-  "moves": "Rain streams down the outside of the curved glass roof and the tall panes all around in long, smooth, steady runs of water. In the garden, the branches of the dark trees on the left and the bare trees behind rise and sink again and again, while the trunks stand firm. The fern fronds on the left and the monstera leaves on the right rock on their stems, and the palm fronds ahead sway. White steam coils up steadily from the teapot ahead. All of this goes on without pause until the last second."
+  "moves": "Heavy rain beats down on the glass roof: broad sheets of water stream down over all the panes, one wave after another, and the world outside melts and flows behind them. Outside the trees heave and toss in the storm. The big leaves of the plants, the ferns and the white orchids on both sides bow and swing back widely in the draught. The light on the wet red floor ripples and flows in broad waves. All of this goes on without pause until the last second."
  },
  {
   "name": "aurora_v2",
@@ -840,7 +840,7 @@
   "sound": "a still mountain lake at night, crickets and faint ripples at the shore",
   "forbid": "birds, rain",
   "people": false,
-  "moves": "Low, broad, smooth swells glide from left to right over the whole lake, ahead, on both sides and behind, and the mirrored peaks, dark trees and bright Milky Way sway and stretch in them as wide, soft shapes. Ahead on the dark lake the wooden rowing boat rocks slowly on its place, always at the same distance as in the picture: its bow lifts and sinks, its hull rolls from side to side, and the lantern standing in it sways along. Small waves wash up the pebble shore ahead and run back in a slow rhythm. The star clouds of the Milky Way roll and fold in broad, slow waves. The tall pines on the island ahead and along the right shore sway in long, slow sweeps. All of this goes on without pause until the last second."
+  "moves": "Low, broad, smooth swells glide from left to right over the whole lake, and in them the reflections of the mountains, trees and Milky Way sway and stretch as wide, soft shapes. Ahead the wooden rowing boat rocks slowly on its place, always at the same distance. The pale glow along the Milky Way brightens and dims in slow, broad waves, and the stars keep their places. In the pines the branches rise and sink again and again, while the trunks stand firm. All of this goes on without pause until the last second."
  },
  {
   "name": "hot_spring_v2",
@@ -853,7 +853,7 @@
   "sound": "warm water gently pouring into a stone onsen bath, soft splashes, a quiet winter evening",
   "forbid": "birds, rain",
   "people": false,
-  "moves": "White steam streams steadily one way over the far end of the pool, low above the water, in wide, soft veils. At the far edge of the pool ahead the wooden water wheel turns steadily on its place, always in the same direction, and smooth water runs from its paddles into the pool. The dark pool ahead moves in broad, slow ripples, and the golden lantern reflections stretch and sway on it as long, soft shapes. The paper lanterns swing under the eaves in wide, slow arcs. The soft pale clouds low over the far roofs drift from left to right, and the trees behind the bamboo fences sway in slow, long sweeps. All of this goes on without pause until the last second."
+  "moves": "White steam streams steadily one way, low over the far end of the pool, in wide, soft veils. Ahead at the far edge the wooden water wheel turns steadily on its place. The pool moves in broad, slow ripples, and the lantern reflections stretch and sway on it. The paper lanterns under the eaves swing in slow arcs. Pale clouds drift from left to right over the roofs. The branches behind the bamboo fence rise and sink in the wind, their trunks stand firm. All of this goes on without pause until the last second."
  },
  {
   "name": "fireflies_v2",
@@ -879,7 +879,7 @@
   "sound": "calm lagoon water lapping softly against wooden stilts, a warm sea breeze",
   "forbid": "birds, rain",
   "people": false,
-  "moves": "The turquoise lagoon heaves in broad, smooth swells on both sides and behind, and they glide steadily under the bungalows on the left. On the open water ahead to the right one low, wide swell after another lifts and sinks all the way to the horizon. The orange and pink clouds sail low over the horizon from left to right and change their shape. The golden path of light sways and stretches as one wide ribbon. All of this goes on without pause until the last second."
+  "moves": "The turquoise lagoon heaves in broad, smooth swells on both sides and behind, and they glide steadily under the bungalows on the left. On the open water ahead to the right one low, wide swell after another lifts and sinks all the way to the horizon. The orange and pink clouds sail low over the horizon from left to right and change their shape. Below the sun the narrow golden path of light sways slowly on the water and keeps its width. All of this goes on without pause until the last second."
  },
  {
   "name": "cliff_coast_v2",
@@ -970,7 +970,7 @@
   "sound": "a deep ambient space drone with a soft shimmering texture",
   "forbid": "birds, water, wind, voices",
   "people": false,
-  "moves": "The glowing orange pillars ahead and behind churn like gigantic clouds, always as tall as in the picture: their golden edges swell outward, roll over and fold back in. Plumes of copper gas stream from their tips and curl down again. On the left and right, the blue gas heaves in long waves, and broad curtains of blue light wave from side to side in it. High on the right, the great round planet hangs on its place and turns slowly round its own axis, its broad bands of cream, copper and blue gliding round it. Golden light wanders deep inside the pillars. All of this goes on without pause until the last second."
+  "moves": "The glowing orange pillars ahead and behind churn like gigantic clouds, always as tall as in the picture: their golden edges swell outward, roll over and fold back in, and the pale wisps at their tips curl slowly. On the left and right, the low band of blue gas rolls in long, slow waves. High ahead on the right, the great planet turns slowly on its place, its cream, copper and pale blue bands gliding round it. Golden light wanders inside the pillars. All of this goes on without pause until the last second."
  },
  {
   "name": "earth_orbit_v2",
@@ -983,7 +983,7 @@
   "sound": "a calm low hum in orbit at night, faint radio beeps",
   "forbid": "birds, water, wind",
   "people": false,
-  "moves": "Tall curtains of green aurora stand along the whole curved horizon, as high as in the picture, fold like silk and travel from left to right. On the right above the horizon, the white space station hangs on its place in the black sky, and its great wheel turns slowly and steadily round its hub. Over the dark ocean on the left, on the right and behind, the huge grey-white cloud swirls turn and sail along the curve of the Earth. Ahead and below, the thin veils of cloud over the dark sea and the golden city lights glide slowly from left to right and change their shape. All of this goes on without pause until the last second."
+  "moves": "Low curtains of green aurora, as high as in the picture, fold like silk and travel from left to right along the whole curved horizon. Ahead on the right the white space station hangs on its place above the horizon, and its wheel turns slowly. Over the dark ocean on the left, on the right and behind, the huge grey-white cloud swirls turn and sail slowly along. Ahead, thin veils of cloud glide over the dark sea, while the golden city lights keep their places. All of this goes on without pause until the last second."
  },
  {
   "name": "moon_surface_v2",
@@ -996,7 +996,7 @@
   "sound": "a lunar base ambience, a low machine hum, quiet beeps",
   "forbid": "birds, water, wind",
   "people": false,
-  "moves": "On the plain to the right, the great white dish antenna turns on its sturdy stand in one long, slow sweep far to the left and far to the right, again and again, always on its place. The dark solar panels tilt far back and forward in one long, smooth turn after another. On the left, light travels slowly from window to window around the big white dome, round after round, and the round windows of the domes ahead glow up and dim in turn. The Earth turns steadily in the black sky, its white clouds gliding round it. All of this goes on without pause until the last second."
+  "moves": "The sunlight travels over the moon: the long black shadows of the domes, the hills and the wheel tracks sweep across the grey ground, grow long, swing around and shrink again, all together. The bright light flows over the wide plain in one broad wave after another. The big white dish on the right turns round and round. The round windows of the white domes glow up and dim, one after another. The sky is black. All of this goes on without pause until the last second."
  },
  {
   "name": "mars_v2",
@@ -1009,7 +1009,7 @@
   "sound": "a thin dusty wind blowing through a red canyon",
   "forbid": "birds, water, rain",
   "people": false,
-  "moves": "The thin pale pink haze in the open sky ahead streams from left to right in wide, soft veils, in one slow, steady stream. In the middle of this sky the large striped balloon hangs on its place between the two cliffs, always at the same distance as in the picture: the wind swings it to one side and back like a slow, heavy pendulum, its round capsule sways after it, and it turns a short way around itself and back. Wide, soft shadows glide one after another over the red cliffs on both sides and behind, and on along the layered rock walls. Ahead the thin red haze at the foot of the distant cliffs drifts one way, low over the far end of the dry riverbed, and the same soft shadows travel over its pale stones. All of this goes on without pause until the last second."
+  "moves": "A dust storm rolls through the red canyon: great orange clouds of dust billow over the rims on both sides, sink into the valley, roll over the rocks from left to right and rise again. The pale sky churns with broad moving clouds, and their dark shadows sweep over the stone walls. Wide veils of red sand stream low over the pebbles on the ground. The striped balloon ahead sways from side to side on its place. All of this goes on without pause until the last second."
  },
  {
   "name": "saturn_rings_v2",
@@ -1022,7 +1022,7 @@
   "sound": "a deep space drone with soft icy crackles and low rumbles",
   "forbid": "birds, water, wind",
   "people": false,
-  "moves": "The wide bands of the rings stream along their great arcs on the left, on the right and behind, like broad rivers of ice, stripe gliding slowly past stripe. Ahead the golden globe of Saturn turns, and its cloud belts travel from left to right. The white boulders high in the black sky tumble slowly end over end, each on its own place, always at the same distance as in the picture, and show one sunlit face after the other. Low over the horizon the long band of deep blue haze flows in the opposite direction in one slow, steady stream. All of this goes on without pause until the last second."
+  "moves": "The big white blocks of ice in the black sky tumble and turn slowly on their places, and their bright and dark sides change. Ahead the banded planet turns, and its bands stream from left to right. The sunlight sweeps over the wide field of stones in broad waves, and the black shadows of the rocks swing around together, grow long and shrink again. The rings keep their shape and their place, and the sky above stays clear, black and full of stars. All of this goes on without pause until the last second."
  },
  {
   "name": "alien_planet_v2",
@@ -1048,7 +1048,7 @@
   "sound": "a calm deep space drone, slow airy shimmering tones",
   "forbid": "birds, water, wind, voices",
   "people": false,
-  "moves": "Ahead, the glowing clouds of the bright spiral arms stream around the golden core in one slow, steady flow, like a great wheel of light, always in the size of the picture. The silver and blue haze of the huge ring of stars flows slowly along its circle, up one side, across the top and down the other, in one endless stream. On the left, right and behind, the orange and pink nebula clouds billow like smoke, coil around the dark lanes between them and fold back inside their long band. The pale blue haze above and below this band drifts one way in long, wide folds. All of this goes on without pause until the last second."
+  "moves": "The bright clouds of the galaxy ahead turn like a great slow wheel: its glowing arms stream around the golden centre, on and on. The golden and brown clouds along the horizon billow and roll from left to right, swell up and flow into each other. Broad waves of blue and white light run around the wide ring of stars. The stars themselves shine steadily. All of this goes on without pause until the last second."
  },
  {
   "name": "solar_system_v2",
@@ -1061,7 +1061,7 @@
   "sound": "a deep low rumble of a giant planet, calm space drone",
   "forbid": "birds, water, wind",
   "people": false,
-  "moves": "On the gigantic planet Jupiter ahead the orange, white and brown cloud bands stream past each other in opposite directions, rolling into curls and long waves. The Great Red Spot whirls on its place and pulls bright ribbons of cloud around itself. In the black sky on the left the great white wheel of the space station turns around its hub in one slow, steady, endless turn, on its place and always at the same distance as in the picture. All of this goes on without pause until the last second."
+  "moves": "The giant planet ahead turns: its brown and white bands stream from left to right in one steady flow, whirls roll along their edges, and the great red spot travels with them. The round silver space station beside it turns slowly like a wheel. The one white sun on the right shines steadily, small and round, and there is no other sun. The grey ground of the moon lies still, and the sky stays black and empty. All of this goes on without pause until the last second."
  },
  {
   "name": "space_station_v2",
@@ -1087,7 +1087,7 @@
   "sound": "a city at night from a rooftop, distant flying vehicles whooshing, city hum, wind",
   "forbid": "birds",
   "people": false,
-  "moves": "Big purple clouds, lit from below, roll from left to right behind the skyline in one slow, steady stream. High over the city the long silver airship hangs on its place, always at the same distance as in the picture: its nose rises and sinks in long, slow swings, and its tail swings slowly to one side and back. The sleek flying ships hover on their places and lean slowly from side to side. The glowing blue hologram ahead turns slowly around itself. The orange light on the curved roads between the towers glides along in one slow, steady stream. The terrace trees sway in the wind. All of this goes on without pause until the last second."
+  "moves": "Big purple clouds roll from left to right behind the skyline in one slow, steady stream. High over the city the silver airship hangs on its place, always at the same distance: its nose rises and sinks in slow swings. The flying ships hover on their places and lean slowly from side to side. The glowing blue hologram ahead turns slowly around itself. The orange light glides steadily along the curved roads. The leaves of the small terrace trees flutter in the wind. All of this goes on without pause until the last second."
  },
  {
   "name": "future_garden_v2",
@@ -1113,7 +1113,7 @@
   "sound": "water dripping into a still underground lake, echoing cave",
   "forbid": "birds, wind, rain",
   "people": false,
-  "moves": "Broad, soft bands of blue and violet light wander without end over the dark rock vaults overhead from left to right and glide over the wet stone behind. On the lake ahead the wooden rowing boat rocks on its place, always at the same distance as in the picture: its bow rises and sinks in slow swings. A deep violet glow wanders through the hanging crystals, from the cave on the left to the one ahead and on to the right. On all three dark lakes smooth, low swells travel slowly from left to right, and the blue and violet reflections sway and stretch on them as wide, soft shapes. All of this goes on without pause until the last second."
+  "moves": "Strong waves of blue and violet light run through all the crystals: they flare up bright and dim again, one group after another, all around the cave, and their light surges over the black rocks. The lake heaves in broad, smooth ripples, and the mirrored crystals stretch, break up and flow together again. Pale blue mist rolls over the water from left to right. The white boat ahead rocks on the waves. All of this goes on without pause until the last second."
  },
  {
   "name": "floating_islands_v2",
@@ -1126,7 +1126,7 @@
   "sound": "high wind at sunset, distant waterfalls, a few birds soaring",
   "forbid": "traffic, rain",
   "people": false,
-  "moves": "The wide sea of clouds with its golden crests heaves in broad, smooth, slow swells that travel from left to right far below the towers. White waterfalls pour from the cliffs on all sides in long, steady curtains and sink into the clouds. Below the cliffs the great orange cloud banks churn and roll in place, always as high as in the picture. The pink and orange clouds low in the sky sail slowly behind the towers and change their shape. All of this goes on without pause until the last second."
+  "moves": "The sea of clouds all around rolls and boils: huge golden clouds swell up between the islands, tumble over each other and pour like waves over the rocks, from left to right, on and on. All the waterfalls thunder down from the islands in white streams and burst into the clouds. The rays of the low sun sweep through the sky. The white palaces with their blue domes stand firm on their rocks. All of this goes on without pause until the last second."
  },
  {
   "name": "sahara_dunes_v2",
@@ -1139,7 +1139,7 @@
   "sound": "a silent desert night, a faint wind over sand",
   "forbid": "water, birds, rain",
   "people": false,
-  "moves": "The silver haze along the horizon streams from left to right all around, low and steady, always as high as in the picture. Ahead on the right the pale cloth tent stands on its place in the sand, always at the same distance as in the picture: in the night wind its walls and roof swell and sink in long, slow waves, and the curtain at its entrance swings out and back again and again. Ahead the pale clouds of light in the Milky Way flow slowly along its wide band like a calm river. Large soft shadows wander over the dunes ahead and on every side, glide over the long ridges and down the other side. The bands of light and shadow on the rippled sand sway slowly with them. All of this goes on without pause until the last second."
+  "moves": "Broad silver clouds roll and billow across the whole starry sky from left to right, one bank after another, and their big soft shadows glide slowly over the dunes, so that the sand grows dark and bright again. The dunes and the ripples in the sand keep their shape and lie still. The walls and the roof of the pale cloth tent ahead on the right billow and snap in the night wind. All of this goes on without pause until the last second."
  },
  {
   "name": "oasis_v2",
@@ -1152,7 +1152,7 @@
   "sound": "a crackling campfire, camels grunting softly, palm fronds in the evening wind",
   "forbid": "rain, water, traffic",
   "people": false,
-  "moves": "The orange and violet clouds sail slowly over the dunes ahead. Low ripples glide over the pool on the right, and the mirrored palms sway as wide soft shapes. The long fronds of the two tall palms beside it and of the palms on the left rise and sink again and again, while the trunks stand firm. The flames of the campfire leap and curl, keeping their height. The camels rest exactly as in the picture; only their tassels and blankets stir. All of this goes on without pause until the last second."
+  "moves": "A strong evening wind sweeps over the desert: broad veils of sand stream low over the whole ground from left to right, one after another. The fronds of the palms stream to one side, toss and swing back. Purple and orange clouds roll across the evening sky. The camp fire ahead burns low in its place, always the same size, and its orange light wavers over the resting camels and the sand. Wide ripples roll over the pools and break the mirrored sky. All of this goes on without pause until the last second."
  },
  {
   "name": "canyon_v2",
@@ -1165,7 +1165,7 @@
   "sound": "wind on a canyon rim, a distant hawk call",
   "forbid": "rain, traffic",
   "people": false,
-  "moves": "High above the canyon ahead the red and cream balloon hangs on its place in the sky, always at the same distance as in the picture: it sways with its basket from side to side in long, slow sweeps. The pink and golden clouds sail low over the plateaus from left to right and change their shape. In the strong wind the thick crowns of the green junipers on the rim sway to one side and back, on and on. Deep in the canyon ahead, on the left and on the right, the blue river flows around its bends in a smooth, steady stream. All of this goes on without pause until the last second."
+  "moves": "Huge white and golden clouds roll across the whole blue sky from left to right, one after another, and their big dark shadows sweep over the canyon walls and over the rocks in front. A strong wind drives broad veils of red dust low over the ground from left to right. The bushes toss and shake in the wind. The striped hot-air balloon ahead sways from side to side on its place in the sky, and its flame flares up. All of this goes on without pause until the last second."
  },
  {
   "name": "salt_flat_v2",
@@ -1178,7 +1178,7 @@
   "sound": "a calm evening wind over a salt flat, near silence",
   "forbid": "birds, rain, traffic",
   "people": false,
-  "moves": "Long pink, orange and violet clouds sail from left to right, ahead and behind, folding and changing their shape. Ahead on the left the turquoise and white balloon hangs on its place above the salt flat, always at the same distance as in the picture: it sways with its basket from side to side in long, slow sweeps. The great red arc of cloud ahead heaves like a huge, slow wave, and the wide fans of rose cloud on the left and right stream slowly along the horizon. Below the sun, low smooth swells glide across the far shallow water, and its wide golden reflection sways. Large, soft patches of rose light wander over the white salt pattern on all sides. All of this goes on without pause until the last second."
+  "moves": "The burning red, pink and violet clouds roll and billow across the whole evening sky from left to right, one bank after another, and their red light sweeps over the white salt plain in broad, slow waves. The plain itself lies still. The striped hot-air balloon ahead sways from side to side on its place in the sky. All of this goes on without pause until the last second."
  },
  {
   "name": "country_farm_v2",
@@ -1204,7 +1204,7 @@
   "sound": "a quiet village lane, birds, bees in the flowers, a light breeze",
   "forbid": "traffic, rain",
   "people": false,
-  "moves": "A strong warm wind rolls through the village lane. Above the end of the lane the yellow and violet balloon hangs on its place in the sky, always at the same distance as in the picture, and sways with its basket from side to side. The long violet wisteria on the left swings to one side and back in long, slow sweeps, and the pink roses sway beside it. The silver olive trees ahead and behind heave their round crowns from side to side. The lavender in the pots on both sides bows and rises in slow waves. In the fields ahead and behind, the golden grass heaves in long, broad waves. All of this goes on without pause until the last second."
+  "moves": "A strong warm wind rolls through the lane, and the lavender in the clay pots on both sides bows and rises in one slow wave after another. The hanging violet wisteria on the left swings slowly from side to side, and the pink roses sway. Above the end of the lane the striped balloon sways with its basket on its place, always at the same distance. In the olive trees the branches rise and sink again and again, while the trunks stand firm. All of this goes on without pause until the last second."
  },
  {
   "name": "mountain_village_v2",
@@ -1217,7 +1217,7 @@
   "sound": "cowbells ringing close by as cows graze, a mountain stream, a soft breeze",
   "forbid": "traffic, rain",
   "people": false,
-  "moves": "A fresh mountain wind rolls over the pasture, and the grass with its yellow and purple flowers heaves in long, broad waves that travel from left to right, ahead, on both sides and all the way up the hills behind. Ahead, high above the snowy peaks, the striped hot-air balloon hangs on its place in the blue sky, always at the same distance as in the picture, and sways slowly from side to side with its basket. The stream on the right flows down the valley in one smooth, steady band past the stones. The brown and white cows ahead keep their heads, necks and legs exactly as in the picture; only their tails swing slowly. All of this goes on without pause until the last second."
+  "moves": "The wind rolls over the green meadow: the low grass with its yellow and purple flowers bows and rises in long, broad waves that travel from left to right all around, and keeps its height and green colour. The stream on the right flows down the valley, smooth and steady. High ahead, the striped hot-air balloon hangs on its place and sways slowly from side to side with its basket. The cows ahead stand exactly as in the picture; only their tails swing. All of this goes on without pause until the last second."
  },
  {
   "name": "jurassic_jungle_v2",
@@ -1295,7 +1295,7 @@
   "sound": "a quiet gothic cathedral, deep reverberant silence, faint distant choir hum",
   "forbid": "cars, traffic, water, birds",
   "people": false,
-  "moves": "High on both sides ahead, wide, soft cloud shadows sail from left to right behind the tall stained glass windows, one after another, and the red, blue and golden panes glow bright and dim again in long, slow waves. High in the nave ahead the large bronze lantern hangs on its thick chain from the vault, always at the same distance as in the picture, and sways slowly and steadily from side to side. Large patches of the same coloured light glide slowly over the stone floor ahead and on the right. At the altar far ahead, on the left and behind, the candle flames lean over and rise again, and their warm glow wanders over the arches. All of this goes on without pause until the last second."
+  "moves": "Broad beams of coloured light stream in through all the tall stained glass windows and sweep through the whole cathedral: red, blue and golden patches of light glide over the stone pillars, the vaults, the benches and the floor, one after another, on and on. Thick pale incense smoke billows through the nave from left to right and glows in the beams. The big lantern ahead swings widely on its chain and its light swings with it. All of this goes on without pause until the last second."
  },
  {
   "name": "medieval_library_v2",
@@ -1308,7 +1308,7 @@
   "sound": "a quiet study, potions bubbling softly, a candle flame, pages turning",
   "forbid": "traffic, water",
   "people": true,
-  "moves": "The candle flames on the left and ahead stretch tall and bend, and large soft shadows wander across the vaulted ceiling and the stone arches. Ahead on the dark rug the large blue celestial globe turns slowly and steadily in its wooden stand, round and round, and its golden stars travel from left to right. On the shelves ahead, on the right and behind, the coloured potions swirl round and round in their glass bottles and glow bright and dim, shelf after shelf. White steam coils up steadily from the cauldron ahead. Soft golden light wanders over the white stars of the dark rug. Moonlit clouds sail past the arched window on the left. All of this goes on without pause until the last second."
+  "moves": "The coloured bottles on all the shelves flare up and dim in strong waves of green, violet and red light that run around the room and surge over the brick walls and the vault. The candle flames stay small and only tremble a little. The blue globe ahead spins round and round. Pale smoke billows over the dark carpet with its golden stars from left to right. The moonlight sweeps through the round window and over the brass telescope. All of this goes on without pause until the last second."
  },
  {
   "name": "ancient_temple_v2",
@@ -1334,7 +1334,7 @@
   "sound": "a calm forest pond at night, frogs, crickets, soft magical chimes",
   "forbid": "traffic, rain",
   "people": false,
-  "moves": "A broad, smooth swell travels from left to right through the water and lifts and lowers the white and pink water lilies and their pads in long rows, on both sides and behind. Ahead, the moon's reflection sways on the water as one soft silver shape. Thin pale blue mist drifts low over the far water, always one way. Wind runs through the great weeping willows all around: their long hanging branches ripple and sway like curtains, while the dark trunks stand firm. All of this goes on without pause until the last second."
+  "moves": "A strong night wind rolls over the lake: the long curtains of the willows swing far to one side and back together, wave after wave. All the white and pink water lilies and their leaves rise and sink on broad waves that roll through the whole lake from the back to the front. The bright path of the moon on the water breaks up, flows and closes again. White mist billows low over the water under the trees. All of this goes on without pause until the last second."
  },
  {
   "name": "mystic_world_v2",
@@ -1425,7 +1425,7 @@
   "sound": "a waterfall heard from the cave behind it, a deep steady rush of water with stone echo, drops falling into puddles",
   "forbid": "birds, thunder, rain",
   "people": false,
-  "moves": "Broad curtains of water pour from the edge of the rock roof, ahead on the left and behind, in steady streams, as wide as in the picture. On the left the golden and pink clouds sail over the green valley from left to right, and the leaves of the trees below flutter, while the hills stand firm. The ferns on the right sway slowly. The orange sunset light on the rock ceiling and the wet stone floor wanders in large, soft patches. All of this goes on without pause until the last second."
+  "moves": "Orange and golden evening light rolls in broad, slow waves over the rock ceiling and the wet floor of the cave from left to right, on and on. Long, smooth curtains of water run down past the rock edge like silk. The shallow water on the floor flows past in wide, shining ripples, and the mirrored evening sky stretches and breaks up in it. Outside, orange clouds roll across the sky. The ferns ahead on the right swing gently. The air inside the cave stays clear and empty. All of this goes on without pause until the last second."
  },
  {
   "name": "flower_field_v3",
@@ -1451,7 +1451,7 @@
   "sound": "a quiet river at night, water touching wooden boats, a few distant frogs",
   "forbid": "rain, birds, waves crashing",
   "people": false,
-  "moves": "The dark river flows past in broad, smooth swells, and the pink and red reflections sway and stretch on it as wide, soft shapes. Ahead the two white wooden boats rock slowly from side to side on their place, and the red lanterns floating on the right rise and sink. Thin clouds on the right sail slowly across the dark blue sky. In the cherry trees all around the pink branches rise and sink again and again, while the trunks stand firm. All of this goes on without pause until the last second."
+  "moves": "Broad clouds, lit from below, roll across the deep blue night sky from left to right, one after another. The water of the river rolls in broad ripples, and the golden and pink reflections of the lamps stretch, break up and flow together again. The branches with the pink blossoms rise and sink slowly and gently together, every blossom sharp and clear on its twig. The light of the lamps swells and sinks over the grass and the trees. The white boat rocks on the water. All of this goes on without pause until the last second."
  },
  {
   "name": "autumn_valley_v3",
@@ -1477,7 +1477,7 @@
   "sound": "a crackling log fire in a quiet cabin, soft popping embers",
   "forbid": "rain, waves, birds, dog barking",
   "people": false,
-  "moves": "Bright flames twist around the logs in the stone fireplace ahead, and their warm orange glow wanders in broad, slow patches over the log walls and the floor. Outside the big windows the dark pines sway in long, slow sweeps. On the left the rocking chair with its white blanket rocks forward and back on its place in slow, even swings. The big brown dog sleeps on its rug, head and legs exactly as in the picture; only its bushy tail swings slowly. All of this goes on without pause until the last second."
+  "moves": "The fire flickers low inside the stone fireplace ahead and stays as small as it is now, and its orange light surges over the log walls, the wooden ceiling, the floor and the big rug in strong, slow waves, and big soft shadows sweep across the room. The candle flames stay small and only tremble a little. Outside all the windows thick snow falls in big flakes, driven by the wind, and the snowy firs toss their branches. The rocking chair rocks slowly to and fro. All of this goes on without pause until the last second."
  },
  {
   "name": "rainy_window_v3",
@@ -1490,7 +1490,7 @@
   "sound": "steady rain drumming on roof windows, heard from a warm quiet room",
   "forbid": "thunder, birds, waves crashing",
   "people": false,
-  "moves": "Rain runs down both big roof windows ahead in broad, steady streams, and the blue city lights behind the glass sway as wide, soft shapes. The lamp flames above the left bookshelf and in the glass lamp on the small table stand tall and sway, and large, soft shadows wander over the whole slanted ceiling. The golden light of the lamp strings on the right and behind wanders in broad, slow patches over the wooden walls. The two grey cats in the armchair keep heads and paws exactly as in the picture; only their ears flick. All of this goes on without pause until the last second."
+  "moves": "Heavy rain beats against the two big roof windows: broad sheets of water stream down the glass, one wave after another, and the blue city lights behind them melt and flow. Lightning far away lights the clouds outside softly up. The chain of lamps along the wall swings, and the warm light surges over the wooden walls, the ceiling and the red carpet in slow waves. The candle flames stay small and only tremble a little. All of this goes on without pause until the last second."
  },
  {
   "name": "aurora_v3",
@@ -1516,7 +1516,7 @@
   "sound": "wind blowing through tall dry grass on an open hill",
   "forbid": "water, rain, thunder",
   "people": false,
-  "moves": "A steady warm wind rolls over the whole hill. The silver grass heaves in broad waves that travel from left to right, one after another, up the slopes and along the path behind, and the big silver tufts close by rock softly in the same rhythm. The orange and pink clouds sail steadily from left to right and change their shape. On the sea ahead, long smooth swells roll along the horizon, and the golden path of the sun sways and stretches with them. All of this goes on without pause until the last second."
+  "moves": "A strong evening wind rolls over the hills: the whole field of tall, pale grass bows deep and rises again in long, broad, shining waves that run from left to right all around. The orange and violet clouds roll across the whole sky, swell up and change their shape. The low sun flares over the sea, and its golden light flows over the grass. The seed heads flash in the light. All of this goes on without pause until the last second."
  },
  {
   "name": "starry_night_v3",
@@ -1542,7 +1542,7 @@
   "sound": "hot spring water bubbling, steam hissing, a distant geyser rushing",
   "forbid": "birds, thunder, waves crashing",
   "people": false,
-  "moves": "The geyser at the far side of the pool ahead stands at its full height as in the picture, and its white steam churns, rolls and streams upward in place. On the right, high above the dark forest, the striped hot-air balloon hangs on its place, always at the same distance as in the picture, and sways with its basket slowly from side to side in long, smooth swings, again and again. Broad, smooth ripples wander from left to right over the blue pools ahead and behind, and the mirrored forest sways and stretches on them as wide, soft shapes. The dark pines on both sides sway in long, slow sweeps, one wave of wind after another passing along the whole forest. All of this goes on without pause until the last second."
+  "moves": "The geyser ahead shoots up in a high white column of water and steam, sinks and shoots up again, and its thick white steam billows away over the forest to the right. Dense white steam rolls over all the blue pools and across the pale ground in broad waves. The blue water of the pools boils up and spreads in wide rings. The striped balloon sways from side to side on its place. The wooden walkway stands firm. All of this goes on without pause until the last second."
  },
  {
   "name": "fireflies_v3",
@@ -1607,7 +1607,7 @@
   "sound": "calm sea water lapping among floating kelp, soft sea otter squeaks, distant gulls",
   "forbid": "rain, thunder, engine",
   "people": false,
-  "moves": "Broad, smooth swells glide one after another through the bay ahead and on the left. The raft of sea otters ahead rides up and down on them, always on its place, with heads and bodies exactly as in the picture. The golden brown kelp around them sways with the swell in long, slow sweeps. Thin fog drifts steadily from left to right over the far water. On the right and behind the branches of the tall evergreen trees rise and sink, while the trunks stand firm. All of this goes on without pause until the last second."
+  "moves": "A long sea swell rolls through the bay: the whole water surface heaves up and sinks in broad waves, and the brown kelp ahead rises and falls with it. Under the clear green water the long kelp leaves stream far to one side and swing back together. White fog billows over the water ahead from left to right and rolls along the shore. The firs on the rocks bow their tops in the wind. All of this goes on without pause until the last second."
  },
  {
   "name": "whale_ocean_v3",
@@ -1672,7 +1672,7 @@
   "sound": "a quiet deep hum of space",
   "forbid": "birds, water, rain, wind howling, thunder",
   "people": false,
-  "moves": "The giant cloud spiral ahead turns slowly around its dark eye, and its orange and blue cloud bands stream inward in wide curves. Below, thick cloud rolls heave and billow like an ocean. On the left and on the right, the long white cloud rows flow in smooth bands towards the spiral, and behind, the broad cloud fields sail steadily along the curved horizon. The thin orange and blue glow of the horizon shines as steadily as in the picture. All of this goes on without pause until the last second."
+  "moves": "The great cyclone ahead turns like a wheel around its dark eye: its long white spiral arms stream around it, on and on, always in the same direction. The rows of white clouds over the dark blue ocean stream past in broad curves on all sides. The golden and red glow along the edge of the Earth flares up and flows along the horizon. The sky above is black and empty. All of this goes on without pause until the last second."
  },
  {
   "name": "moon_surface_v3",
@@ -1685,7 +1685,7 @@
   "sound": "a muffled low life support hum, a few soft electronic beeps",
   "forbid": "birds, water, rain, wind howling",
   "people": false,
-  "moves": "The wide white sunbeam ahead stands above the round house, and pale haze rolls slowly down through it in long, soft billows, one after another. On the right the tall white plant wheel turns on its place in one slow, steady, endless turn, always at the same distance as in the picture, and its green trays ride up on one side, over the top and down on the other. The beam sways slowly to one side and back, and its bright pool of light glides to and fro over the grey floor around the house. Large soft patches of pale light wander over the rippled cave walls on both sides and over the wide floor. The golden lamps along the walls swell and dim in slow waves. All of this goes on without pause until the last second."
+  "moves": "The great white sunbeam ahead sweeps slowly from side to side through the cave like a search light, and its white light flows in broad waves over the ribs of the grey walls and over the ground, on and on. Big black shadows glide along the walls behind it. The round green wheel ahead on the right turns steadily. All the light is white and cold, and the air stays clear and empty. All of this goes on without pause until the last second."
  },
  {
   "name": "mars_v3",
@@ -1711,7 +1711,7 @@
   "sound": "a deep soft wind rumble in giant clouds",
   "forbid": "birds, water, rain, waves crashing",
   "people": false,
-  "moves": "The whole golden sea of clouds rolls and heaves; its ridges flow from left to right like giant, smooth swells, one after another, on every side. Ahead, the great cream-coloured cloud crest churns and rolls over itself on its place. High above, the wide golden rings circle steadily along their arch, their fine bands streaming past each other. On the left and right, broad cloud folds curl slowly over one another, and below the deep amber clouds turn in large, slow whirls. All of this goes on without pause until the last second."
+  "moves": "The golden clouds of the planet roll and boil on all sides: huge towers of cloud swell up, tumble over and pour into each other like slow waves, from left to right, on and on. The bright light runs over their tops and dark shadows sweep through the valleys between them. The great rings above keep their shape and their place and glitter. The white moon ahead shines steadily. All of this goes on without pause until the last second."
  },
  {
   "name": "alien_planet_v3",
@@ -1721,7 +1721,7 @@
   "seed": 5052,
   "caption": "a desert on a far planet with two suns, a big orange one and a small blue one close to the horizon; ahead three giant natural arches of ribbed white stone like sea shells; all around waving fields of silver glass like grass, dunes of pink sand, thin rock needles; below pink sand with silver roots; above a violet to orange sky with two moons",
   "motion": "the silver grass is waving and glinting, pink sand is streaming over the crests of the dunes, long shadows are trembling",
-  "sound": "a warm desert wind, delicate glassy chiming of grass",
+  "sound": "glass wind chimes tinkling softly in a warm, steady breeze",
   "forbid": "birds, water, rain, thunder",
   "people": false,
   "moves": "A strong warm wind rolls without end over the wide plain on the left, on the right and behind. The silver grass sways in big, broad waves that travel from left to right, row after row leaning over and rising again. Ahead, around the feet of the three ribbed stone arches, the same long waves run through the silver grass. The low rose haze along the whole horizon streams slowly from left to right in wide, soft veils. All of this goes on without pause until the last second."
@@ -1763,7 +1763,7 @@
   "sound": "a very soft low hum of a station, quiet steady air stream, a clock ticking softly",
   "forbid": "birds, rain, thunder, waves crashing, music",
   "people": false,
-  "moves": "Ahead, outside the large round window, a wide sea of clouds rolls past from left to right in one endless stream, billows and folds over, and the higher clouds sail the same way. Overhead, beyond the glass dome, the blue and green veils of light stream across the stars and coil together in long, slow folds. The ferns on the gallery wave their fronds, and steam coils up from the cup between the green armchairs. All of this goes on without pause until the last second."
+  "moves": "Through the round window ahead the blue Earth rolls past, its white clouds stream steadily from right to left below the sunrise. Overhead the golden and blue star clouds of the ceiling turn and flow in one direction like a slow whirl. The golden light of the lamps surges over the bookshelves in broad waves that run around the library. The big plants on the gallery sway widely in a warm stream of air. All of this goes on without pause until the last second."
  },
  {
   "name": "cyber_city_v3",
@@ -1802,7 +1802,7 @@
   "sound": "slow water drops echoing in a deep warm cave",
   "forbid": "birds, wind howling, thunder, waves crashing",
   "people": false,
-  "moves": "The orange glow in the hollow behind the crossed crystal beams ahead sways like the light of a great, slow fire, and huge, soft shadows wander far across the red walls and the dark ceiling on every side. Ahead on the right, far back in the dark hollow, the waterfall pours down from the rock ceiling in one smooth, steady stream. Wide, soft patches of orange light wander slowly along the great crystal beams. The long pale roots hanging on the red wall on the right sway slowly. On the red wall behind on the left, a silver ribbon of water pours down in a steady stream. All of this goes on without pause until the last second."
+  "moves": "Strong waves of orange light surge through the red cave from left to right, over the walls, the ceiling and the great white crystal beams, which glow up from inside and dim again one after another. Thick warm mist billows over the field of crystals on the ground and rolls between the beams, on and on. The waterfall far ahead pours down in a white stream. Big shadows sweep over the red rocks. All of this goes on without pause until the last second."
  },
  {
   "name": "floating_islands_v3",
@@ -1828,7 +1828,7 @@
   "sound": "tent cloth flapping softly in a warm wind, a tea pot simmering",
   "forbid": "water, birds, rain, thunder",
   "people": false,
-  "moves": "The huge dark tent roof billows overhead like a sail, and broad waves roll through the striped cloth from one side to the other, swell up high and sink back, again and again. Ahead, in the sky above the far dunes, the striped balloon with its basket hangs on its place and sways in long, slow swings from side to side, always at the same distance as in the picture. Ahead, the edge of the tent around the wide opening rises and sinks in the same slow rhythm. On the left, flames leap in the fire bowl, always as high as in the picture, and throw large, soft moving shadows over the red carpet and the tent wall. All of this goes on without pause until the last second."
+  "moves": "A strong wind fills the big dark tent: its whole roof and its walls billow up and sink again like sails in broad waves. The red carpets ripple in long folds that run over the ground. Outside, broad golden clouds roll across the evening sky, and their big soft shadows glide over the dunes, which keep their shape and lie still. The fire on the left burns low in its place, always the same size, and its light wavers over the cloth. The striped balloon sways from side to side on its place. All of this goes on without pause until the last second."
  },
  {
   "name": "oasis_v3",
@@ -1854,7 +1854,7 @@
   "sound": "a wide calm river flowing past stones, a small canyon wren singing with an echo",
   "forbid": "rain, thunder, rapids, engine",
   "people": false,
-  "moves": "The green river ahead streams past in broad, smooth swells, one after another, and the golden reflection of the cliffs sways and stretches on it as a wide, soft shape. On the river behind the wooden raft the small boat with the lantern lies on its place, always at the same distance as in the picture: it rocks slowly from side to side, and its bow lifts and sinks on the swells. Low waves lap along the sandy bank and under the old wooden raft in one slow rhythm. A warm wind fills the willows on the right and behind, and their long hanging branches sway in slow, broad sweeps. The green bushes on the left bow and rise again in the same wind. All of this goes on without pause until the last second."
+  "moves": "A strong wind sweeps through the canyon: the big green willows on both sides heave their branches far to one side and toss back, wave after wave. The green river rolls past in broad, shining waves, and the mirrored golden cliffs stretch and break up in it. The raft and the boat rock widely on the waves. White clouds sail over the blue sky, and their big shadows glide over the red rocks and the beach. All of this goes on without pause until the last second."
  },
  {
   "name": "salt_flat_v3",
@@ -1864,7 +1864,7 @@
   "seed": 5074,
   "caption": "a small rocky island in the middle of an endless white salt plain; ahead tall old cactuses with long yellow spines grow between brown coral like rocks; all around more giant cactuses, low dry bushes, beyond them the flat white salt with its hexagon pattern to the horizon; below rough stones and dry yellow grass; above an intense blue sky with small white clouds and far violet volcanoes",
   "motion": "the dry grass is trembling in the wind, cloud shadows are gliding slowly over the white plain, the air is shimmering at the horizon",
-  "sound": "a light dry wind through dry grass and cactus spines",
+  "sound": "crickets chirping in dry grass, a light, dry breeze",
   "forbid": "water, birds, rain, thunder",
   "people": false,
   "moves": "A steady wind rolls across the island, the golden grass sways in long, low waves, and the grey bushes rock to one side and back. The huge white clouds on the right and behind sail low along the edge of the white plain and churn in the size of the picture. Ahead on the right, above the far cactuses, the hot air balloon hangs on its place, always at the same distance as in the picture, and sways with its basket in long sweeps. All of this goes on without pause until the last second."
@@ -1932,7 +1932,7 @@
   "sound": "warm heavy rain on swamp water and big leaves, low croaking frogs",
   "forbid": "thunder, engine, birds, roar",
   "people": false,
-  "moves": "Broad, smooth swells roll across the dark water, ahead, on both sides and behind, and the reflections of the tall trunks sway and stretch on it as wide, soft shapes. In the wet wind the branches all around rise and sink again and again and the foliage flutters without pause, while the trunks stand firm. The crocodile ahead lies on its place, head and back exactly as in the picture from the first moment to the last, and the swells lift and lower it. All of this goes on without pause until the last second."
+  "moves": "The grey water rushes between the trees in broad, rolling waves from left to right, and the mirrored trunks stretch, break up and flow together again. A strong wind heaves the feathery crowns of all the trees to one side and back together, while the trunks stand. The big round leaves of the water plants bow and flap. White mist billows between the far trees, wraps them and opens again. All of this goes on without pause until the last second."
  },
  {
   "name": "jurassic_beach_v3",
@@ -1971,7 +1971,7 @@
   "sound": "a crackling coal forge, soft air through a fire, creaking wood",
   "forbid": "rain, thunder, birds, waves crashing",
   "people": false,
-  "moves": "The orange fire burns and curls inside the forge ahead, always in the size of the picture, and grey smoke coils around the chimney under the beams without end. The iron lanterns under the dark beams swing to one side and back on their chains in long, slow arcs, ahead, on the left, on the right and behind. Large, soft patches of red firelight wander slowly across the clay walls, the hanging tools and the stone floor. All of this goes on without pause until the last second."
+  "moves": "The orange light of the two fires in the forge surges over the walls, the wooden beams and the floor of the whole smithy in strong, slow waves. The flames flicker low inside the forge and stay as small as they are now. Thick smoke billows up to the chimney and rolls under the roof. The big shadows of the anvil and the tools sweep over the walls. The hanging tools and rings on the wall swing. All of this goes on without pause until the last second."
  },
  {
   "name": "great_hall_v3",
@@ -1981,7 +1981,7 @@
   "seed": 5092,
   "caption": "the empty throne room of a royal palace in the afternoon; ahead a golden throne with red velvet stands on marble steps under a tall canopy; all around rows of white and green marble columns, high arched windows with colored glass edges, long blue and gold banners, large vases with white lilies; below a polished checkered marble floor with a long red carpet; above a high painted ceiling with golden ornaments",
   "motion": "dust is floating in the broad sunbeams, the long banners are swaying softly, colored light spots are moving slowly over the marble floor",
-  "sound": "the quiet air of a very large marble hall, soft cloth moving",
+  "sound": "a soft choir humming one long, slow chord that echoes in a very large marble hall",
   "forbid": "birds, rain, thunder, fire crackling",
   "people": false,
   "moves": "A warm wind flows through the palace hall, and the long blue and gold banners on the right billow like great sails, one after the other, swing far out and sink back. Left of the throne the blue and gold banner on the marble pillar fills in the same wind, swings out from the stone and sinks back, again and again. Large soft patches of red, green and gold light wander across the checkered marble floor and up the columns. The big bouquets of white lilies on both sides and behind sway in long, slow sweeps. All of this goes on without pause until the last second."
@@ -1997,7 +1997,7 @@
   "sound": "a quiet stone room, thin paper rustling softly, a far monastery bell",
   "forbid": "rain, thunder, birds, fire crackling",
   "people": false,
-  "moves": "On the wall right of the window the big red cloth with the golden stars billows in the draft like a slow sail, swings out from the stone and sinks back, again and again. White clouds sail behind the window panes. Large, soft patches of window light wander across the desk, over the reed mat and over the old books on the right. The loose parchment sheets on the desk lift their edges and sink back. The ginger cat sleeps curled up on its chair exactly as in the picture; only its hanging tail swings slowly from side to side. All of this goes on without pause until the last second."
+  "moves": "Broad beams of sunlight stream in through the tall window ahead and sweep slowly over the desk, the white walls and the straw-coloured floor, on and on, while the shadows of passing clouds run through the room. The pages of the open books on the desk lift, wave and turn over in the wind. The dark red cloth beside the window billows. The orange cat on the chair sleeps, and its side rises and sinks as it breathes. All of this goes on without pause until the last second."
  },
  {
   "name": "ancient_temple_v3",
@@ -2010,7 +2010,7 @@
   "sound": "a soft wind moving through a huge stone hall, fine sand trickling",
   "forbid": "water, rain, thunder, birds",
   "people": false,
-  "moves": "A steady desert wind flows out of the great hall. Ahead, on both sides of the stone path, the two big linen banners, one red and one blue, billow like slow sails on their wooden masts, swing far out and sink back, again and again. The broad patches of sunlight under the broken roof ahead wander slowly over the painted columns and the floor of the hall. Wide, soft patches of light wander over the carved reliefs on the right and over the tilted stone blocks on the left. All of this goes on without pause until the last second."
+  "moves": "A strong wind sweeps through the temple: the red and the blue cloth ahead billow out like sails, fall and billow out again. Broad white clouds roll across the sky above the ruins, and their big shadows glide over the pillars, the carved walls and the stone floor from left to right, one after another, so that sunlight and shade take turns. The statues and pillars stand firm, and the air stays clear. All of this goes on without pause until the last second."
  },
  {
   "name": "fairy_forest_v3",
@@ -2088,7 +2088,7 @@
   "sound": "a panda crunching and chewing bamboo stems, bamboo leaves rustling in a soft wind",
   "forbid": "water, rain, roaring",
   "people": false,
-  "moves": "On the right, pale rosy clouds sail across the sky, and thin white mist drifts steadily through the distant valley. A strong wind rolls through the bamboo ahead and on the left: the leafy branches rise and sink again and again and the leaves flutter without pause, while the stems stand firm. The long branches overhead sway slowly. The two pandas ahead sit on their places, heads, paws and legs exactly as in the picture; only their ears flick and their fur stirs. All of this goes on without pause until the last second."
+  "moves": "A strong wind rolls through the bamboo: all the tall green stems with their leaves bend far to one side and swing back together, wave after wave, and their leaves flutter and flash. White mist billows through the valley on the right and rolls over the hills. Broad clouds sail across the pale sky. The two pandas sit on their places; they chew, and their round ears twitch. All of this goes on without pause until the last second."
  },
  {
   "name": "lake_dawn_v4",
@@ -2101,7 +2101,7 @@
   "sound": "a light wind over open moorland, small ripples on a stony shore, a distant curlew calling",
   "forbid": "rain, waves crashing, frogs",
   "people": false,
-  "moves": "A steady dawn wind blows. Ahead on the left the wooden sailing boat lies at anchor on its place, always at the same distance as in the picture: it rocks from side to side in long, slow swings, its russet sail sways with it, and its reflection sways below it as a soft shape. The crooked pines on the island ahead sway in long, slow sweeps. Broad, low swells travel from left to right across the whole lake, and the dark reflection of the pines sways on it as a wide soft shape. Long pink clouds sail low over the far hills from right to left, and the glowing arch of cloud on the right churns slowly in its place. On the hills on both sides the heather heaves in wave after wave. All of this goes on without pause until the last second."
+  "moves": "A strong breeze sweeps over the lake: broad ripples roll over the whole water surface from left to right, one long wave after another, and the pink mirror image of the island breaks up, stretches and flows together again. Great pink and violet clouds roll across the whole sky and change their shape. The bent trees on the island toss their crowns. The boat with the dark sail rocks from side to side. All of this goes on without pause until the last second."
  },
  {
   "name": "waterfall_v4",
@@ -2114,7 +2114,7 @@
   "sound": "many small cascades splashing into pools, a wide soft rush of water",
   "forbid": "thunder, rain, waves crashing",
   "people": false,
-  "moves": "On all sides water pours over the mossy ledges in steady white streams. The clear water glides from terrace to terrace in broad, smooth currents, and low, wide swells travel across the big pool ahead. The big white clouds ahead sail slowly from left to right above the wooded hills, changing their shape. On the right the branches of the green bushes beside the boardwalk rise and sink and the leaves flutter, while the wooded hills all around stand firm. All of this goes on without pause until the last second."
+  "moves": "White water pours over the edges of all the mossy terraces in many wide falls, foams up and rushes on into the next pool. The clear green water of the big pools rolls in broad, shining waves from left to right, and nets of sunlight run over the bottom. White clouds sail across the blue sky, and their big shadows glide over the green hills. The bushes toss in the wind. The wooden walkway lies firm. All of this goes on without pause until the last second."
  },
  {
   "name": "flower_field_v4",
@@ -2124,7 +2124,7 @@
   "seed": 5009,
   "caption": "long stripes of red, yellow, pink and white tulips on flat land in spring; ahead an old wooden windmill with four lattice sails stands beside a narrow canal; all around colorful tulip rows running to the horizon, a small white drawbridge, a few poplars; below a grass path between tulips; above a wide sky with high white clouds",
   "motion": "the windmill sails are turning slowly, the tulips are nodding in waves, the canal water is glittering, high clouds are moving slowly",
-  "sound": "a wooden windmill creaking as its sails turn slowly, a soft spring breeze, small water lapping in a canal",
+  "sound": "skylarks singing over a spring meadow, a light breeze, now and then a slow wooden creak",
   "forbid": "rain, engine, thunder",
   "people": false,
   "moves": "A fresh spring wind rolls across the tulip fields, and the red, yellow and pink tulips all around bow and rise without pause as gust after gust travels over them from left to right, while the rows keep their place. Ahead, the long lattice sails of the old windmill turn steadily in great, slow circles. The canal water glides past the mill in low, smooth swells. The large white cloud high on the right sails slowly, and in the tall trees behind the branches rise and sink, while the trunks stand firm. All of this goes on without pause until the last second."
@@ -2166,7 +2166,7 @@
   "sound": "snowfall in a silent mountain village, muffled quiet, a very soft winter wind",
   "forbid": "rain, birds, fire crackling",
   "people": false,
-  "moves": "The great snowy cedars on the right and behind sway in long, slow sweeps, their heavy boughs rising and sinking, and the tall cedar beside the farmhouses ahead sways with them. In front of the houses the two red banners stand on their place, always at the same distance: the wind fills the cloth, long slow waves travel through it from the pole to the loose edge, and it swings out and back. Golden lamplight swells and dims slowly behind the yellow windows of the old farmhouses ahead, window after window, and its broad glow widens and narrows on the snow. The snowy shrubs beside the houses rock in the same wind. All of this goes on without pause until the last second."
+  "moves": "A strong evening wind sweeps over the village: broad veils of powder snow stream low over the snowy fields from left to right, one after another. The heavy snowy branches of the big firs on both sides heave up and down together, and snow slides from them. Thick smoke billows from the roofs of the wooden houses. Broad dark blue clouds roll across the deep blue evening sky, which stays blue. The warm light of the windows glows steadily, and the small red flags flap. All of this goes on without pause until the last second."
  },
  {
   "name": "rainy_window_v4",
@@ -2179,7 +2179,7 @@
   "sound": "steady summer rain on roof tiles and lotus leaves, water dripping from eaves into a courtyard",
   "forbid": "thunder, birds, waves crashing",
   "people": false,
-  "moves": "Rain water pours from the tiled wall roof beyond the lotus pond ahead in a smooth, steady curtain, and long strings of rain fall evenly from the dark curved eaves ahead. The green trees beyond the wall, ahead and behind, sway their crowns in long, slow sweeps. On the pond the lotus pads and pink flowers rise and sink on broad, smooth swells. The bright reflections of the trees and the sky sway over the wet wooden floor as wide, soft shapes, and large patches of daylight wander over the round beams overhead. All of this goes on without pause until the last second."
+  "moves": "Heavy rain pours down into the courtyard ahead: a dense curtain of water falls from the edge of the roof all around, and wide rings spread and run over the round pond between the lotus flowers. The green trees behind the walls heave and toss in the wind. The mirror images on the wet wooden floor ripple and flow in broad waves. The wooden pillars and beams of the house stand firm. All of this goes on without pause until the last second."
  },
  {
   "name": "aurora_v4",
@@ -2218,7 +2218,7 @@
   "sound": "soft slow waves on a sand beach at night",
   "forbid": "birds, rain, thunder, fire crackling",
   "people": false,
-  "moves": "A warm wind catches the black palm trees on the right, and their big fronds swing far to one side and back in long, slow sweeps. On the left and behind, broad smooth swells of deep blue light travel across the dark sea, and one low smooth wave after another glides up the sand and slides back. The blue glow travels along with every swell, from the dark horizon to the shore. The warm haze low over the horizon ahead drifts slowly to the right, always as thin as in the picture. All of this goes on without pause until the last second."
+  "moves": "The whole band of glowing blue foam along the dark beach brightens slowly and dims slowly again, like calm breathing, and its blue light swells over the wet sand; the foam line always keeps its place and its shape. The dark sea behind it heaves in long, slow, low swells. Great thin clouds roll slowly across the whole moonlit sky from left to right, and their edges shine silver. The fronds of the two black palms sway softly in a warm wind. All of this goes on without pause until the last second."
  },
  {
   "name": "hot_spring_v4",
@@ -2231,7 +2231,7 @@
   "sound": "water pouring from stone spouts into a warm pool, a soft echo in a stone hall",
   "forbid": "birds, rain, thunder",
   "people": false,
-  "moves": "Water pours in smooth streams from the stone spouts at the columns, and the whole green pool moves in broad calm swells that travel from left to right. The golden reflections of the lamps sway and stretch on the water as wide, soft shapes, and at the far end the pale light on the water sways in the same swells. Wide soft patches of golden light glide over the vaulted ceiling, around the columns and over the steps on the right. All of this goes on without pause until the last second."
+  "moves": "Thick white steam billows up from the green pool ahead, rolls between the pillars and out over the steps, wave after wave, and glows golden. The jets of water pour into the pool and its surface rolls in broad, shining rings. The golden light of the lamps surges over the arches, the vaults and the wet stone floor in slow, strong waves, and big shadows of the pillars sweep over the walls. All of this goes on without pause until the last second."
  },
  {
   "name": "fireflies_v4",
@@ -2257,7 +2257,7 @@
   "sound": "a crackling beach bonfire, gentle waves rolling onto the sand",
   "forbid": "rain, thunder, birds",
   "people": false,
-  "moves": "Ahead, the wide dark sea heaves in broad, smooth swells that travel slowly from left to right, and long, low waves glide up the sand and slide back. On the water ahead, right of the bonfire, the wooden fishing boat rocks on its place at its rope, always at the same distance as in the picture: its bow rises and sinks and its lantern sways with every swell. The bonfire leaps and sways in its ring of stones, its flames as high as in the picture, and its warm glow wanders over the sand. The torch flames on both sides stream sideways like flags. The palm trees on the left, on the right and behind swing their crowns in long, slow sweeps. All of this goes on without pause until the last second."
+  "moves": "Dark waves with bright moonlight roll in one after another, swell up and break on the shore, and white foam runs far up the sand and back. The orange light of the camp fire wavers over the beach; the flames of the fire and of the torches flicker in their places and stay as small as they are now. The palms toss their fronds. Broad thin clouds roll across the bright moon. All of this goes on without pause until the last second."
  },
  {
   "name": "cliff_coast_v4",
@@ -2309,7 +2309,7 @@
   "sound": "a wide calm ocean at night with slow swell, a distant long whale song",
   "forbid": "rain, thunder, engine, birds",
   "people": false,
-  "moves": "The whole dark ocean heaves in long, smooth swells that travel from left to right out to the horizon. Ahead, the giant tail of the whale stands high above the sea, always at the same distance; it sways on its place, slowly to the left and back again, over and over, and its broad tips bend softly. On the right the silver moon path sways and stretches as a wide soft band. Long silver clouds sail slowly along the horizon below the full moon. All of this goes on without pause until the last second."
+  "moves": "The dark sea heaves on all sides in long, high, smooth swells that roll from left to right, one after another. The bright path of the moon on the water breaks up, flows and closes again on every wave. Thin silver clouds roll across the night sky past the bright moon. Ahead the great tail of the whale stands above the water on its place, and water pours down from it. All of this goes on without pause until the last second."
  },
  {
   "name": "jellyfish_v4",
@@ -2322,7 +2322,7 @@
   "sound": "a quiet large hall with a low soft hum, faint water bubbles behind glass",
   "forbid": "birds, rain, waves crashing",
   "people": false,
-  "moves": "Broad waves of blue and violet light travel from left to right through the giant tanks ahead and behind, one after another. Behind the glass the pale jellyfish hang on their places in the water and rise and sink together in long, slow swings, their round bells and long arms whole as in the picture. The violet canopy at the top of the water heaves in broad, smooth swells. The blue glow of the tanks sways across the dark floor as wide soft shapes. All of this goes on without pause until the last second."
+  "moves": "Behind all the big glass windows hundreds of glowing white and violet jellyfish rise and sink together in one great, slow whirl, their round bells open wide and squeeze together. Strong waves of blue and violet light run through the tanks and surge out into the dark hall. Their mirror images flow and ripple over the shining black floor in broad waves. All of this goes on without pause until the last second."
  },
  {
   "name": "sunken_ship_v4",
@@ -2413,7 +2413,7 @@
   "sound": "ice creaking and groaning softly, a far rushing water fountain, deep low calls under ice",
   "forbid": "birds, thunder, engine",
   "people": false,
-  "moves": "Ahead the tall white fountain stands at its full height as in the picture: water streams up out of the crack in the ice in one thick, steady column and pours down again in long, smooth veils, and pale steam drifts from its top to the left. The wide arches of blue, green and violet aurora wave in long, slow folds across the dark red sky, ahead, on the left and behind. The smaller fountain far on the left pulses steadily. Low purple clouds sail to the right along the horizon. Under the clear ice wide, soft waves of green and blue light glide slowly past. All of this goes on without pause until the last second."
+  "moves": "The great geysers ahead shoot up in high white columns, sink and shoot up again, and their steam billows across the dark red sky. Broad curtains of red and blue light wave across the whole sky from left to right. Under the clear ice the turquoise light streams and swirls in wide waves below the feet, flares up and dims. The light runs over the blue icebergs. The big red moon shines steadily. All of this goes on without pause until the last second."
  },
  {
   "name": "milky_way_v4",
@@ -2426,7 +2426,7 @@
   "sound": "a soft steady mountain wind, cloth flags fluttering now and then",
   "forbid": "birds, water, rain, music",
   "people": false,
-  "moves": "The mountain wind lifts the lines of prayer flags on the right; they swing and ripple in colourful waves from one end to the other. On the snow bank on the left the two tall banners, red and yellow, billow in the same wind, and long, slow folds roll through the cloth from the pole to the edge. The walls of the glowing orange tents ahead billow in and out like sails, the lamplight inside sways, and its warm glow wanders over the snow. All of this goes on without pause until the last second."
+  "moves": "A strong mountain wind sweeps over the pass: broad veils of powder snow stream over the whole snowy ground from left to right, one after another, and long white banners of snow blow from the peaks. All the colourful prayer flags flap and stream out in the wind. The band of the Milky Way above glows up and dims in broad waves of light. The orange light of the tents ahead surges over the snow. All of this goes on without pause until the last second."
  },
  {
   "name": "solar_system_v4",
@@ -2452,7 +2452,7 @@
   "sound": "soft steady fans, quiet electronic beeps, a drop of water",
   "forbid": "birds, rain, wind howling, thunder",
   "people": false,
-  "moves": "A strong stream of air rolls through the hanging gardens on the left, on the right and behind, and the long vines swing to one side and back in long, slow sweeps, heaving in waves. The great blue planet in the round window ahead turns, its dark seas and pale blue lands moving steadily across it from left to right. The big glass globes below the plants sway and turn slowly on their places. Large soft patches of violet light wander over the white walls and the padded floor. All of this goes on without pause until the last second."
+  "moves": "All the hanging green plants on both sides swing widely in the stream of air, and their leaves flutter. Behind the round window ahead the blue planet turns, and its white clouds stream from right to left. Behind the roof windows the violet star clouds stream past from left to right without end. The violet and white light of the lamps surges through the room in slow, broad waves. All of this goes on without pause until the last second."
  },
  {
   "name": "cyber_city_v4",
@@ -2491,7 +2491,7 @@
   "sound": "a thin waterfall splashing into a cave pool, single drops with a soft echo",
   "forbid": "birds, thunder, wind howling",
   "people": false,
-  "moves": "The wide rainbow waterfall ahead pours down like a silk curtain, and the two thin waterfalls beside it fall in smooth, steady streams. Behind the crystals the golden pool moves in calm ripples that travel away from the falls. The big ferns on the mossy boulders bow deep and rise again, and soft patches of sunlight wander over the rock walls. Around the rim the branches of the trees rise and sink and the leaves flutter, while the trunks stand firm. All of this goes on without pause until the last second."
+  "moves": "The waterfalls ahead pour down over the rock edge in wide white curtains, and a bright rainbow shines in their mist, which billows over the pool. The clear shallow stream in front rushes past in broad, golden, glittering waves from left to right. A strong wind heaves the bright green trees above, and the ferns under the rocks toss and swing. Flashes of white light run through the big crystal ahead. All of this goes on without pause until the last second."
  },
  {
   "name": "floating_islands_v4",
@@ -2517,7 +2517,7 @@
   "sound": "a very soft morning wind over desert sand",
   "forbid": "water, birds, rain, thunder",
   "people": false,
-  "moves": "A steady morning wind blows over the desert. On the left ahead, in the steady morning wind, the cloth roof and walls of the striped tent heave and billow in long, slow waves, and the broad orange flag beside it streams out, rolling in wide folds from the pole to the edge, always at the same distance as in the picture. Low, wide veils of pale sand stream over the rippled ground from left to right, ahead, on both sides and behind. Along the foot of the distant dunes a long band of thin golden haze drifts the same way. The fennec fox ahead lies with its head and legs exactly as in the picture from the first moment to the last; its flank rises and sinks slowly, its fur waves and its huge ears flick. All of this goes on without pause until the last second."
+  "moves": "Great orange and pink clouds roll and billow across the whole evening sky from left to right, one bank after another, and their light and big soft shadows glide over the white plain and the white rocks. A strong wind blows: the red flag ahead flaps and streams out, and the cloth of the tent billows up and sinks like a sail. The fox beside the rocks sleeps curled up, and its fur waves in the wind. The ground lies still. All of this goes on without pause until the last second."
  },
  {
   "name": "oasis_v4",
@@ -2530,7 +2530,7 @@
   "sound": "a small fountain trickling in a quiet courtyard, night crickets",
   "forbid": "rain, thunder, wind howling, birds",
   "people": false,
-  "moves": "The two star fountains ahead pour into the long pool in thin, steady streams, the dark green water moves in broad, low swells, and the lantern reflections sway and stretch as wide soft shapes. On the left the flames leap in the hanging brass lanterns, which swing slowly, and large soft patches of golden light wander over the walls, the blue tiles and the carved wooden doors on the right. Behind, the fronds of the date palms sway slowly, while the trunks stand firm. All of this goes on without pause until the last second."
+  "moves": "Great pale clouds sail quickly over the whole night sky from left to right, one after another, and the stars shine between them. The water of the long green pool heaves in broad, slow swells from end to end, and the golden reflections of the lanterns stretch and shrink on it. The big palms on the left and on the right rock their long fronds up and down in the warm wind, while the trunks stand firm. The brick walls, the carved doors and the tiles are crisp and finely detailed from the first second to the last. All of this goes on without pause until the last second."
  },
  {
   "name": "canyon_v4",
@@ -2543,7 +2543,7 @@
   "sound": "a soft winter wind around rock towers, a single far raven",
   "forbid": "water, rain, thunder",
   "people": false,
-  "moves": "A steady mountain wind runs through the whole valley. Above this valley the red and cream balloon hangs on its place in the sky, always at the same distance as in the picture: the whole balloon sways slowly to the left and back together with its basket. The tall pines on the right sway in long, slow sweeps, their snowy boughs rising and sinking, and the long row of pines ahead and on the left rocks in broad waves from tree to tree. Far ahead, a wide stream of pale mist drifts steadily to the right through the valley below the distant mesa and past the red cliffs. The dry bushes on the snow bow in the wind and rise again. All of this goes on without pause until the last second."
+  "moves": "A strong winter wind sweeps through the valley: broad veils of powder snow stream over the whole snowy ground from left to right, one after another, and blow in long banners from the red rock towers. The snowy branches of the pines heave up and down together. Thick white fog billows between the far trees, rolls up to the rocks and opens again. The striped balloon ahead sways from side to side on its place. All of this goes on without pause until the last second."
  },
  {
   "name": "salt_flat_v4",
@@ -2556,7 +2556,7 @@
   "sound": "soft murmuring and honking of flamingos, shallow water rippling",
   "forbid": "rain, thunder, engine, waves crashing",
   "people": false,
-  "moves": "The white and pink clouds over the volcanoes on the left and on the right sail low along the horizon and change their shape, and the wide soft mirror image of the left cloud glides over the lake. On the right, the wind rolls in long waves through the golden grass on the white bank, and the tufts bow deep and rise again. On the same bank the two broad flags stream out in the wind and roll in wide, slow folds, always at the same distance as in the picture. Ahead, the flamingos keep the pose of the picture, and their pink reflections sway below them. All of this goes on without pause until the last second."
+  "moves": "A strong wind sweeps over the pink lake: broad ripples roll over the whole water surface from left to right, one long wave after another, and the mirrored mountains break up, stretch and flow together again. Great white clouds sail across the blue sky and their shadows glide over the red mountains. The two flags on the hill flap and stream out. The yellow grass on the hill bows and rises in waves. All of this goes on without pause until the last second."
  },
  {
   "name": "country_farm_v4",
@@ -2595,7 +2595,7 @@
   "sound": "soft water lapping against a wooden jetty, a far church bell in the mist",
   "forbid": "rain, thunder, engine, waves crashing",
   "people": false,
-  "moves": "The low white clouds sail steadily from left to right above the forested mountains ahead, and thin mist drifts along the far shore. The wooden boat beside the jetty ahead rocks slowly from side to side on its place, and its dark reflection sways under it. Small calm ripples travel over the open water ahead in one steady direction. On both sides the branches of the tall trees rise and sink again and again, while the trunks and the wooded hills stand firm. All of this goes on without pause until the last second."
+  "moves": "Thick white fog rolls over the lake and through the village from left to right: it swells up, wraps the houses and the dark firs and opens again, on and on. The dark water of the lake rolls in broad ripples, and the mirrored houses stretch and break up in it. The rowing boat at the wooden pier rocks from side to side. Smoke billows from the chimneys. The pier and the houses stand firm. All of this goes on without pause until the last second."
  },
  {
   "name": "jurassic_jungle_v4",
@@ -2660,7 +2660,7 @@
   "sound": "water dripping from roofs into puddles, a wooden sign creaking softly",
   "forbid": "thunder, birds, waves crashing, horse",
   "people": false,
-  "moves": "Huge dark blue clouds sail from left to right across the night sky above the roofs and change their shape. The big round wooden sign under the beam of the gate ahead swings on its hook from left to right and back in long, slow swings. The bare trees behind the houses ahead and on the left sway in slow, long sweeps. The flame in the lantern over the gate leans and rises, and large, soft patches of golden light wander over the wet cobblestones. The orange curtains in the shop window on the right heave slowly. Behind, low golden mist drifts steadily around the far street lamp. All of this goes on without pause until the last second."
+  "moves": "Heavy dark clouds roll across the whole night sky from left to right. Rain water rushes down the cobbled street in broad, shining waves, and the golden and blue reflections of the lamps flow and break up in it. The flames in the street lamps flare and sink, and their warm light surges over the timber houses. The hanging sign ahead swings widely in the wind. Mist billows through the lanes. The bare trees toss. All of this goes on without pause until the last second."
  },
  {
   "name": "great_hall_v4",
@@ -2673,7 +2673,7 @@
   "sound": "a big wood fire crackling in a wooden hall, winter wind outside the walls",
   "forbid": "rain, thunder, birds, waves crashing",
   "people": false,
-  "moves": "The log fire burns between the low stone walls ahead: its flames keep their size and leap and lean slowly from side to side. Grey smoke streams in long, broad ribbons along the roof overhead and coils around the curved beams. Large, soft patches of golden firelight wander along the walls, the roof beams and the floor, and the broad shadows of the dragon pillars lean slowly to and fro. The long hair of the furs on the benches behind waves in the draught. All of this goes on without pause until the last second."
+  "moves": "The orange light of the fire ahead surges over the carved wooden pillars, the beams and the whole roof in strong, slow waves. The flames flicker low in their place and stay as small as they are now. Thick smoke billows up from it, rolls under the roof and streams out through the opening above. The big shadows of the pillars sweep over the walls. The hanging shields and tools swing. All of this goes on without pause until the last second."
  },
  {
   "name": "medieval_library_v4",
@@ -2699,7 +2699,7 @@
   "sound": "water trickling into a stone basin, a quiet cedar forest, soft wooden wind chimes",
   "forbid": "rain, thunder, waves crashing",
   "people": false,
-  "moves": "Thin mist streams steadily one way between the far trunks behind the mossy stone lanterns on the right and behind the old wooden gate ahead. Behind, clear water glides down the stone steps in one smooth, steady stream. A wind goes through the cedar forest: the long green branches rise and sink again and again, while the trunks stand firm. On the left the golden glow of the lit lanterns wanders over the trunks, and the big ferns bow deep and rise again. All of this goes on without pause until the last second."
+  "moves": "Thick white mist billows between the tall cedars from left to right, rolls down over the stone stairs and opens again, on and on. Broad beams of sunlight break through the trees and sweep over the stairs and the stone lanterns. Rain water runs down over all the steps in shining waves. A strong wind heaves the dark branches of the cedars up and down together, and the ferns bow and swing back. All of this goes on without pause until the last second."
  },
  {
   "name": "fairy_forest_v4",
@@ -2712,7 +2712,7 @@
   "sound": "soft spring water bubbling up, delicate small chimes, leaves in a light breeze",
   "forbid": "rain, thunder, waves crashing",
   "people": false,
-  "moves": "The turquoise spring ahead glides past the stones in low, smooth swells, and large soft patches of sunlight wander through the clear water. In the birches all around the branches rise and sink and the leaves flutter, while the white trunks stand firm. On both sides the pink foxgloves sway slowly. Ahead the white deer stands in the shallow water, its head, neck, blossoming antlers and legs exactly as in the picture from the first moment to the last; only its ears flick. All of this goes on without pause until the last second."
+  "moves": "A strong spring wind rolls through the birch forest: the bright yellow-green crowns overhead heave to one side and swing back together, wave after wave, and sunlight flashes through them. All the pink and white flowers bow and rise in broad waves. The turquoise pool rolls in shining rings, and light flares up from its bottom. The white stag stands in the water on its place. The white trunks stand firm. All of this goes on without pause until the last second."
  },
  {
   "name": "mystic_world_v4",
@@ -2777,7 +2777,7 @@
   "sound": "giraffes crunching leaves close by, savanna morning birds and doves calling, a soft breeze in linen curtains",
   "forbid": "rain, roaring, engine, waves crashing",
   "people": false,
-  "moves": "Outside on both sides and behind, the wind rolls in long, broad waves through the dry grass, which keeps its height and colour, and the branches of the acacias rise and sink slowly. In the blue sky on the left, the red and orange balloon sways slowly on its place with its basket. The white curtains ahead swell out in long, slow waves and sink back. The giraffes keep heads, necks and legs exactly as in the picture; only the big one's ears swing slowly. All of this goes on without pause until the last second."
+  "moves": "A strong warm wind blows through the lodge: the long white curtains ahead billow out like sails, fall and billow out again. The bright patches of sunlight and the big shadows of the arches sweep across the red floor, back and forth. Outside, the acacia trees toss their crowns and the yellow grass of the savanna bows in broad, running waves. The giraffe at the table chews, and its ears flick. The balloon sways. All of this goes on without pause until the last second."
  },
  {
   "name": "baby_penguins_v1",
@@ -2790,7 +2790,7 @@
   "sound": "penguin chicks whistling and chirping, low trumpeting calls of adult penguins, a light polar wind over snow",
   "forbid": "seagulls, waves crashing, rain, dog barking",
   "people": false,
-  "moves": "The long white feather clouds sail steadily from left to right across the whole deep blue sky, ahead above the great ice cliff, on both sides and behind, and their white arcs stretch as they sail. In the sky on the right, the orange and white balloon hangs on its place, always at the same distance as in the picture, and sways slowly from side to side with its basket. The polar wind runs in long waves through the thick grey down of the four chicks. The chicks and the two tall adult penguins keep their heads, flippers and feet exactly as in the picture from the first moment to the last; only their down and feathers stir. All of this goes on without pause until the last second."
+  "moves": "A strong polar wind sweeps over the ice: broad veils of powder snow stream low over the whole white ground from left to right, one after another, past the feet of the penguins. Long white clouds roll across the dark blue sky around the bright sun. The two big penguins sway from foot to foot and the grey chicks flap their short wings, each on its place. The striped balloon sways from side to side. All of this goes on without pause until the last second."
  },
  {
   "name": "butterfly_forest_v1",
@@ -2816,7 +2816,7 @@
   "sound": "a wood stove crackling in a tent, sled dogs panting softly close by, a light wind in frosted branches",
   "forbid": "dog barking, howling, rain, birds",
   "people": false,
-  "moves": "A light wind streams through the camp, and the frosted branches of the birches ahead and of the forest on both sides and behind rise and sink softly, while the trunks stand firm in their places. In the sky ahead, the dark red and cream striped balloon sways slowly on its place with its basket. The long pink clouds glide slowly from left to right. Thin pale smoke streams from the tent top and keeps its size. The dogs ahead keep heads and legs exactly as in the picture; only their thick fur waves. All of this goes on without pause until the last second."
+  "moves": "A strong winter wind sweeps over the snow: broad veils of powder snow stream low over the whole white ground from left to right, one after another, around the sledges. Great pink clouds roll across the sky like waves. The white frosty trees all around heave their branches up and down together. The two dogs lie on the straw, and their thick fur waves in the wind. The balloon sways, and the cloth of the tent flaps. All of this goes on without pause until the last second."
  },
  {
   "name": "cat_alley_v1",
@@ -2842,7 +2842,7 @@
   "sound": "alpacas chewing hay close by, a wood fire crackling in a clay oven, a steady mountain breeze in a leafy tree",
   "forbid": "music, rain, waves crashing, engine",
   "people": false,
-  "moves": "The great crown of the bare tree with the red berries on the right sways in long, slow sweeps against the blue sky. In the sky ahead, the red, yellow and turquoise balloon hangs on its place above the roofs, always at the same distance as in the picture, and sways slowly from side to side with its basket. The white smoke above the clay oven ahead keeps its height and curls and rolls in place. The white clouds on the left drift steadily one way. The mountain wind runs through the thick wool of the three alpacas in long waves; they keep their heads, necks and legs exactly as in the picture, only their ears flick. All of this goes on without pause until the last second."
+  "moves": "A strong wind sweeps through the village: the big bare tree on the right heaves its long branches with the red fruits up and down, again and again. The green grass bows and rises in broad waves that run from left to right. White clouds sail quickly across the blue sky, and their big shadows race over the clay houses and the ground. Smoke billows from the chimney. The wool of the three alpacas waves, and they chew. All of this goes on without pause until the last second."
  },
  {
   "name": "mammoth_steppe_v1",
@@ -2855,7 +2855,7 @@
   "sound": "dry grass rustling in a steady open wind, mammoths snuffling and puffing through their trunks, wild horses snorting softly",
   "forbid": "birds, rain, waves crashing, roaring",
   "people": false,
-  "moves": "All around, the golden grass bends low over the snow and rises again in long waves from left to right. The white veil clouds sail the same way above the horizon, and the wide blue water moves in slow, smooth swells. The wind runs in long, broad waves through the brown hair of the big mammoths ahead and on the right. The mammoths and the calf keep their heads, trunks, tusks and legs exactly as in the picture; only their long hair waves. All of this goes on without pause until the last second."
+  "moves": "A strong icy wind sweeps over the steppe: broad veils of powder snow stream low over the whole white ground from left to right, one after another, and the tufts of yellow grass bow flat and rise again. Long white clouds roll across the sky around the low sun. The long shaggy brown hair of the mammoths waves and streams in the wind, and their trunks swing, while they stand on their places. All of this goes on without pause until the last second."
  },
  {
   "name": "aquarium_tunnel_v1",
@@ -2881,7 +2881,7 @@
   "sound": "a wide steady roar of waterfalls from every side, sea wind over grass, a few distant seabirds",
   "forbid": "thunder, engine, crickets",
   "people": false,
-  "moves": "All around, the turquoise ocean pours over the edge in one smooth, steady curtain that never ends, and low white mist churns in place at its foot. In the round pool ahead the great dark whale lies on its place, always at the same distance as in the picture. It keeps its head, its back and its wide tail exactly as in the picture from the first moment to the last, and the whole whale rises and sinks slowly with the swells of the pool. A steady wind rolls over the green meadow in long waves, and the branches of the dark pines beside the stone arch rise and sink slowly. All of this goes on without pause until the last second."
+  "moves": "All around the horizon the sea pours down in one great ring of thundering white waterfalls, and thick white mist billows up from it and rolls to the right. The turquoise water in the middle heaves in broad waves around the dark whale. Great orange and violet clouds roll across the whole sky and change their shape. The green meadow bows and rises in long, broad waves. The trees beside the arch toss their crowns. All of this goes on without pause until the last second."
  },
  {
   "name": "balloon_valley_v1",
@@ -2894,7 +2894,7 @@
   "sound": "deep soft whooshes of gas burners near and far, a light morning wind, larks singing over a valley",
   "forbid": "waves, rain, engine, dog barking",
   "people": false,
-  "moves": "The great cream and red balloon ahead rises very slowly a short way and sinks back in one long, calm movement that takes the whole time, its steady burner flame making the red cloth glow from inside. High on its left the striped balloon sways slowly on the spot. Far away over the valley the small balloons hang with their baskets and bob slowly in their places. White mist streams steadily between the pale rock towers, low in the valley. The wind runs in long waves through the dry grass around the cave house on the right, and the blooming almond tree sways slowly. All of this goes on without pause until the last second."
+  "moves": "Thick pink morning fog rolls through the valley from left to right, swells up around the rocks and opens again. The two big balloons glow up softly from inside like lanterns and dim, again and again, while they rise and sink a little on their places. The cloth of the white balloon ripples in broad waves. The tree with the pink blossoms bows its branches in the wind and swings back. All of this goes on without pause until the last second."
  },
  {
   "name": "sleeping_robot_v1",
@@ -2920,7 +2920,7 @@
   "sound": "mountain wind rustling through pine trees, the slow calm breathing of a large sleeping animal, cranes calling between the peaks",
   "forbid": "roaring, thunder, rain, waves",
   "people": false,
-  "moves": "All around, the sea of clouds flows steadily between the far peaks, at the height it has in the picture, and streams like a wide, slow river past the feet of the tall rock towers. The jade scaled arches of the huge dragon ahead swell and sink with deep, slow breaths, and its cream mane waves in the mountain wind. Its great head sleeps on the stone, always at the same distance, exactly as in the picture from the first moment to the last. The branches of the crooked pines on both sides rise and sink slowly in the wind. All of this goes on without pause until the last second."
+  "moves": "The sea of clouds around the rock towers rolls and boils: huge white and golden clouds swell up, tumble over each other and pour over the ridges like waves, from left to right, on and on. The pine branches overhead and the pines on both sides heave up and down in the strong wind. The long whiskers and the blue mane of the dragon ahead stream and wave, while its head rests on the path. All of this goes on without pause until the last second."
  },
  {
   "name": "lava_lake_v1",
@@ -2933,7 +2933,7 @@
   "sound": "thick lava bubbling and splashing, cooling rock crust crackling, steam hissing from the crater slopes",
   "forbid": "birds, waves, rain, explosions",
   "people": false,
-  "moves": "Thick orange lava streams in broad, slow currents around the lake, and the dark crust plates rock slowly between them. In the middle, thin orange lava runs down the sides of the round rock in a smooth, endless curtain. The two columns of pink-violet steam, one ahead and one on the right, stand at full height and coil and roll upward in place. On the right the red pools heave in slow swells, and soft orange light wanders over the crater walls ahead. All of this goes on without pause until the last second."
+  "moves": "The lava lake ahead boils: the black crust breaks open, glowing orange lava wells up in broad waves, folds over the dark plates and pulls them under, on and on, always anew. Its orange light surges over the crater walls. The two tall violet and red columns of vapour billow up into the night sky without end and spread out. Glowing yellow streams pour down the slope on the right. All of this goes on without pause until the last second."
  },
  {
   "name": "deep_sea_base_v1",
@@ -2959,7 +2959,7 @@
   "sound": "airy mountain wind in pine trees, birds calling with an echo between high rocks, a distant waterfall",
   "forbid": "waves, engine, thunder, monkey screams",
   "people": false,
-  "moves": "The great white cloud bank ahead keeps its height as in the picture and churns and rolls in place, while the low white mist at the feet of the far stone pillars streams steadily from left to right between them. High above the misty valley right of the centre the red hot-air balloon with thin golden bands hangs on its place, always at the same distance as in the picture: it sways slowly from side to side, and its small basket swings gently with it below. The green pines on the pillar tops and along the terrace wall stir in the wind: their branches rise and sink, while the pillars stand firm. All of this goes on without pause until the last second."
+  "moves": "Thick white clouds roll through the valley between the stone pillars from left to right, swell up, pour over the ridges and open again, on and on. Great white clouds sail across the blue sky, and their big shadows race over the forest and the rocks. A strong wind heaves the pine branches overhead and the pines on the pillars up and down. The puddles on the stone ripple and flash. The red balloon sways. All of this goes on without pause until the last second."
  },
  {
   "name": "stadium_lights_v1",
@@ -2972,7 +2972,7 @@
   "sound": "thousands of paper flakes rustling softly, a night wind sweeping through a wide open stadium, crickets chirping in the grass",
   "forbid": "voices, whistle, birds, rain",
   "people": false,
-  "moves": "Broad waves of warm light travel around all the dark stands, one after another. Ahead, the round white stage turns steadily and carries the golden cup slowly round and round. Behind the cup, the golden curtain of light sways in wide, slow folds, and the tall light beams lean slowly outward and close again. High above them, the glowing white airship hangs in its place in the deep blue sky, always at the same distance as in the picture: its nose rises and sinks slowly, and warm light swells and dims inside its hull. Wide, soft pools of light wander over the green pitch. All of this goes on without pause until the last second."
+  "moves": "The fountains ahead shoot up in high white jets, sink and shoot up again, all together in a strong beat. Broad white beams of light sweep from the roof over the green field and the stands, back and forth, one after another. Waves of light run around the whole stadium through the crowd. The green grass bows in long waves. The white airship in the opening of the roof rises and sinks on its place. All of this goes on without pause until the last second."
  },
  {
   "name": "sea_fireworks_v1",
@@ -2985,7 +2985,7 @@
   "sound": "soft deep booms of fireworks over the sea, long crackling trails, water lapping against a wooden pier",
   "forbid": "voices, rain, birds, engine",
   "people": false,
-  "moves": "Far away over the harbour town, fireworks in gold, pink and turquoise bloom one after another without an end, at their places in the picture. Each one opens slowly into a wide round flower and sinks in long glowing trails while the next one opens, and the tall golden fountains keep their height and pulse steadily. Their colours glow on the dark sea and stretch and sway as wide soft shapes. Low rose and golden smoke drifts steadily to the right. On the right the three sailing boats ride a long smooth swell, and their masts sway from side to side. All of this goes on without pause until the last second."
+  "moves": "One great firework after another shoots up over the bay ahead and bursts into a huge glowing ball of green, golden, violet and red light, which spreads wide, sinks and fades while the next one opens, on and on. The whole sky flashes in their colours, and thick glowing smoke billows to the right. Their colours flow and break up on the rolling dark water. The masts of the boats on the right swing. All of this goes on without pause until the last second."
  },
  {
   "name": "melon_soda_v1",
@@ -2998,7 +2998,7 @@
   "sound": "loud fine soda fizzing all around, big ice cubes clinking against glass, liquid gurgling softly",
   "forbid": "birds, thunder, music, engine",
   "people": false,
-  "moves": "The surface of the green soda rises and falls in broad, smooth swells all around, and the giant mound of vanilla ice cream on the left rocks slowly from side to side. The huge ice cube ahead bobs down and up with its red striped straw. The tall ice blocks on both sides and behind bob in turn, and the single cube low on the right turns slowly. Clear fizz rises steadily from the huge cube's top, and soft wavy light glides below. All of this goes on without pause until the last second."
+  "moves": "The surface of the green soda overhead heaves in broad, smooth swells that roll from left to right, and nets of light run over the pale ground below. The big ice cubes rise and sink on their places and turn a little to and fro. The red striped straw leans to one side and back. The great ball of ice cream floats on the waves. Bright light streams down through the green water in broad, sweeping beams. All of this goes on without pause until the last second."
  },
  {
   "name": "bubble_bath_v1",
@@ -3102,7 +3102,7 @@
   "sound": "a log fire crackling in an iron basket, a soft winter wind around wooden roofs, fir garlands rustling",
   "forbid": "rain, birds, music, engine",
   "people": false,
-  "moves": "The golden lights of the tall Christmas tree ahead glow brighter and dimmer in long, slow waves from its foot up to the star, and its wide branches with the red balls rise and sink slowly in the wind. The long fir garlands on both sides swing slowly with their lights, and their warm glow wanders over the snowy stalls. In the iron basket on the far left golden flames roll at a steady height, and their light wanders over the cobblestones. All of this goes on without pause until the last second."
+  "moves": "The golden lights of the big Christmas tree and of all the market stalls glow up and dim in strong waves that run around the whole square, and their light surges over the snow and the cobblestones. Thick smoke billows up from the roofs and the fire basket and streams away over the houses. The branches of the tree and the green garlands sway in the wind. Broad blue clouds roll across the evening sky. All of this goes on without pause until the last second."
  },
  {
   "name": "fire_rain_v1",
@@ -3180,7 +3180,7 @@
   "sound": "thick melted chocolate pouring and plopping softly, milk simmering gently in copper kettles, small metal clinks",
   "forbid": "rain, thunder, birds, engine",
   "people": false,
-  "moves": "Glossy brown chocolate flows down both tiers of the fountain ahead in thick, smooth, slow streams and sinks into the round basin, always at the same height. On both sides, ribbons of white chocolate stream from the spouts into the marble bowls, and the white chocolate in the bowls on the left turns in slow swirls. The copper pans and dried bunches under the dark beams swing in long, slow arcs. Behind the fountain the pale steam churns and curls on its place. All of this goes on without pause until the last second."
+  "moves": "Thick, glossy brown chocolate pours down over the steps of the big fountain ahead in broad, heavy waves, spreads in the basin and swirls round and round. The white cream pours in thick streams from the long spouts on the left into the bowls. Warm steam billows up and rolls under the roof. The golden sunlight from the windows sweeps over the walls and the copper pots. The hanging pots and herbs swing. All of this goes on without pause until the last second."
  },
  {
   "name": "under_ice_v1",
@@ -3245,7 +3245,7 @@
   "sound": "water lapping in an ice cave with a soft echo, penguin chicks whistling and chirping, an adult penguin calling",
   "forbid": "seagulls, thunder, rain, wind howling",
   "people": false,
-  "moves": "Broad, smooth swells roll through the turquoise water on both sides and through the golden bay ahead. On the bay beyond the chicks the red boat lies on its place, always at the same distance as in the picture, and rocks on the swells, its bow and its cabin tilting to one side and back in one long, slow sweep after another. Wide soft shapes of water light wander over the blue ice ceiling. The penguins keep their heads, flippers and feet exactly as in the picture from the first moment to the last; only their whole bodies sway slowly. All of this goes on without pause until the last second."
+  "moves": "The blue ice overhead ripples with light: broad nets of bright turquoise light run over the whole ceiling of the ice cave and its walls, from left to right, on and on. The dark blue sea outside the three openings heaves in long, broad swells, and waves roll in and break on the ice. Golden clouds roll across the sky outside. The penguins sway from foot to foot and flap their wings, each on its place. All of this goes on without pause until the last second."
  },
  {
   "name": "butterfly_forest_v2",
@@ -3388,7 +3388,7 @@
   "sound": "steam hissing where lava meets the sea, ocean waves rolling onto a beach, hot lava crackling as it cools",
   "forbid": "birds, rain, explosions, engine",
   "people": false,
-  "moves": "The turquoise sea ahead heaves in broad, smooth swells. Behind the headland the tall white steam columns stand at full height as in the picture and churn, roll and lean in the wind on their place. On the left bright orange lava pours down the dark cliff to the rocks at its foot in thick, smooth, slow streams, and thin steam drifts steadily along the foot of the cliff. The huge golden and pink clouds on the left sail slowly to the right, high above the cliff. The green ferns between the round rocks sway slowly over and back, and behind, a long cloud sails past the volcano top. All of this goes on without pause until the last second."
+  "moves": "Big turquoise waves roll into the bay, break into white foam on the black stones and slide back, one after another. On the left the glowing orange lava pours over the cliff into the sea, and huge white clouds of steam billow up from there, roll and tower across the pink sky. The clouds on the left glow and roll on. The green ferns between the rocks toss in the strong wind. All of this goes on without pause until the last second."
  },
  {
   "name": "deep_sea_base_v2",
@@ -3414,7 +3414,7 @@
   "sound": "a clear stream running over pebbles, a small waterfall splashing, leaves rustling in a light breeze",
   "forbid": "waves crashing, thunder, engine, crickets",
   "people": false,
-  "moves": "The emerald stream glides in one smooth, steady current past the pavilion and under the stone bridge on the left, and the golden reflections of the pillars sway and stretch on it as wide soft shapes. A steady wind moves through the valley: the pines on the giant pillars and the golden trees at their feet sway in long, slow sweeps. White clouds sail low behind the pillars from left to right. On the right the long fronds of the huge fern sway slowly over and back, and behind, the white waterfall pours down. All of this goes on without pause until the last second."
+  "moves": "The emerald stream glides in one smooth, steady current past the pavilion and under the bridge on the left, and the dark reflections of the pillars sway and stretch as wide, soft shapes. Behind, the white waterfall pours down. White clouds sail low behind the pillars from left to right. On the right the fronds of the huge fern sway slowly over and back. In the pines and golden trees the branches rise and sink again and again, while the trunks stand firm. All of this goes on without pause until the last second."
  },
  {
   "name": "stadium_lights_v2",
@@ -3466,7 +3466,7 @@
   "sound": "a small fountain splashing into warm bath water, soft foam crackling, large candle flames fluttering",
   "forbid": "birds, wind, thunder, waves crashing",
   "people": false,
-  "moves": "The great hills of violet foam all around heave in broad, slow swells, one after another rising and sinking again. In the copper tub the round blue whale floats on its place, always at the same distance as in the picture, and its whole body rocks in long, slow swings. Beyond the tub the dark sea rolls in broad, smooth swells. The candle flames on the rim stretch tall, lean far over and rise again. Thin silver clouds sail past below the huge moon, and the lavender bows and rises. All of this goes on without pause until the last second."
+  "moves": "The violet foam all around swells up and sinks like a slow sea, one broad wave after another rolling from left to right. The foam in the big bronze tub ahead heaves, and the blue toy whale rocks on it. The candle flames stay small and only tremble a little. Pale mist billows past the bright moon, and its silver light flows over the foam. The sprigs of lavender bow and swing back. The violet water in front ripples and flashes. All of this goes on without pause until the last second."
  },
  {
   "name": "birthday_cake_v2",
@@ -3518,7 +3518,7 @@
   "sound": "belugas chirping and puffing at the surface, calm water lapping against ice, a light arctic breeze",
   "forbid": "rain, thunder, engine, seagulls",
   "people": false,
-  "moves": "Low, smooth swells travel through the dark water and out into the pink channel, one after another without end. The three belugas ahead ride the swells on their places, always at the same distance as in the picture, their whole bodies rising and sinking slowly, their heads exactly as in the picture. The long rose clouds on the left, wide as a great fan, sail along the horizon, and the thin violet clouds on the right sail the same way. In the lanterns left, right and behind, tall candle flames leap and lean, and their golden glow wanders over the snow. All of this goes on without pause until the last second."
+  "moves": "Great pink clouds roll across the whole evening sky from left to right like broad waves. The dark water of the pool ahead heaves in long, smooth swells, and the golden and pink reflections stretch and break up in it. The three white seals rise and sink with the waves on their places. Broad veils of powder snow stream over the snowy ground. The golden light in the ice houses and lanterns swells and sinks. All of this goes on without pause until the last second."
  },
  {
   "name": "season_doors_v2",
@@ -3531,7 +3531,7 @@
   "sound": "a low garden fountain splashing, leaves rustling in a mild wind, songbirds singing in the gardens",
   "forbid": "rain, thunder, engine, waves crashing",
   "people": false,
-  "moves": "A warm wind swells the long white curtains all around the hall like sails; they swing far to one side and sink back in slow waves. On the left, fountain water rises and pours over the stone bowls; behind, the violet wisteria swings. The branches of the red maple ahead and the tall evergreens on the right rise and sink, while the trunks stand firm. White clouds sail one way past the opening above, and soft patches of sunlight wander over the floor. All of this goes on without pause until the last second."
+  "moves": "A strong mild wind blows through the white hall: all the long white curtains billow out like big sails, fall and billow out again, wave after wave. The broad patches of sunlight sweep over the white marble floor. In the garden openings the red autumn tree tosses its crown, the fountain leaps up and falls, and the violet blossoms swing. White clouds sail across the blue sky above. All of this goes on without pause until the last second."
  },
  {
   "name": "balloon_houses_v2",
@@ -3557,7 +3557,7 @@
   "sound": "reindeer chewing hay and snorting softly, small harness bells jingling, a light breeze in fir trees",
   "forbid": "rain, water, thunder, engine",
   "people": false,
-  "moves": "A steady wind goes through the yard: the fir trees sway slowly, golden ribbons wave on them and their red baubles swing. The big red and white striped balloon ahead hangs on its place, always at the same distance as in the picture, and sways with its basket in long, slow sweeps. White smoke streams from the cottage chimneys and leans far to the left, and long white clouds sail low over the snowy hills. The three reindeer rest in the snow, heads, antlers and legs exactly as in the picture from the first moment to the last; only their ears flick and their coats stir. All of this goes on without pause until the last second."
+  "moves": "Great white clouds sail quickly over the whole blue sky from left to right, one after another, and their wide soft shadows glide over the snowy field and the houses. The striped balloon drifts slowly to the right and rises. The three resting reindeer turn their heads from side to side, and their ears flick. White smoke rises steadily from the chimneys of the houses and leans to the right. The firs, the red stable and the snow are crisp and finely detailed from the first second to the last. All of this goes on without pause until the last second."
  },
  {
   "name": "fire_rain_v2",
@@ -3635,7 +3635,7 @@
   "sound": "thick chocolate pouring steadily, a low wood fire crackling, tropical birds and insects in the rainforest",
   "forbid": "rain, thunder, waves crashing, engine",
   "people": false,
-  "moves": "A thick, glossy ribbon of chocolate pours steadily from the clay spout into the pan ahead and turns in slow swirls, and thin blue smoke rises steadily behind it. A wind rolls through the grove: the banana leaves ahead swing up and down, and in the cacao trees on the left the leaves flutter, while the trunks stand firm. The hanging baskets on the right sway slowly, and pale clouds sail past the far mountain. Soft patches of sunlight wander over the floor. All of this goes on without pause until the last second."
+  "moves": "Thick, glossy brown chocolate pours from the stone spout into the big pan ahead in a broad, heavy stream, and swirls round and round in the pan in wide waves. The cocoa trees and banana leaves all around heave and toss in the strong wind, and patches of sunlight race over the orange ground. The hanging baskets with the beans swing widely. The straw of the roof waves. Steam billows up from the pan. All of this goes on without pause until the last second."
  },
  {
   "name": "under_ice_v2",

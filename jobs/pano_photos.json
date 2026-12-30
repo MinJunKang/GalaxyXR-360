@@ -105,7 +105,7 @@
   "seed": 5009,
   "caption": "long stripes of red, yellow, pink and white tulips on flat land in spring; ahead an old wooden windmill with four lattice sails stands beside a narrow canal; all around colorful tulip rows running to the horizon, a small white drawbridge, a few poplars; below a grass path between tulips; above a wide sky with high white clouds",
   "motion": "the windmill sails are turning slowly, the tulips are nodding in waves, the canal water is glittering, high clouds are moving slowly",
-  "sound": "a wooden windmill creaking as its sails turn slowly, a soft spring breeze, small water lapping in a canal",
+  "sound": "skylarks singing over a spring meadow, a light breeze, now and then a slow wooden creak",
   "forbid": "rain, engine, thunder",
   "people": false
  },
@@ -578,7 +578,7 @@
   "seed": 5052,
   "caption": "a desert on a far planet with two suns, a big orange one and a small blue one close to the horizon; ahead three giant natural arches of ribbed white stone like sea shells; all around waving fields of silver glass like grass, dunes of pink sand, thin rock needles; below pink sand with silver roots; above a violet to orange sky with two moons",
   "motion": "the silver grass is waving and glinting, pink sand is streaming over the crests of the dunes, long shadows are trembling",
-  "sound": "a warm desert wind, delicate glassy chiming of grass",
+  "sound": "glass wind chimes tinkling softly in a warm, steady breeze",
   "forbid": "birds, water, rain, thunder",
   "people": false
  },
@@ -820,7 +820,7 @@
   "seed": 5074,
   "caption": "a small rocky island in the middle of an endless white salt plain; ahead tall old cactuses with long yellow spines grow between brown coral like rocks; all around more giant cactuses, low dry bushes, beyond them the flat white salt with its hexagon pattern to the horizon; below rough stones and dry yellow grass; above an intense blue sky with small white clouds and far violet volcanoes",
   "motion": "the dry grass is trembling in the wind, cloud shadows are gliding slowly over the white plain, the air is shimmering at the horizon",
-  "sound": "a light dry wind through dry grass and cactus spines",
+  "sound": "crickets chirping in dry grass, a light, dry breeze",
   "forbid": "water, birds, rain, thunder",
   "people": false
  },
@@ -1018,7 +1018,7 @@
   "seed": 5092,
   "caption": "the empty throne room of a royal palace in the afternoon; ahead a golden throne with red velvet stands on marble steps under a tall canopy; all around rows of white and green marble columns, high arched windows with colored glass edges, long blue and gold banners, large vases with white lilies; below a polished checkered marble floor with a long red carpet; above a high painted ceiling with golden ornaments",
   "motion": "dust is floating in the broad sunbeams, the long banners are swaying softly, colored light spots are moving slowly over the marble floor",
-  "sound": "the quiet air of a very large marble hall, soft cloth moving",
+  "sound": "a soft choir humming one long, slow chord that echoes in a very large marble hall",
   "forbid": "birds, rain, thunder, fire crackling",
   "people": false
  },

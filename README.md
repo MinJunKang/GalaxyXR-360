@@ -3,7 +3,7 @@
 Galaxy XR(Android XR)에서 보는 **360° 영상·사진 콘텐츠 생성 파이프라인**과 재생 앱 **Calm 360**.
 88개 테마(힐링·바다·우주·SF·사막·시골·쥐라기·중세·판타지·도시·동물·축제·장난감과 음식 나라)로 소리가 있는 8K 360° mp4를 만듭니다. 작업 목록은 파노라마 영상 282편, 파노라마 사진 106편입니다.
 
-> 상태: 새 파이프라인(아래 첫 부분)으로 만들고 있습니다. 처음 파이프라인은 비교용으로 남겨 두었습니다. 처음 파이프라인의 영상 단계(A14B → CubeComposer → SeedVR2 8K)는 샘플만 확인했습니다.
+> 상태: 새 파이프라인(아래 첫 부분)으로 388편을 모두 만들었습니다 (2026-12-30). 처음 파이프라인은 비교용으로 남겨 두었습니다. 처음 파이프라인의 영상 단계(A14B → CubeComposer → SeedVR2 8K)는 샘플만 확인했습니다.
 
 ## 파이프라인
 
@@ -26,7 +26,8 @@ Galaxy XR(Android XR)에서 보는 **360° 영상·사진 콘텐츠 생성 파�
 | 타입 1 8K | Kandinsky ImageSR 2.0 | SeedVR2 ×4 | `scripts/pano_photo8k.py` |
 | 타입 1 소리 | LTX-2.3 (60초 고리), CLAP으로 가장 맞는 것 선택 | HunyuanVideo-Foley | `scripts/sound_ltx.py`, `scripts/photo8k_sound.py` |
 | 타입 2 영상 + 소리 | MiniMax-H3 33B + Turbo LoRA (8스텝), 360° 이미지 한 장이 첫 프레임이자 마지막 프레임, 가로와 시간 모두 고리. 몇 프레임 사이에 밝기가 뛰면 고르게 하고, 장면이 바뀌거나 거의 안 움직이거나 깜박이면 다른 시드로 다시 | Wan2.2 + CubeComposer + RIFE + Foley | `scripts/pano_video_h3.py` |
-| 타입 2 8K | 몇 프레임(최대 8)만 나타나는 크고 흐린 얼룩을 지우고 밝기 변화를 고르게 함. 끝과 처음이 만나는 곳은 튀지 않게 잇고, 그 앞뒤에서 멈춰 있던 움직임은 보통 속도로 줄이고, 소리도 이어지게 함. 그다음 FlashVSR+ (turbo), 세로 띠 4개, CLAP 소리 검사, 인코딩 | SeedVR2 | `scripts/pano_upscale.py`, `scripts/post_video.py` |
+| 타입 2 고르기와 수리 | 자동 검사는 돛, 군중, 눈처럼 빠르게 움직이는 좋은 영상도 많이 떨어뜨리므로 마지막은 눈으로 고름. 예전 시도가 더 나으면 되살리고, 작은 결함(깜박이는 창, 튀는 물결, 날아가는 얼룩)은 다시 만들지 않고 그 자리만 고침 | (새 단계) | `scripts/look_clip.py`, `scripts/restore_take.py`, `scripts/repair_clip.py` |
+| 타입 2 8K | 몇 프레임(최대 8)만 나타나는 크고 흐린 얼룩을 지우고(또렷하게 움직이는 작은 물체는 남김, `--spot-policy tracked`) 밝기 변화를 고르게 함. 끝과 처음이 만나는 곳은 튀지 않게 잇고, 그 앞뒤에서 멈춰 있던 움직임은 보통 속도로 줄이고, 소리도 이어지게 함. 그다음 FlashVSR+ (turbo), 세로 띠 4개, CLAP 소리 검사, 인코딩 | SeedVR2 | `scripts/pano_upscale.py`, `scripts/post_video.py` |
 | 타입 2 소리 교체 | H3의 소리가 장면과 맞지 않는 영상(CLAP 0.25 미만)만 LTX-2.3으로 다시 만들어 더 맞는 쪽을 씀 | (새 단계) | `scripts/resound.py` |
 
 #### 설치 (한 번)
@@ -66,8 +67,14 @@ env_flux3/bin/python scripts/resound.py                                      # �
 
 - `out/drive_photos/`에는 이미 만들어 둔 `<테마>_p1.png`, `_p2.png`를 넣습니다 (8192×4096, 2048×1024 모두 됨). 처음부터 만들려면 `flux3_gen.py generate`로 `jobs/photo_src_captions.json`, `_r2_`, `_r3_`를 `out/photo_src`, `out/photo_src_r2`, `out/photo_src_r3`에 만들고, `photo360_flux2.py jobs/photo360_jobs.json out/photo360`이 장면마다 만든 두 장(`__s0`, `__s1`) 중 하나를 골라 넣습니다. 우리가 어느 장을 골랐는지는 기록이 없어 _v1, _v2는 똑같은 사진에서 시작하지 않을 수 있습니다.
 - 타입 2는 GPU 한 장에서 H3(93 GB)와 8K 업샘플링(40 GB)이 동시에 돌아 140 GB급 GPU(H200)가 필요하고, 한 편에 약 18분, 시드를 바꿔 다시 만드는 장면은 30분에서 1시간 남짓 걸립니다. GPU가 여러 장이면 같은 목록을 나눠 만듭니다(`scripts/take_job.py`).
-- 시드를 바꿔 가며 세 번 만들어도 검사를 통과하지 못한 장면은 mp4가 나오지 않고, `logs/videos_gpu*.txt`(가장 늦게 끝난 GPU의 기록) 끝에 `REFUSED <이름>`으로 남습니다. `out/pano_h3/<이름>.mkv`를 보고 괜찮으면 그 옆 json의 `"ok"`를 `true`로 바꾸고, 아니면 json을 지우고 `pano_video_h3.py --only <이름> --seed_add 6000`으로 다시 만든 뒤 `run_videos.sh`를 한 번 더 돌립니다.
-- 난수 시드는 작업 목록에 들어 있습니다. 라이브러리 버전이나 GPU가 다르면 결과가 조금 다를 수 있습니다.
+- 시드를 바꿔 가며 세 번 만들어도 검사를 통과하지 못한 장면은 mp4가 나오지 않고, `logs/videos_gpu*.txt`(가장 늦게 끝난 GPU의 기록) 끝에 `REFUSED <이름>`으로 남습니다. 이때는 눈으로 고릅니다. 올린 282편 가운데 자동 검사를 통과한 것은 189편이고, 나머지 93편은 이렇게 골랐습니다.
+  1. `scripts/look_clip.py strip 그림.jpg <이름> out/pano_h3/tries/<이름>_*.mp4`로 지금 필름과 예전 시도를 나란히 봅니다 (`jump`, `sharp`는 수치, `worst`는 가장 튀는 자리).
+  2. 지금 필름이 괜찮으면 `out/pano_h3/<이름>.json`의 `"ok"`를 `true`로 바꾸고, 예전 시도가 더 나으면 `scripts/restore_take.py <이름>:<시드>`로 되살립니다.
+  3. 한 자리만 나쁘면 `scripts/repair_clip.py`로 그 자리만 고칩니다. 둘 다 아니면 json을 지우고 `pano_video_h3.py --only <이름> --seed_add 6000`으로 다시 만듭니다.
+  4. `run_videos.sh`를 한 번 더 돌립니다. 이미 8K로 나온 것은 `out/mp4/video/<이름>.*`를 먼저 치웁니다.
+- 움직임 설명은 화면의 큰 면 하나가 크게 움직이는 문장으로 시작하는 것이 가장 잘 됩니다 (예: "Great clouds sail quickly over the whole sky…").
+- `jobs/film_takes.json`에 올린 282편의 실제 시드, `push`, 작업 목록과 다른 움직임·소리 설명, 소리 교체 여부, 수리 내용이 있습니다. 수리한 20편은 `scripts/repair_clip.py recorded <이름>`이 같은 수리를 차례로 다시 합니다. 일찍 만든 94편(`"text": "before_v3"`)은 지금과 조금 다른 프롬프트로 만들었습니다.
+- 난수 시드는 작업 목록에 들어 있고, 다시 만든 장면의 시드는 `jobs/film_takes.json`에 있습니다. 라이브러리 버전이나 GPU가 다르면 결과가 조금 다를 수 있습니다.
 - `scripts/pano_video_ltx.py`는 LTX-2.3만으로 타입 2를 만드는 다른 방법입니다. 움직임이 H3보다 작아서 쓰지 않지만, 소리 생성과 H3 스크립트가 이 파일의 함수를 씁니다.
 - 헤드셋에 넣을 폴더: `env_flux3/bin/python scripts/build_content.py` → `deliver/content/`
 
@@ -99,8 +106,10 @@ env_flux3/bin/python scripts/resound.py                                      # �
 
 ```
 content/   새 장면 (new_scenes.py, extra_scenes.py), 사진별 움직임 (moves.py, photo_motions.py), 처음 테마·프롬프트 (themes*.py), 검수 반영본 (video_r*.py, photo_r*.py), 소리 설명 (sounds.py, photo_sounds.py)
-jobs/      생성 작업 목록 (pano_photos.json, pano_videos.json, 처음 것은 videos_v2.json, photo360_jobs.json)과 검수로 확정된 선택 (*_selection.json, *_captions.json)
+jobs/      생성 작업 목록 (pano_photos.json, pano_videos.json, 처음 것은 videos_v2.json, photo360_jobs.json)과 검수로 확정된 선택 (*_selection.json, *_captions.json), 올린 영상의 시드와 수리 기록 (film_takes.json)
 scripts/   파이프라인 스크립트
+tests/     얼룩 제거와 프롬프트 규칙 시험: CUDA_VISIBLE_DEVICES='' OMP_NUM_THREADS=4 env_flashvsr/bin/python -m unittest discover -s tests -p test_video_detail_policy.py
+docs/      작은 움직임과 흐림을 조사한 기록 (2026-12-26)
 setup/     환경 설치·모델 다운로드 스크립트 (경로는 개발 서버 기준)
 app/       Galaxy XR 재생 앱 Calm 360 (Kotlin, Jetpack XR SceneCore 1.0.0, Media3)
 ```
