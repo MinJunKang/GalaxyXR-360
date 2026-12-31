@@ -162,14 +162,14 @@ def blurred(v):
     e = torch.cat(e); q = (e < .6 * e.median()).cpu().numpy(); return int(q.sum()), bool(q[0] or q[-1]), bool(q[64:-64].any() or q.sum() > 76)      # how many, at the loop point, too many to cut
 
 
-def stays(v, im):
+def stays(v, im, glides=.01):
     """Does the clip stay in the scene of the panorama?  Worst frame: likeness (whole picture or lower half, because a sky may change), shift of the colour (the light may change); the change over the loop point, also as a multiple of a usual step; whether the viewer glides; how much moves; and how much flickers."""
     s = lambda x: torch.nn.functional.avg_pool2d(x.float().permute(0, 3, 1, 2), 6).permute(0, 2, 3, 1); x = torch.cat([s(torch.from_numpy(v[k:k + 32]).cuda()) for k in range(0, len(v), 32)]); y = s(torch.from_numpy(np.array(im))[None].cuda()); h = x.shape[1] // 2
     m, c = y.mean((1, 2)), x.mean((1, 2)); c = c - (c * m).sum(1, keepdim=True) / (m * m).sum() * m; g = (x[-1] - x[0]).mean(-1); like_ = max(like(x, y).min().item(), like(x[:, h:], y[:, h:]).min().item()); hue = c.abs().max().item(); far, most = moved(v); loop = (g - g.mean()).abs().mean().item(); go = glide(v); flick = flicker(v)
     s = v[:, ::8, ::8].astype(np.float32); s = np.abs(np.roll(s, -1, 0) - s).mean((1, 2, 3)); join = float(s[-1] / s.mean()); stir_ = stir(v); calm = far < .05 and (far < .03 or stir_ < .9) and most < .18 or far < .05 and stir_ < .7 and v[0].mean() > 50 or far < .058 and most < .35
     blur, edge, bad = blurred(v)
-    sound = loop < 12 and (join < 2.2 or edge) and not bad and go < .01 and not calm; ok = bool(sound and like_ > .85 and hue < 25 and flick < 35)
-    return dict(like=round(like_, 2), hue=round(hue, 1), loop=round(loop, 1), join=round(join, 2), glide=round(go, 3), moved=round(far, 3), most=round(most, 2), flick=round(flick, 1), stir=round(stir_, 2), blur=blur, calm=bool(calm), look=bool(sound and not ok and like_ > .45 and hue < 30), ok=ok)       # look: only light, colour or flicker speak against it. Most of these are fine (dust in a light beam, sunset clouds, blinking lights): judge by eye
+    sound = loop < 12 and (join < 2.2 or edge) and not bad and go < glides and not calm; ok = bool(sound and like_ > .85 and hue < 25 and flick < 35)
+    return dict(like=round(like_, 2), hue=round(hue, 1), loop=round(loop, 1), join=round(join, 2), glide=round(go, 3), moved=round(far, 3), most=round(most, 2), flick=round(flick, 1), stir=round(stir_, 2), blur=blur, calm=bool(calm), look=bool(sound and not ok and like_ > .45 and hue < 45), ok=ok)       # look: only light, colour or flicker speak against it. Most of these are fine (dust in a light beam, sunset clouds, blinking lights): judge by eye
 
 
 def ahead(x, clean, K=3, floor=.3):
@@ -260,7 +260,7 @@ class Ring:
         return z.view(L, h // 2, w // 2, 24, 2, 2).permute(3, 0, 1, 4, 2, 5).reshape(1, 24, L, h, w), a
 
 
-def make(ring, pic, text, im, groups, seed, tries=None, push=PUSH[2]):
+def make(ring, pic, text, im, groups, seed, tries=None, push=PUSH[2], glides=.01):
     """The first seed whose clip stays in the scene, else the best of what was made: frames, sound latents, notes."""
     still, first, way, kept, gone, clips = pic.encode(im), {}, {}, {}, set(), []
 
@@ -268,8 +268,8 @@ def make(ring, pic, text, im, groups, seed, tries=None, push=PUSH[2]):
         z, snd = ring.run(text, still, groups, torch.Generator('cuda').manual_seed(s), way.setdefault(s, []), least, limits, kept.pop(s, None), push); first[s] = way[s][0]['like']
         if z is None: kept[s] = snd
         if z is None and len(way[s]) > 1: gone.add(s); print('GIVEN UP', s, way[s], flush=True)
-        if z is not None: v = steady(pic.decode(z)); clips.append((v, snd, dict(seed=s, push=push, **stays(v, im)))); print('CLIP', first[s], clips[-1][2], flush=True)
-        if z is not None and tries and not clips[-1][2]['ok']: subprocess.run(f'ffmpeg -y -v error -f rawvideo -pix_fmt rgb24 -s {v.shape[2]}x{v.shape[1]} -r {FPS} -i - -c:v libx264 -preset veryfast -crf 18 -pix_fmt yuv420p {tries}_{s}.mp4'.split(), input=v.data, check=True)   # to see why it was refused
+        if z is not None: v = steady(pic.decode(z)); clips.append((v, snd, dict(seed=s, push=push, **stays(v, im, glides)))); print('CLIP', first[s], clips[-1][2], flush=True)
+        if z is not None and tries and not clips[-1][2]['ok']: subprocess.run(f'ffmpeg -y -v error -f rawvideo -pix_fmt rgb24 -s {v.shape[2]}x{v.shape[1]} -r {FPS} -i - -c:v libx264 -preset veryfast -crf 8 -pix_fmt yuv420p {tries}_{s}.mp4'.split(), input=v.data, check=True)   # to see why it was refused
     for least in LEAST:
         for s in sorted((seed + 1000 * k for k in range(SEEDS)), key=lambda s: -sum(first.get(s, (0, 0)))):
             if s in first and (s in gone or any(c[2]['seed'] == s for c in clips) or first[s][0] < least[0] or first[s][1] < least[1]): continue
@@ -285,8 +285,9 @@ def main():
     ap.add_argument('--only', default='', help='comma separated job names'); ap.add_argument('--shard', default='0/1', help='i/n: every n-th job from i first, then the rest')
     ap.add_argument('--size', default='1536x768'); ap.add_argument('--groups', type=int, default=18, help='length in groups of 17 frames, a multiple of 3 and at least 12 (12 = 8.5 s, 18 = 12.75 s)')
     ap.add_argument('--seed_add', type=int, default=0)
+    ap.add_argument('--fresh_list', action='store_true', help='stop after a film if the jobs file has changed meanwhile (a loop around this script then reads it again)')
     ap.add_argument('--preserve-small-motion', action=argparse.BooleanOptionalAction, default=True, help='experimental: request small-object continuity in generation (default: on; disable with --no-preserve-small-motion)')
-    a = ap.parse_args()
+    a = ap.parse_args(); listed = (ROOT / a.jobs).stat().st_mtime
     out = ROOT / a.out; out.mkdir(parents=True, exist_ok=True); i, n = map(int, a.shard.split('/')); only = set(filter(None, a.only.split(','))); w, h = map(int, a.size.split('x'))
     jobs = [j for j in json.loads((ROOT / a.jobs).read_text()) if not only or j['name'] in only]
     if miss := only - {j['name'] for j in jobs}: raise SystemExit(f'not in {a.jobs}: {sorted(miss)}')
@@ -317,10 +318,11 @@ def main():
     print('FAST' if FA3 else 'SLOW: no FlashAttention 3', flush=True)
     ring, pic = Ring(p), Pictures(p)
     for j in jobs:
+        if a.fresh_list and (ROOT / a.jobs).stat().st_mtime != listed: return print('NEW LIST', flush=True)
         if not take(out, j['name']): continue
         clock = [time.time()]; lap = lambda: (torch.cuda.synchronize(), clock.append(time.time())); text = torch.load(text_of(j)) | torch.load(text_of(j, 'still')); torch.cuda.reset_peak_memory_stats()
         seed = max([j['seed'] + a.seed_add] + [int(f.stem.rsplit('_', 1)[1]) + 1000 for f in tries.glob(j['name'] + '_*.mp4')])      # a scene that is filmed again gets new seeds
-        v, snd, note = make(ring, pic, text, open_pano(j), a.groups, seed, tries / j['name'], j.get('push', PUSH[2])); lap(); wav = decode_sound(p, snd); lap(); f = out / j['name']; L = len(v)
+        v, snd, note = make(ring, pic, text, open_pano(j), a.groups, seed, tries / j['name'], j.get('push', PUSH[2]), j.get('glide', .01)); lap(); wav = decode_sound(p, snd); lap(); f = out / j['name']; L = len(v)
         subprocess.run(f'ffmpeg -y -v error -f f32le -ar 48000 -ac 2 -i - -c:a pcm_f32le {f}.wav'.split(), input=wav.astype(np.float32).tobytes(), check=True)
         subprocess.run(f'ffmpeg -y -v error -f rawvideo -pix_fmt rgb24 -s {w}x{h} -r {FPS} -i - -c:v ffv1 -level 3 -g 1 -slices 16 -pix_fmt bgr0 {f}.mkv'.split(), input=v.data, check=True); lap()
         g = v[:, ::2, ::2].astype(np.float32); step = np.abs(np.roll(g, -1, 0) - g).mean((1, 2, 3)); lum = v[:, ::8, ::8].astype(float).mean((1, 2, 3))

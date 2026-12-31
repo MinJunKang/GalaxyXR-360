@@ -1291,5 +1291,230 @@
   "id": "jeju_wind_night",
   "category": "ocean",
   "ko": "제주 푸른 풍력발전기 밤바다"
+ },
+ {
+  "id": "sea_turtle",
+  "category": "underwater",
+  "ko": "바다거북의 바다"
+ },
+ {
+  "id": "dolphin_pod",
+  "category": "underwater",
+  "ko": "돌고래 무리"
+ },
+ {
+  "id": "fish_vortex",
+  "category": "underwater",
+  "ko": "물고기 떼 소용돌이"
+ },
+ {
+  "id": "reef_fish",
+  "category": "underwater",
+  "ko": "산호초 물고기들"
+ },
+ {
+  "id": "clownfish_garden",
+  "category": "underwater",
+  "ko": "흰동가리 말미잘 정원"
+ },
+ {
+  "id": "cenote",
+  "category": "underwater",
+  "ko": "세노테 물속 동굴"
+ },
+ {
+  "id": "sunken_city",
+  "category": "underwater",
+  "ko": "바닷속 고대 도시"
+ },
+ {
+  "id": "orca_fjord",
+  "category": "ocean",
+  "ko": "범고래 피오르"
+ },
+ {
+  "id": "jurassic_sea",
+  "category": "jurassic",
+  "ko": "쥐라기 바다"
+ },
+ {
+  "id": "sailing_yacht",
+  "category": "ocean",
+  "ko": "돛단배 항해"
+ },
+ {
+  "id": "han_river",
+  "category": "city",
+  "ko": "한강 달빛 분수"
+ },
+ {
+  "id": "sea_train",
+  "category": "tale",
+  "ko": "바다 위를 달리는 기차"
+ },
+ {
+  "id": "korean_palace",
+  "category": "nostalgia",
+  "ko": "한국의 고궁"
+ },
+ {
+  "id": "great_falls",
+  "category": "wonder",
+  "ko": "거대한 폭포"
+ },
+ {
+  "id": "barley_field",
+  "category": "countryside",
+  "ko": "청보리밭과 황금 들녘"
+ },
+ {
+  "id": "venice_canal",
+  "category": "city",
+  "ko": "베네치아 운하"
+ },
+ {
+  "id": "iceberg_bay",
+  "category": "wonder",
+  "ko": "빙산 만"
+ },
+ {
+  "id": "summer_classroom",
+  "category": "nostalgia",
+  "ko": "여름 교실"
+ },
+ {
+  "id": "night_funfair",
+  "category": "festival",
+  "ko": "밤의 놀이공원"
+ },
+ {
+  "id": "dino_lake",
+  "category": "jurassic",
+  "ko": "공룡의 호수"
+ },
+ {
+  "id": "water_villa",
+  "category": "ocean",
+  "ko": "바다 위 오두막"
+ },
+ {
+  "id": "steppe_yurt",
+  "category": "countryside",
+  "ko": "초원의 유르트"
+ },
+ {
+  "id": "lighthouse_island",
+  "category": "ocean",
+  "ko": "등대섬"
+ },
+ {
+  "id": "fog_bridge",
+  "category": "city",
+  "ko": "안개 속 다리"
+ },
+ {
+  "id": "lake_camping",
+  "category": "healing",
+  "ko": "호숫가 캠핑"
+ },
+ {
+  "id": "sea_cave",
+  "category": "ocean",
+  "ko": "바다 동굴"
+ },
+ {
+  "id": "tea_field",
+  "category": "countryside",
+  "ko": "녹차밭"
+ },
+ {
+  "id": "infinity_pool",
+  "category": "healing",
+  "ko": "인피니티 풀"
+ },
+ {
+  "id": "old_rooftop",
+  "category": "nostalgia",
+  "ko": "옛 옥상의 저녁"
+ },
+ {
+  "id": "hill_tram",
+  "category": "city",
+  "ko": "언덕 위 노란 트램"
+ },
+ {
+  "id": "manta_ray",
+  "category": "underwater",
+  "ko": "만타가오리의 바다"
+ },
+ {
+  "id": "beluga_bay",
+  "category": "underwater",
+  "ko": "흰고래 벨루가의 바다"
+ },
+ {
+  "id": "seahorse_garden",
+  "category": "underwater",
+  "ko": "해마의 해초밭"
+ },
+ {
+  "id": "undersea_bedroom",
+  "category": "underwater",
+  "ko": "바닷속 유리 침실"
+ },
+ {
+  "id": "elephant_sunset",
+  "category": "animals",
+  "ko": "노을 속 코끼리"
+ },
+ {
+  "id": "panda_forest",
+  "category": "animals",
+  "ko": "대숲의 판다"
+ },
+ {
+  "id": "koi_garden",
+  "category": "healing",
+  "ko": "비단잉어 정원"
+ },
+ {
+  "id": "santorini",
+  "category": "city",
+  "ko": "산토리니의 바다"
+ },
+ {
+  "id": "tulip_windmill",
+  "category": "countryside",
+  "ko": "튤립과 풍차"
+ },
+ {
+  "id": "jungle_treehouse",
+  "category": "healing",
+  "ko": "정글 트리하우스"
+ },
+ {
+  "id": "hanok_rain",
+  "category": "nostalgia",
+  "ko": "비 오는 한옥"
+ },
+ {
+  "id": "rice_terrace",
+  "category": "countryside",
+  "ko": "계단식 논"
+ },
+ {
+  "id": "puppy_meadow",
+  "category": "animals",
+  "ko": "강아지 꽃밭"
+ },
+ {
+  "id": "deep_vent",
+  "category": "underwater",
+  "ko": "심해 열수 분출구"
+ },
+ {
+  "id": "star_dragon",
+  "category": "space",
+  "ko": "태양계를 거느린 별의 용"
  }
 ]

@@ -1,0 +1,382 @@
+[
+ {
+  "name": "sailing_yacht_p1",
+  "theme": "sailing_yacht",
+  "ko": "지중해를 가르는 돛단배",
+  "seed": 9016,
+  "caption": "on the wooden deck of a sailing yacht on the open mediterranean sea in bright sun; ahead the bow with a big white sail full of wind and deep blue long swells up to the horizon; all around teak deck, ropes, shining rails, a rocky green island far on the left, white wake behind; below the wooden deck; above the tall mast with white sails and a blue sky with white clouds",
+  "sound": "a sailing boat in steady wind, water rushing along the hull, creaking ropes, sails flapping softly",
+  "forbid": "voices, engine, music, thunder",
+  "people": false
+ },
+ {
+  "name": "han_river_p1",
+  "theme": "han_river",
+  "ko": "무지개 분수 다리의 밤",
+  "seed": 9017,
+  "caption": "a riverside terrace at night beside a wide river in a modern korean city; ahead a long bridge from which rows of water jets in rainbow colours pour in arcs down into the river; all around glittering apartment towers, a tall illuminated tower on a hill, colourful reflections on the dark water, willow trees and wooden benches; below pale stone steps at the water; above a dark blue night sky with violet clouds",
+  "sound": "rushing water of a big fountain, a calm river lapping, a soft hum of a city at night",
+  "forbid": "voices, music, rain, thunder",
+  "people": false
+ },
+ {
+  "name": "sea_train_p1",
+  "theme": "sea_train",
+  "ko": "바다 위를 달리는 기차",
+  "seed": 9018,
+  "caption": "inside an old wooden train carriage that runs over a shallow calm sea; ahead the long carriage with red velvet benches and brass lamps and an open door at its end; on both sides wide windows with mirror calm turquoise sea, big white clouds and a tiny island with one tree; behind the other end of the carriage with a round window; below a polished wooden floor with window light; above a curved wooden ceiling with round lamps",
+  "sound": "a train rolling with a slow steady rhythm, soft creaking wood, light sea wind",
+  "forbid": "voices, announcements, music, horn",
+  "people": false
+ },
+ {
+  "name": "korean_palace_p1",
+  "theme": "korean_palace",
+  "ko": "연못 위 누각의 가을",
+  "seed": 9019,
+  "caption": "a royal korean palace garden in golden autumn light; ahead a grand two storey wooden pavilion with a curved tiled roof on stone pillars stands in a wide square pond; all around red maples, yellow ginkgo trees, old pines, stone walls with tiled tops, a rocky mountain behind the palace; below pale stone paving at the edge of the pond; above a blue autumn sky with white clouds",
+  "sound": "a light autumn breeze in trees, calm pond water, a wind bell far away",
+  "forbid": "voices, traffic, music, rain",
+  "people": false
+ },
+ {
+  "name": "great_falls_p1",
+  "theme": "great_falls",
+  "ko": "이구아수 대폭포",
+  "seed": 9020,
+  "caption": "a wooden platform in the middle of gigantic jungle waterfalls in bright sun; ahead a wide half circle of roaring white waterfalls drops from green cliffs into a gorge with rising mist and a full rainbow; all around more waterfalls, wet green jungle, palms and black rocks; below wet wooden planks; above a blue sky with white clouds",
+  "sound": "a gigantic waterfall roaring, deep and steady, water rushing on all sides",
+  "forbid": "voices, engine, music, thunder",
+  "people": false
+ },
+ {
+  "name": "barley_field_p1",
+  "theme": "barley_field",
+  "ko": "청보리밭의 느티나무",
+  "seed": 9021,
+  "caption": "a wide green barley field on soft hills in spring; ahead one huge old zelkova tree with a round crown on a hill in the middle of the field; all around waves of tall green barley up to the horizon, a narrow earth path, a low stone wall, far blue mountains; below green barley and the earth path; above a big blue sky with white clouds",
+  "sound": "strong soft wind rolling through a barley field, leaves of a big tree rustling, a skylark far away",
+  "forbid": "voices, engine, music, thunder",
+  "people": false
+ },
+ {
+  "name": "venice_canal_p1",
+  "theme": "venice_canal",
+  "ko": "노을 지는 물의 도시",
+  "seed": 9022,
+  "caption": "a wooden landing stage on a wide canal in an old italian water city at golden sunset; ahead the canal with a great white domed church at its end; all around palaces with gothic windows in rose and ochre, black gondolas tied to striped poles, an arched stone bridge behind; below wooden planks with green water at their edge; above a sky with orange and pink clouds",
+  "sound": "canal water lapping against boats and stone, wooden boats knocking, a church bell far away",
+  "forbid": "voices, engine, music, rain",
+  "people": false
+ },
+ {
+  "name": "iceberg_bay_p1",
+  "theme": "iceberg_bay",
+  "ko": "푸른 빙산의 석호",
+  "seed": 9023,
+  "caption": "a flat snowy rock at the shore of a glacier lagoon in clear morning light; ahead huge blue and white icebergs float on dark turquoise water, one with a natural arch; all around more icebergs, a wide glacier front and snowy mountains; below wet black pebbles with clear pieces of ice; above a blue sky with long white clouds",
+  "sound": "calm icy water lapping, ice cracking softly far away, light cold wind",
+  "forbid": "voices, engine, music, thunder",
+  "people": false
+ },
+ {
+  "name": "summer_classroom_p1",
+  "theme": "summer_classroom",
+  "ko": "커튼 날리는 여름 교실",
+  "seed": 9024,
+  "caption": "an old wooden school classroom on a summer afternoon without people; ahead a row of tall open windows with long white curtains that blow far into the room, green trees and big white summer clouds outside; all around rows of small wooden desks and chairs, a green blackboard on the left, shelves with books, a sunny corridor behind; below a worn wooden floor with bright window light; above a white wooden ceiling with two ceiling fans",
+  "sound": "summer cicadas outside open windows, soft wind, curtains flapping, a ceiling fan turning",
+  "forbid": "voices, school bell, music, traffic",
+  "people": false
+ },
+ {
+  "name": "night_funfair_p1",
+  "theme": "night_funfair",
+  "ko": "회전목마와 관람차의 밤",
+  "seed": 9025,
+  "caption": "the middle of an old amusement park at night without people; ahead a glowing golden carousel with painted wooden horses; on the right a huge ferris wheel with colourful lights; all around striped tents, strings of warm light bulbs, a wave swing with lights, a lit castle gate behind; below wet dark paving with colourful reflections; above a deep blue night sky with stars",
+  "sound": "a carousel turning, soft mechanical rumble, a gentle music box far away, light evening wind",
+  "forbid": "voices, screams, traffic, rain",
+  "people": false
+ },
+ {
+  "name": "water_villa_p1",
+  "theme": "water_villa",
+  "ko": "에메랄드 바다의 수상 가옥",
+  "seed": 9027,
+  "caption": "a wooden deck of an overwater villa in a tropical lagoon at noon; ahead wide steps lead down into crystal clear turquoise water; all around thatched water villas on stilts in a curved row, a white hammock over the water, palm trees on a small island far away; below warm wooden planks with gaps to the water; above a bright blue sky with big white clouds",
+  "sound": "small waves lapping under a wooden deck, light warm wind in palm leaves",
+  "forbid": "voices, engine, music, thunder",
+  "people": false
+ },
+ {
+  "name": "steppe_yurt_p1",
+  "theme": "steppe_yurt",
+  "ko": "초원의 하얀 게르",
+  "seed": 9028,
+  "caption": "a wide green mongolian steppe on a windy summer day; ahead two round white yurts with painted orange doors and a thin smoke from the chimney; all around endless green grass hills, a slow silver river in many bends, a wooden fence with colourful silk ribbons, a few horses far away; below short green grass with small flowers; above a gigantic sky with big white clouds",
+  "sound": "wind over a wide grass steppe, cloth fluttering, horses far away",
+  "forbid": "voices, engine, music, thunder",
+  "people": false
+ },
+ {
+  "name": "lighthouse_island_p1",
+  "theme": "lighthouse_island",
+  "ko": "노을 파도 속의 등대",
+  "seed": 9029,
+  "caption": "a rocky headland by the sea at sunset; ahead a tall white lighthouse with a red top and a lit lamp stands on a black rock island in the waves; all around long orange and violet ocean swells, dark rocks, a green cliff with grass behind, a stone path; below flat dark rock with small pools; above a wide sky with burning orange and pink clouds",
+  "sound": "long ocean waves rolling against rocks, wind, a deep fog horn far away",
+  "forbid": "voices, engine, music, thunder",
+  "people": false
+ },
+ {
+  "name": "fog_bridge_p1",
+  "theme": "fog_bridge",
+  "ko": "안개 바다 위의 붉은 다리",
+  "seed": 9030,
+  "caption": "a grassy hill high above a wide bay in golden morning light; ahead a huge red suspension bridge whose two towers rise out of a thick white sea of fog; all around green and golden coastal hills, the fog lies over the whole bay, far skyscrapers look out of the fog on the left; below dry golden grass and a wooden fence; above a clear sky, light blue and orange",
+  "sound": "soft wind on a hill, deep fog horns far away over a bay, distant sea",
+  "forbid": "voices, traffic, music, thunder",
+  "people": false
+ },
+ {
+  "name": "lake_camping_p1",
+  "theme": "lake_camping",
+  "ko": "호숫가 모닥불 캠핑",
+  "seed": 9031,
+  "caption": "a lakeside camp at blue dusk without people; ahead a campfire with high orange flames in a ring of stones, behind it a wide calm mountain lake; on the right a glowing canvas tent with warm lantern light, two wooden chairs with blankets; all around tall pines, snowy peaks with last pink light, a wooden canoe at the shore; below pebbles and pine needles; above a dark blue sky with first stars and violet clouds",
+  "sound": "a campfire crackling, calm lake water, crickets, an owl far away",
+  "forbid": "voices, music, engine, rain",
+  "people": false
+ },
+ {
+  "name": "sea_cave_p1",
+  "theme": "sea_cave",
+  "ko": "푸른 바다 동굴",
+  "seed": 9032,
+  "caption": "inside a big sea cave with glowing electric blue water; ahead the low wide cave mouth with bright sunlight and the open sea; all around smooth pale rock walls with moving blue light, a small flat ledge, deeper dark part of the cave behind; below flat wet rock beside clear glowing blue water; above a rough rock vault with blue reflections",
+  "sound": "slow swells moving in and out of a sea cave, deep echoing water, single drops",
+  "forbid": "voices, music, engine, thunder",
+  "people": false
+ },
+ {
+  "name": "tea_field_p1",
+  "theme": "tea_field",
+  "ko": "안개 걷히는 녹차밭",
+  "seed": 9033,
+  "caption": "a hillside green tea plantation in early morning sun; ahead long curved rows of round green tea bushes run down into a valley filled with white mist; all around more tea terraces, tall dark cedar trees, blue mountain ridges one behind the other, a small wooden hut on the right; below an earth path between tea bushes; above a pale golden sky with soft clouds",
+  "sound": "morning wind in tea bushes and cedars, birds singing in a valley, a small stream",
+  "forbid": "voices, engine, music, thunder",
+  "people": false
+ },
+ {
+  "name": "infinity_pool_p1",
+  "theme": "infinity_pool",
+  "ko": "도시 불빛 위의 하늘 수영장",
+  "seed": 9034,
+  "caption": "a rooftop infinity pool on a very tall building at dusk without people; ahead the glowing turquoise pool whose edge meets a huge glittering city with skyscrapers and a bay; all around palm trees in pots, white sun beds, warm floor lamps, glass railing; below pale stone tiles beside the water; above a violet and orange evening sky with long clouds",
+  "sound": "soft pool water lapping, a light warm wind in palms, a far hum of a city",
+  "forbid": "voices, music, horns, rain",
+  "people": false
+ },
+ {
+  "name": "old_rooftop_p1",
+  "theme": "old_rooftop",
+  "ko": "빨래 날리는 옥상의 노을",
+  "seed": 9035,
+  "caption": "the flat rooftop of an old korean house in a hillside neighbourhood at summer sunset; ahead long lines of white and colourful laundry blow in the wind; all around hundreds of small houses with blue and orange roofs on the hills, a blue water tank, clay jars, pots with red peppers and flowers, a low wooden platform; below a green painted concrete floor; above a wide sky with orange and pink clouds",
+  "sound": "laundry flapping in warm evening wind, a wind chime, cicadas, a bicycle bell far away",
+  "forbid": "voices, music, traffic, rain",
+  "people": false
+ },
+ {
+  "name": "hill_tram_p1",
+  "theme": "hill_tram",
+  "ko": "바다가 보이는 언덕 전차길",
+  "seed": 9036,
+  "caption": "a steep old street in a southern harbour city in warm morning light without people; ahead a yellow old tram stands on its rails on the hill and the street runs down to a blue bay with sailing boats; all around tiled house fronts in blue and white, iron balconies with flowers and laundry, a small cafe with awning, pavement with patterns; below shiny cobblestones with tram rails; above tram wires and a blue sky with white clouds",
+  "sound": "a quiet old street, a tram bell far away, sea breeze, swifts, cloth awning flapping",
+  "forbid": "voices, music, engine, rain",
+  "people": false
+ },
+ {
+  "name": "cenote_p2",
+  "theme": "cenote",
+  "ko": "폭포가 흐르는 세노테 연못",
+  "seed": 9039,
+  "caption": "inside a round open cenote, a deep limestone sinkhole with a clear turquoise pool; ahead a thin waterfall pours from the green rim into the pool; all around high limestone walls with hanging roots, ferns and vines, stalactites, a stone stair on the left; below a flat stone edge beside the clear water; above the round opening with blue sky, white clouds and jungle trees",
+  "sound": "a waterfall pouring into a deep pool with echo, dripping water, tropical birds far above",
+  "forbid": "voices, music, engine, thunder",
+  "people": false
+ },
+ {
+  "name": "sailing_yacht_p2",
+  "theme": "sailing_yacht",
+  "ko": "노을 속의 목조 범선",
+  "seed": 9040,
+  "caption": "on the deck of an old wooden tall ship at golden sunset without people; ahead the long bowsprit and full cream coloured sails above a sea of gold; all around thick ropes, wooden rails, a big steering wheel behind, long ocean swells, a few far islands; below old wooden planks; above three masts with many square sails full of wind and orange clouds",
+  "sound": "a wooden ship creaking in steady wind, water rushing along the hull, sails and ropes moving",
+  "forbid": "voices, engine, music, thunder",
+  "people": false
+ },
+ {
+  "name": "sea_train_p2",
+  "theme": "sea_train",
+  "ko": "바다 위의 작은 기차역",
+  "seed": 9041,
+  "caption": "a tiny wooden train station platform in the middle of a shallow calm sea; ahead an old red train carriage stands on rails that run just under the clear water to the horizon; all around endless mirror calm turquoise sea with huge white clouds and their reflections, a wooden bench, a station lamp, a small tiled roof; below wooden planks; above a gigantic summer sky with towering white clouds",
+  "sound": "tiny waves around wooden posts, a light sea wind, a wind chime, rails humming far away",
+  "forbid": "voices, announcements, music, engine",
+  "people": false
+ },
+ {
+  "name": "korean_palace_p2",
+  "theme": "korean_palace",
+  "ko": "봄밤의 고궁과 청사초롱",
+  "seed": 9042,
+  "caption": "the wide stone courtyard of a royal korean palace on a spring night without people; ahead the great throne hall with a double curved tiled roof on stone terraces, lit in warm gold; all around rows of red and blue silk lanterns on poles, white blossoming cherry trees, long galleries with red pillars, a lit gate behind; below pale granite slabs; above a deep blue night sky with a bright full moon and thin clouds",
+  "sound": "a quiet spring night, soft wind, wind bells under a roof, crickets",
+  "forbid": "voices, traffic, music, rain",
+  "people": false
+ },
+ {
+  "name": "barley_field_p2",
+  "theme": "barley_field",
+  "ko": "황금 들녘의 원두막",
+  "seed": 9043,
+  "caption": "a wide golden rice field shortly before harvest in warm evening light; ahead a small wooden hut on stilts with a straw roof stands in the middle of the field; all around waves of heavy golden rice up to soft green mountains, a narrow earth path with pink cosmos flowers, a village with tiled roofs far away; below the earth path and golden rice; above a wide sky with big golden and white clouds",
+  "sound": "warm wind rolling through a ripe rice field, crickets, sparrows far away",
+  "forbid": "voices, engine, music, thunder",
+  "people": false
+ },
+ {
+  "name": "venice_canal_p2",
+  "theme": "venice_canal",
+  "ko": "등불 켜진 밤의 운하",
+  "seed": 9044,
+  "caption": "a small stone quay on a narrow canal in an old italian water city at night without people; ahead two black gondolas with small lamps lie in dark green water below an arched bridge; all around old brick and rose palaces with warm windows, iron lanterns, flower boxes, a lit cafe terrace on the left; below worn pale stone steps at the water; above a strip of deep blue night sky with stars and a moon",
+  "sound": "canal water lapping softly against stone, boats knocking, a far accordion",
+  "forbid": "voices, engine, rain, thunder",
+  "people": false
+ },
+ {
+  "name": "great_falls_p2",
+  "theme": "great_falls",
+  "ko": "노을빛 폭포 절벽",
+  "seed": 9045,
+  "caption": "a flat rock at the top edge of a huge waterfall in the african savanna at sunset; ahead a kilometre wide curtain of water falls into a deep gorge with golden mist and a rainbow; all around a calm wide river with small green islands, palms, dark basalt cliffs opposite; below wet flat rock beside clear water; above a sky with orange clouds and a low sun",
+  "sound": "a huge waterfall thundering deep below, a wide river rushing, evening insects",
+  "forbid": "voices, engine, music, thunder",
+  "people": false
+ },
+ {
+  "name": "iceberg_bay_p2",
+  "theme": "iceberg_bay",
+  "ko": "분홍 노을의 빙산 바다",
+  "seed": 9046,
+  "caption": "the bow deck of a small wooden boat in a polar sea at pink sunset without people; ahead a gigantic iceberg like a white cathedral with blue caves glows pink; all around calm violet water with many small floes, more icebergs, snowy peaks far away; below the wooden deck with a coiled rope; above a pink and lilac sky with long clouds",
+  "sound": "calm polar water against a wooden hull, soft cracking ice, light wind",
+  "forbid": "voices, engine, music, thunder",
+  "people": false
+ },
+ {
+  "name": "night_funfair_p2",
+  "theme": "night_funfair",
+  "ko": "바닷가 놀이공원의 노을",
+  "seed": 9047,
+  "caption": "a wooden pier with an amusement park at sunset without people; ahead a huge white ferris wheel with coloured cabins at the end of the pier, a small roller coaster beside it; all around striped booths, strings of light bulbs, flags, long waves on both sides of the pier, a beach with palms behind; below wooden planks; above a wide orange and pink sky with clouds",
+  "sound": "a ferris wheel turning, waves under a wooden pier, flags flapping, a music box far away",
+  "forbid": "voices, screams, engine, rain",
+  "people": false
+ },
+ {
+  "name": "water_villa_p2",
+  "theme": "water_villa",
+  "ko": "달빛 아래 수상 가옥",
+  "seed": 9048,
+  "caption": "a wooden deck of an overwater villa in a tropical lagoon at night; ahead steps with small lanterns lead into glowing turquoise water lit from below, a big full moon over the sea; all around thatched villas with warm windows on stilts, a rope hammock, palms on a small island; below warm wooden planks; above a deep blue sky with stars, moon and silver clouds",
+  "sound": "small waves lapping under a wooden deck at night, soft warm wind, crickets",
+  "forbid": "voices, engine, music, thunder",
+  "people": false
+ },
+ {
+  "name": "steppe_yurt_p2",
+  "theme": "steppe_yurt",
+  "ko": "은하수가 쏟아지는 게르의 밤",
+  "seed": 9049,
+  "caption": "a mongolian steppe on a clear night; ahead two round white yurts glow warm from inside, a small campfire beside them; all around dark grass hills, a calm lake with star reflections on the right, a wooden cart, a few resting camels far away; below short dark grass; above a gigantic sky full of stars with the bright milky way and thin clouds",
+  "sound": "a small campfire crackling, night wind over a steppe, crickets",
+  "forbid": "voices, engine, music, thunder",
+  "people": false
+ },
+ {
+  "name": "summer_classroom_p2",
+  "theme": "summer_classroom",
+  "ko": "바다가 보이는 음악실",
+  "seed": 9050,
+  "caption": "an old wooden school music room on a summer day without people; ahead wide open windows with a view over the blue sea and long white curtains blowing into the room; on the right a black grand piano with open sheet music; all around wooden chairs, violins on a wall, a wooden shelf with records, a door with glass behind; below a shining wooden floor with window light; above a wooden ceiling with a round lamp",
+  "sound": "sea waves far away through open windows, soft wind, curtains flapping, a few slow piano notes",
+  "forbid": "voices, traffic, drums, rain",
+  "people": false
+ },
+ {
+  "name": "lighthouse_island_p2",
+  "theme": "lighthouse_island",
+  "ko": "별밤을 비추는 등대",
+  "seed": 9051,
+  "caption": "a grassy cliff top by the sea on a clear night; ahead a white lighthouse with a warm shining lamp and a small keeper house with lit windows; all around the dark blue sea with long swells and silver moonlight, white cliffs, a path with a wooden fence; below short grass and small flowers; above a sky full of stars with the milky way and thin silver clouds",
+  "sound": "ocean waves far below a cliff, night wind in grass, crickets",
+  "forbid": "voices, engine, music, thunder",
+  "people": false
+ },
+ {
+  "name": "sea_cave_p2",
+  "theme": "sea_cave",
+  "ko": "하늘이 열린 해변 동굴",
+  "seed": 9052,
+  "caption": "inside a huge golden sandstone sea cave with a round hole in its roof; ahead two arched openings to the blue sea with gentle waves on a small sandy beach inside the cave; all around curved golden rock walls with layers, a sunlit circle on the sand; below fine golden sand; above the round opening in the roof with blue sky and white clouds",
+  "sound": "gentle waves echoing in a large cave, soft wash on sand, a few gulls far away",
+  "forbid": "voices, music, engine, thunder",
+  "people": false
+ },
+ {
+  "name": "lake_camping_p2",
+  "theme": "lake_camping",
+  "ko": "캠핑카 문 밖의 바다",
+  "seed": 9053,
+  "caption": "inside a cosy old camper van with the wide side door open to a beach at sunset; ahead through the open door the sea with long golden waves, dune grass and a small table with a lantern; all around wooden cupboards, a bed with knitted blankets and pillows, fairy lights, small windows with white curtains; below a wooden floor with a striped rug; above a wooden ceiling with warm lights",
+  "sound": "waves rolling on a beach through an open door, light wind, curtains moving",
+  "forbid": "voices, engine, music, rain",
+  "people": false
+ },
+ {
+  "name": "han_river_p2",
+  "theme": "han_river",
+  "ko": "강변 공원의 분홍 노을",
+  "seed": 9054,
+  "caption": "a riverside park in a modern korean city at pink sunset without people; ahead the wide river with a long arched bridge and glittering towers behind it; all around silver reed grass and willow trees, a yellow duck shaped boat at a small pier, a bicycle path, a tall glass tower on the right; below green grass and a picnic mat; above a gigantic pink and orange sky with clouds",
+  "sound": "evening wind in reeds, river water lapping, a far hum of a city, a bicycle bell",
+  "forbid": "voices, music, rain, thunder",
+  "people": false
+ },
+ {
+  "name": "old_rooftop_p2",
+  "theme": "old_rooftop",
+  "ko": "골목 문방구 앞의 여름",
+  "seed": 9055,
+  "caption": "a narrow old korean neighbourhood alley on a summer afternoon in the nineteen eighties without people; ahead a small stationery shop with toys, balls and pinwheels hanging in front of its door and a striped awning; all around brick walls with ivy and trumpet flowers, a wooden bench, an old bicycle, a red post box, tiled roofs, electric poles; below grey cement paving with sunlight; above wires, a persimmon tree and a blue sky with big white clouds",
+  "sound": "cicadas on a summer afternoon, pinwheels turning, awning flapping softly, a wind chime",
+  "forbid": "voices, traffic, music, rain",
+  "people": false
+ },
+ {
+  "name": "infinity_pool_p2",
+  "theme": "infinity_pool",
+  "ko": "정글 계곡의 하늘 수영장",
+  "seed": 9056,
+  "caption": "a curved infinity pool high above a green tropical river valley in morning light without people; ahead the pool edge with jungle hills, palms and white mist in the valley; all around a stone terrace, a thatched pavilion with white curtains on the right, frangipani trees with white flowers; below pale stone beside turquoise water; above a golden morning sky with soft clouds",
+  "sound": "water flowing over a pool edge, jungle birds, light wind in palms, a river far below",
+  "forbid": "voices, music, engine, rain",
+  "people": false
+ }
+]

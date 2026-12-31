@@ -1,6 +1,8 @@
 """Repairs a small fault in a raw film (out/pano_h3/<name>.mkv, 1536x768) instead of making the whole film again. Run it before pano_upscale.py.
   env_flux3/bin/python scripts/repair_clip.py KIND NAME ARGS...          one repair
   env_flux3/bin/python scripts/repair_clip.py recorded NAME ...          the repairs of the published film, in order: jobs/film_takes.json
+  env_flux3/bin/python scripts/repair_clip.py jumps NAME ...             the three largest jumps of each film (frame, change to the next frame, how many times the usual change)
+  env_flux3/bin/python scripts/repair_clip.py picture FILE.png ...       takes the tone step (seam, below) out of pictures healed by heal_seam.py --deg 24, before filming. Once per picture
 Boxes X0 Y0 X1 Y1 are shares of the picture (0..1, from the upper left).
   median   X0 Y0 X1 Y1 [R=6]                   things that show up for one or a few frames (shadows, spots) go away: median of R frames before and after
   freeze   SIGMA X0 Y0 X1 Y1 [X0 Y0 X1 Y1 ...]  things that jump every frame stand still: the first frame, lit by the slow light of the film (light over SIGMA pixels)
@@ -10,6 +12,11 @@ Boxes X0 Y0 X1 Y1 are shares of the picture (0..1, from the upper left).
   spots    YAW,PITCH,DEG ...                   small things that stand still in an even sky are painted over with the sky around them, frame by frame
   swell    X0 Y0 X1 Y1 [AMP=12] [WAVES=3] [SHORE0 SHORE1] [LIGHT=.22]   water whose waves jump is made anew from the first frame: WAVES slow swells of AMP pixels per loop,
            fine ripples, breathing light. The sway ends between the heights SHORE0 and SHORE1, bright points below twinkle. X0 < 0 goes round the back
+  melt     CUT K [still]                       the film jumps after frame CUT: the K frames before melt into the frames after it played backwards (still: without following the motion)
+  gap      A B                                 the frames between A and B, also over the loop point, are drawn again as a morph from A to B
+  tone     CUT K                               only light and tint jump after frame CUT: the smooth part of the jump comes in little by little over the K frames before
+  end      LAST K                              the film jumps after frame LAST, just before the loop point: the last K frames fade into the first frame with its clouds moved back
+  seam     [still]                             a faint tone step on both sides of the healed strip behind the viewer goes away, measured 17 times in the loop (still: once)
 The film before the repair is kept in out/old_h3/<kind>/."""
 import json, os, subprocess, sys
 from pathlib import Path
@@ -103,7 +110,81 @@ def swell(a, x0, y0, x1, y1, A=12, K=3, S0=None, S1=None, LI=.22):
     return np.roll(a, sh, 2)
 
 
-KINDS = dict(median=median, freeze=freeze, soften=soften, unstrobe=unstrobe, despeck=despeck, spots=spots, swell=swell)
+def smoothstep(x): return x * x * (3 - 2 * x)
+
+
+def flow_of(a, b, P=64):
+    """Optical flow a -> b of two panoramas, in full-size pixels."""
+    g = lambda x: cv2.cvtColor(cv2.resize(np.hstack([x[:, -P:], x, x[:, :P]]), None, fx=.5, fy=.5, interpolation=cv2.INTER_AREA), cv2.COLOR_BGR2GRAY)
+    v = cv2.GaussianBlur(cv2.DISOpticalFlow_create(cv2.DISOPTICAL_FLOW_PRESET_MEDIUM).calc(g(a), g(b), None), (0, 0), 3) * 2; return cv2.resize(v, (a.shape[1] + 2 * P, a.shape[0]))[:, P:-P]
+
+
+def morph(a, b, s, still=False):
+    if still: return u8(a * (1 - s) + b * (1. * s))
+    yy, xx = np.mgrid[0:a.shape[0], 0:a.shape[1]].astype(np.float32); warp = lambda x, v: cv2.remap(x, xx + v[..., 0], yy + v[..., 1], cv2.INTER_CUBIC, borderMode=cv2.BORDER_WRAP).astype(np.float32)
+    ab, ba = flow_of(a, b), flow_of(b, a); return u8(warp(a, ba * s) * (1 - s) + warp(b, ab * (1 - s)) * (1. * s))
+
+
+def jumps(a):
+    f = [cv2.resize(x, (512, 256), interpolation=cv2.INTER_AREA).astype(np.float32) for x in a]; d = np.array([np.abs(y - x).mean() for x, y in zip(f, f[1:] + f[:1])])
+    r = d / (np.array([np.median(np.roll(d, 6 - i)[:13]) for i in range(len(d))]) + .3); return [(int(i), round(float(d[i]), 2), round(float(r[i]), 2)) for i in np.argsort(-r)[:3]]
+
+
+def melt(a, cut_, K, how=None):
+    T, c, K = len(a), int(cut_), int(K); src = a.copy()
+    for i in range(c - K + 1, c + 1): a[i % T] = morph(src[i % T], src[(2 * c + 1 - i if i < c else c + 1) % T], smoothstep((i - (c - K)) / (K + 1)), how == 'still')
+    return a
+
+
+def gap(a, A, B):
+    T, A = len(a), int(A); m = int(B - A) % T; x, y = a[A].copy(), a[int(B)].copy()
+    for j in range(1, m): a[(A + j) % T] = morph(x, y, j / m)
+    return a
+
+
+def tone(a, cut_, K, P=256):
+    T, c, K = len(a), int(cut_), int(K); m = lambda *i: np.mean([a[k % T].astype(np.float32) for k in i], 0); d = np.clip(m(c + 1, c + 2) - m(c, c - 1), -40, 40)
+    d = cv2.GaussianBlur(np.hstack([d[:, -P:], d, d[:, :P]]), (0, 0), 28)[:, P:-P]; rng = np.random.default_rng(0)
+    for i in range(c - K + 1, c + 1): a[i % T] = u8(a[i % T] + d * smoothstep((i - (c - K)) / (K + 1)) + rng.random((*d.shape[:2], 1), np.float32) - .5)
+    return a
+
+
+def end(a, last, K, q=12):
+    T, h, w = a.shape[:3]; last, K = int(last), int(K); g = lambda x: cv2.cvtColor(cv2.resize(x, (w // 2, h // 2), interpolation=cv2.INTER_AREA), cv2.COLOR_BGR2GRAY)
+    v = cv2.DISOpticalFlow_create(cv2.DISOPTICAL_FLOW_PRESET_MEDIUM).calc(g(a[0]), g(a[q]), None) / q * 2; v = np.dstack([cv2.GaussianBlur(cv2.resize(cv2.medianBlur(v[..., i].astype(np.float32), 5), (w, h)), (0, 0), 24) for i in (0, 1)])
+    yy, xx = np.mgrid[0:h, 0:w].astype(np.float32); sky = np.clip((h * .495 - yy) / (h * .02), 0, 1)[..., None]                                                           # the ground: the first frames backwards
+    for i in range(last - K + 1, T):
+        t = T - i; s = cv2.remap(a[0], xx + v[..., 0] * t * sky[..., 0], yy + v[..., 1] * t * sky[..., 0], cv2.INTER_CUBIC, borderMode=cv2.BORDER_WRAP).astype(np.float32); k = smoothstep(min(1, (i - (last - K)) / K))
+        a[i] = u8(a[i] * (1 - k) + (s * sky + a[t].astype(np.float32) * (1 - sky)) * k)
+    return a
+
+
+def step_field(a, deg=24, reach=26, most=14):
+    """What to add to a picture (float RGB) whose strip of +-deg round the ends, wider at the poles, was repainted with a slightly different tone."""
+    h, w = a.shape[:2]; a = a.astype(np.float32); lat = (np.arange(h) + .5) / h * np.pi - np.pi / 2; half = np.minimum(deg / np.cos(lat), 34) / 360 * w; px = w / 2048; n, g, o6, F = int(14 * px), int(21 * px), int(6 * px), np.zeros_like(a)
+    b = cv2.GaussianBlur(a, (0, 0), 1.2 * px); q = np.arange(n); Y = np.arange(h)[:, None]; r1, r2 = int(22 * h / 1024), int(16 * h / 1024); k = np.hanning(2 * r2 + 3)[1:-1]; k /= k.sum()
+    for side in (1, -1):                                                                                                                                                     # the border right of the line, then left of it
+        c = (half if side == 1 else w - half).round().astype(int); s = (np.median(b[Y, (c[:, None] + side * (q - o6)) % w], 1) - np.median(b[Y, (c[:, None] - side * (g + q)) % w], 1)).astype(np.float32)
+        s = np.median(np.lib.stride_tricks.sliding_window_view(np.pad(s, ((r1, r1), (0, 0)), 'reflect'), 2 * r1 + 1, 0), -1); s = np.stack([np.convolve(np.pad(s[:, i], r2, 'edge'), k, 'valid') for i in range(3)], 1)
+        s = np.sign(s) * np.clip(np.abs(s) - .3, 0, most); x = (np.arange(w)[None] + .5 - c[:, None]) * side; x = (x + w / 2) % w - w / 2 + 14 * px                             # x = 0: the middle of the fade of the join
+        fade = lambda d: .5 * (np.cos(np.minimum(d / (reach / 360 * w), 1) * np.pi) + 1); t = np.clip(x / (13 * px) + .5, 0, 1); F += ((1 - t) * fade(np.maximum(-x, 0)) * .5 - t * fade(np.maximum(x, 0)) * .5)[..., None] * s[:, None]
+    return F
+
+
+def seam(a, how=None):
+    x = a[..., ::-1]; L = len(x); g = np.random.default_rng(0).random(x.shape[1:], np.float32); y = np.empty_like(a)
+    if how == 'still': F = step_field(np.median(x[::12], 0)); S, K = [F], 1
+    else: K = 17; S = [step_field(np.median(x[[int(k * L / K + q) % L for q in range(-12, 13, 3)]], 0), most=22) for k in range(K)]; S = [(S[k - 1] + 2 * S[k] + S[(k + 1) % K]) / 4 for k in range(K)]
+    for t in range(L): k = int(t * K / L); u = t * K / L - k; y[t] = (x[t] + (S[0] if K == 1 else S[k] * (1 - u) + S[(k + 1) % K] * u) + g).clip(0, 255).astype(np.uint8)[..., ::-1]
+    return y
+
+
+def picture(f):
+    """The same tone step in a 360 degree picture (out/pano_iris/<name>.png), before it is filmed."""
+    a = cv2.imread(f); cv2.imwrite(f, (a + step_field(a) + np.random.default_rng(0).random(a.shape, np.float32)).clip(0, 255).astype(np.uint8)); print(f, flush=True)
+
+
+KINDS = dict(median=median, freeze=freeze, soften=soften, unstrobe=unstrobe, despeck=despeck, spots=spots, swell=swell, melt=melt, gap=gap, tone=tone, end=end, seam=seam)
 
 
 def number(x):
@@ -117,7 +198,9 @@ def repair(name, kind, *args):
 
 
 if __name__ == '__main__':
-    if len(sys.argv) < 3 or sys.argv[1] not in (*KINDS, 'recorded'): sys.exit(__doc__)
+    if len(sys.argv) < 3 or sys.argv[1] not in (*KINDS, 'recorded', 'jumps', 'picture'): sys.exit(__doc__)
+    if sys.argv[1] == 'picture': [picture(f) for f in sys.argv[2:]]; sys.exit()
+    if sys.argv[1] == 'jumps': sys.exit('\n'.join(f'{n} {jumps(load(FILMS / (n + ".mkv")))}' for n in sys.argv[2:]))
     if sys.argv[1] != 'recorded': repair(sys.argv[2], sys.argv[1], *sys.argv[3:]); sys.exit()
     takes = json.loads((ROOT / 'jobs/film_takes.json').read_text())
     for n in sys.argv[2:]:
